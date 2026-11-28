@@ -1,0 +1,5 @@
+﻿source_row,tanggal,content,rating,appVersion,reviewId,processed_text,preprocessing_version,processed_clauses,1_cleaning,2_case_folding,3_tokenizing,4_normalization,5_negation,6_stopwords,7_stemming,tahap_pertama_kosong,status
+866,2025-06-03,saya dapat 76,5,8.13,fcb78cd9-214b-4397-aaf9-203b866ab727,,skripsi-v3,[],saya dapat,saya dapat,saya dapat,saya dapat,saya dapat,,,6_stopwords,CANDIDATE_EMPTY_AFTER_PREPROCESSING
+1829,2024-09-25,Karena saya dpt 100,5,8.00,0f114185-8011-4f0c-b876-b0a9a3008166,,skripsi-v3,[],Karena saya dpt,karena saya dpt,karena saya dpt,karena saya dapat,karena saya dapat,,,6_stopwords,CANDIDATE_EMPTY_AFTER_PREPROCESSING
+2737,2024-04-06,Wajib,5,,566ff37a-d6e3-4e2f-9952-97af2399c17d,,skripsi-v3,[],Wajib,wajib,wajib,wajib,wajib,,,6_stopwords,CANDIDATE_EMPTY_AFTER_PREPROCESSING
+3075,2024-01-20,Sangat 👍,5,7.65,1e808181-1203-45ed-82f8-51f1a64d580d,,skripsi-v3,[],Sangat,sangat,sangat,sangat,sangat,,,6_stopwords,CANDIDATE_EMPTY_AFTER_PREPROCESSING

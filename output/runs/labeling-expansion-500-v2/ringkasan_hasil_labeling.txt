@@ -1,0 +1,15 @@
+RINGKASAN HASIL UJI COBA LABELING
+Pembanding pakar mencakup 294 ulasan. Positif 167, Netral 18, Negatif 109.
+Macro F1 pakar tertinggi 78,75% pada mode baseline.
+Perubahan terhadap baseline dinyatakan dalam poin persentase (pp).
+
+baseline | akurasi 90,82% (+0,00 pp) | Macro F1 78,75% (+0,00 pp) | F1 Netral 48,78% (+0,00 pp)
+inset | akurasi 69,39% (-21,43 pp) | Macro F1 55,56% (-23,18 pp) | F1 Netral 21,62% (-27,16 pp)
+  672 label berubah pada seluruh ulasan. Pada set pakar, 11 koreksi dan 74 kesalahan baru.
+oov | akurasi 90,48% (-0,34 pp) | Macro F1 78,26% (-0,49 pp) | F1 Netral 47,62% (-1,16 pp)
+  5 label berubah pada seluruh ulasan. Pada set pakar, 0 koreksi dan 1 kesalahan baru.
+inset_oov | akurasi 69,05% (-21,77 pp) | Macro F1 55,23% (-23,52 pp) | F1 Netral 21,05% (-27,73 pp)
+  673 label berubah pada seluruh ulasan. Pada set pakar, 11 koreksi dan 75 kesalahan baru.
+
+Mode yang diminta lewat --export-mode adalah oov.
+CSV pelabelan eksperimen disimpan di D:\ACER\Library\Documents\Analysis Sentiment Wayground\output\runs\labeling-expansion-500-v2\stage3_labeled_oov.csv.

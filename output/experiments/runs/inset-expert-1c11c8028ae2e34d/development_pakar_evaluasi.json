@@ -1,0 +1,164 @@
+{
+  "identity": {
+    "inputs_sha256": {
+      "Hasil_Validasi_Pakar.tsv": "1656a0fbfbaecf7f536b875c64107bd05acee5aebd5ff65143849e31467b8a59",
+      "experiment_inset_expert.py": "1015951c4b3481e994b6efc5550d2c72f2a1ccef59828d1be4d3ea15c42cbeab",
+      "inset_negative.tsv": "b8d4b231077967d07ae07014b9dcea255301c2b17a2452c215e3d810a4ba3be4",
+      "inset_positive.tsv": "4d0dc2a6b2fe88a438fe5a61663f45c5cf60ebaeb019d4ca4d31c3315121c2ae",
+      "lexicon.py": "3822d3b3d135814b252cd7f1c21fdffeeee3fe7e6795c33af48a8a06d40f88a7",
+      "normalization_dict_v2.json": "75e4b5d3c669781cc724ed0f60bea635c8881925b29949518eca486ff83c3b1c",
+      "preprocessing.py": "e2bac752906442603e8556360524c595e4e89b0b16cfbbd0b91898516889c7a5",
+      "slang_dict_v2.json": "43bf0a1d3dee474a69a3a4e0cc065cd7046231c65366a304c08b0812247e3224"
+    },
+    "preprocessing_version": "skripsi-v2",
+    "scikit_learn_version": "1.7.2",
+    "stage5": {
+      "cv_folds": 5,
+      "dataset_rows": 2780,
+      "dataset_sha256": "8f5c91b16b22cde8f6f09b9bc7f6f723ec89cc9f99b1a35ae89c7a87a029f0b3",
+      "development_rows": 2224,
+      "development_sha256": "aae226637e0379bd9a7391624431f2a8447c3990821dd7d6b7bce48022da8a30",
+      "holdout_rows": 556,
+      "holdout_sha256": "032a79b2dd053a5d851a5a46f29bf5976673cc20350c7eed8166dc5d220ea0fa",
+      "labeling_signature": "84a264e9b62342b955a7222fa59d12542db81fb0a0b5ffa0dfc72ee90532b266",
+      "random_state": 42
+    },
+    "tfidf_svm": {
+      "imbalance": {
+        "method": "none"
+      },
+      "multiclass": {
+        "strategy": "ovo"
+      },
+      "svm": {
+        "C": 1.5,
+        "class_weight": null,
+        "gamma": "scale",
+        "kernel": "linear"
+      },
+      "tfidf": {
+        "max_df": 0.9,
+        "max_features": 3000,
+        "min_df": 1,
+        "ngram_range": [
+          1,
+          1
+        ],
+        "sublinear_tf": true
+      }
+    },
+    "threshold_netral": 0.5
+  },
+  "model_sha256": "d1aa14424e19936f2200109e7abb7ba2aa503cb0f6f88e7e5d106ea9c1736c7e",
+  "ulasan": 238,
+  "dukungan_pakar": {
+    "positif": 140,
+    "negatif": 83,
+    "netral": 15
+  },
+  "matriks_baris": [
+    "negatif",
+    "netral",
+    "positif"
+  ],
+  "matriks_kolom": [
+    "negatif",
+    "netral",
+    "positif",
+    "tanpa_prediksi"
+  ],
+  "svm_tanpa_prediksi": 0,
+  "svm_tanpa_prediksi_dihitung_sebagai_kesalahan": true,
+  "inset": {
+    "accuracy": 0.5252100840336135,
+    "f1_macro": 0.4115182736620608,
+    "precision_macro": 0.43388501742160274,
+    "recall_macro": 0.44194874737043416,
+    "per_class": {
+      "negatif": {
+        "precision": 0.45714285714285713,
+        "recall": 0.7710843373493976,
+        "f1-score": 0.5739910313901345,
+        "support": 83.0
+      },
+      "netral": {
+        "precision": 0.125,
+        "recall": 0.13333333333333333,
+        "f1-score": 0.12903225806451613,
+        "support": 15.0
+      },
+      "positif": {
+        "precision": 0.7195121951219512,
+        "recall": 0.42142857142857143,
+        "f1-score": 0.5315315315315315,
+        "support": 140.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        64,
+        2,
+        17,
+        0
+      ],
+      [
+        7,
+        2,
+        6,
+        0
+      ],
+      [
+        69,
+        12,
+        59,
+        0
+      ]
+    ]
+  },
+  "tfidf_svm": {
+    "accuracy": 0.542016806722689,
+    "f1_macro": 0.4258199544322577,
+    "precision_macro": 0.4632748538011697,
+    "recall_macro": 0.45964811627462226,
+    "per_class": {
+      "negatif": {
+        "precision": 0.46,
+        "recall": 0.8313253012048193,
+        "f1-score": 0.592274678111588,
+        "support": 83.0
+      },
+      "netral": {
+        "precision": 0.16666666666666666,
+        "recall": 0.13333333333333333,
+        "f1-score": 0.14814814814814814,
+        "support": 15.0
+      },
+      "positif": {
+        "precision": 0.7631578947368421,
+        "recall": 0.4142857142857143,
+        "f1-score": 0.5370370370370371,
+        "support": 140.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        69,
+        3,
+        11,
+        0
+      ],
+      [
+        6,
+        2,
+        7,
+        0
+      ],
+      [
+        75,
+        7,
+        58,
+        0
+      ]
+    ]
+  }
+}

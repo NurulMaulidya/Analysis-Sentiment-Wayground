@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-10-13T17:09:14.531836",
+  "threshold": 0.5,
+  "expert_samples": 300,
+  "metrics": {
+    "accuracy": 0.7033333333333334,
+    "precision_macro": 0.6358225108225107,
+    "recall_macro": 0.6338673680854456,
+    "f1_macro": 0.6164483588222914,
+    "per_class": {
+      "Positif": {
+        "precision": 0.8181818181818182,
+        "recall": 0.823170731707317,
+        "f1": 0.8206686930091185,
+        "support": 164
+      },
+      "Netral": {
+        "precision": 0.2698412698412698,
+        "recall": 0.5,
+        "f1": 0.3505154639175258,
+        "support": 34
+      },
+      "Negatif": {
+        "precision": 0.8194444444444444,
+        "recall": 0.5784313725490197,
+        "f1": 0.67816091954023,
+        "support": 102
+      }
+    },
+    "confusion_matrix": [
+      [
+        135,
+        21,
+        8
+      ],
+      [
+        12,
+        17,
+        5
+      ],
+      [
+        18,
+        25,
+        59
+      ]
+    ],
+    "expert_distribution": {
+      "Positif": 164,
+      "Negatif": 102,
+      "Netral": 34
+    },
+    "prediction_distribution": {
+      "Positif": 165,
+      "Negatif": 72,
+      "Netral": 63
+    }
+  },
+  "mismatch_categories": {
+    "K1_normalization": 0,
+    "K2_missing_word": 0,
+    "K3_context": 11,
+    "K4_negation": 10,
+    "K5_slang": 0,
+    "K6_stemming": 0,
+    "K7_wrong_polarity": 0,
+    "K8_mixed_sentiment": 39,
+    "K9_other": 29
+  }
+}

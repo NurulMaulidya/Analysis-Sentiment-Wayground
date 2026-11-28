@@ -1,0 +1,162 @@
+{
+  "status": "FAIL",
+  "project": "Sentiment Analysis Wayground",
+  "model_artifact": "models\\final\\final_pipeline.joblib",
+  "dataset": "data\\pipeline_output\\stage3_final_labeled.csv",
+  "configuration": {
+    "split": "80:20",
+    "random_state": 42,
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final",
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "multiclass": {
+      "strategy": "ovo"
+    }
+  },
+  "checks": [
+    {
+      "name": "Final dataset validation",
+      "status": "PASS",
+      "details": "PASS"
+    },
+    {
+      "name": "best_config == final_config",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Artifact: final_pipeline.joblib",
+      "status": "PASS",
+      "details": "models\\final\\final_pipeline.joblib"
+    },
+    {
+      "name": "Artifact: metadata.json",
+      "status": "PASS",
+      "details": "models\\final\\metadata.json"
+    },
+    {
+      "name": "Artifact: final_model_evaluation.json",
+      "status": "PASS",
+      "details": "output\\experiments\\final_model_evaluation.json"
+    },
+    {
+      "name": "Artifact: final_classification_report.json",
+      "status": "PASS",
+      "details": "output\\experiments\\final_classification_report.json"
+    },
+    {
+      "name": "Artifact: final_confusion_matrix.csv",
+      "status": "PASS",
+      "details": "output\\experiments\\final_confusion_matrix.csv"
+    },
+    {
+      "name": "Artifact: final_holdout_predictions.csv",
+      "status": "PASS",
+      "details": "output\\experiments\\final_holdout_predictions.csv"
+    },
+    {
+      "name": "Model adalah sklearn Pipeline",
+      "status": "PASS",
+      "details": "Pipeline"
+    },
+    {
+      "name": "Pipeline memiliki TF-IDF",
+      "status": "PASS",
+      "details": "['tfidf', 'classifier']"
+    },
+    {
+      "name": "Pipeline memiliki classifier",
+      "status": "PASS",
+      "details": "['tfidf', 'classifier']"
+    },
+    {
+      "name": "TF-IDF parameters match final config",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Classifier menggunakan One-vs-One",
+      "status": "FAIL",
+      "details": "OneVsOneClassifier"
+    },
+    {
+      "name": "Metadata JSON valid",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Metadata: holdout_used_for_selection",
+      "status": "PASS",
+      "details": "False"
+    },
+    {
+      "name": "Metadata: holdout_evaluated_once",
+      "status": "PASS",
+      "details": "True"
+    },
+    {
+      "name": "Evaluation artifact valid",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Evaluation tidak memakai holdout untuk selection",
+      "status": "PASS",
+      "details": "False"
+    },
+    {
+      "name": "Holdout prediction columns",
+      "status": "PASS",
+      "details": "[]"
+    },
+    {
+      "name": "Prediction correctness consistent",
+      "status": "PASS",
+      "details": "computed=0.879085, stored=0.879085"
+    },
+    {
+      "name": "Prediction labels are valid",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Confusion matrix matches holdout size",
+      "status": "PASS",
+      "details": "cm=612, predictions=612"
+    },
+    {
+      "name": "Split is 80:20",
+      "status": "PASS",
+      "details": "0.8:0.2"
+    },
+    {
+      "name": "Random state is 42",
+      "status": "PASS",
+      "details": "42"
+    }
+  ],
+  "errors": [
+    "Classifier final bukan OneVsRestClassifier."
+  ],
+  "warnings": [],
+  "summary": {
+    "total_checks": 24,
+    "passed": 23,
+    "failed": 1
+  }
+}

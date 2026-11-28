@@ -1,0 +1,1725 @@
+{
+  "experiment": "nested_regularization_development",
+  "input_identity": {
+    "dataset_sha256": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "labeling_signature": "b14145d36007280575d4fb3e8664248a3d164ac3fb59f367ee55b67782039913",
+    "development_sha256": "b5a3d53efbad5c4baa81401e6992bffa7a475b21356b7f864cb71cb20684fcee",
+    "holdout_sha256": "a51736b16cd60396e78274a386fd51036fdc78831bd201e97b4c0fa4c8e0b3c5",
+    "dataset_rows": 2772,
+    "development_rows": 2216,
+    "holdout_rows": 556,
+    "random_state": 42,
+    "cv_folds": 5
+  },
+  "source": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\best_config.json",
+  "baseline_configuration": {
+    "tfidf": {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 2.0,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "multiclass": {
+      "strategy": "ovo",
+      "implementation": "OneVsOneClassifier"
+    },
+    "imbalance": {
+      "method": "none"
+    }
+  },
+  "methodology": {
+    "outer_cv": "shared_stratified_folds",
+    "inner_cv_folds": 3,
+    "selection_rule": "higher_macro_f1_with_baseline_neutral_f1_and_smaller_gap",
+    "holdout_used": false,
+    "confirmation": "outer_macro_f1_neutral_f1_and_expert_oof_guard"
+  },
+  "comparisons": {
+    "baseline": {
+      "oof": {
+        "accuracy": 0.8903429602888087,
+        "f1_macro": 0.8500911861126864,
+        "precision_macro": 0.8478854737150007,
+        "recall_macro": 0.8532175306740638,
+        "per_class": {
+          "negatif": {
+            "precision": 0.8658536585365854,
+            "recall": 0.8402366863905325,
+            "f1-score": 0.8528528528528528,
+            "support": 338.0
+          },
+          "netral": {
+            "precision": 0.7272727272727273,
+            "recall": 0.7853881278538812,
+            "f1-score": 0.7552140504939627,
+            "support": 438.0
+          },
+          "positif": {
+            "precision": 0.950530035335689,
+            "recall": 0.9340277777777778,
+            "f1-score": 0.9422066549912435,
+            "support": 1440.0
+          }
+        },
+        "folds": [
+          {
+            "fold": 1,
+            "train_size": 1772,
+            "validation_size": 444,
+            "train_f1_macro": 0.979440127316411,
+            "train_validation_gap": 0.12995439592433833,
+            "accuracy": 0.8896396396396397,
+            "f1_macro": 0.8494857313920726,
+            "precision_macro": 0.8425921977867793,
+            "recall_macro": 0.8569766290354526,
+            "per_class": {
+              "negatif": {
+                "precision": 0.8428571428571429,
+                "recall": 0.8676470588235294,
+                "f1-score": 0.855072463768116,
+                "support": 68.0
+              },
+              "netral": {
+                "precision": 0.7311827956989247,
+                "recall": 0.7727272727272727,
+                "f1-score": 0.7513812154696132,
+                "support": 88.0
+              },
+              "positif": {
+                "precision": 0.9537366548042705,
+                "recall": 0.9305555555555556,
+                "f1-score": 0.9420035149384886,
+                "support": 288.0
+              }
+            }
+          },
+          {
+            "fold": 2,
+            "train_size": 1773,
+            "validation_size": 443,
+            "train_f1_macro": 0.9819112281400174,
+            "train_validation_gap": 0.11064116843168181,
+            "accuracy": 0.909706546275395,
+            "f1_macro": 0.8712700597083356,
+            "precision_macro": 0.860434836519274,
+            "recall_macro": 0.8836371234317482,
+            "per_class": {
+              "negatif": {
+                "precision": 0.8450704225352113,
+                "recall": 0.8823529411764706,
+                "f1-score": 0.8633093525179856,
+                "support": 68.0
+              },
+              "netral": {
+                "precision": 0.7578947368421053,
+                "recall": 0.8275862068965517,
+                "f1-score": 0.7912087912087912,
+                "support": 87.0
+              },
+              "positif": {
+                "precision": 0.9783393501805054,
+                "recall": 0.9409722222222222,
+                "f1-score": 0.95929203539823,
+                "support": 288.0
+              }
+            }
+          },
+          {
+            "fold": 3,
+            "train_size": 1773,
+            "validation_size": 443,
+            "train_f1_macro": 0.9848499998476692,
+            "train_validation_gap": 0.1404444054420747,
+            "accuracy": 0.8848758465011287,
+            "f1_macro": 0.8444055944055945,
+            "precision_macro": 0.8473663174033671,
+            "recall_macro": 0.8441608444143941,
+            "per_class": {
+              "negatif": {
+                "precision": 0.8870967741935484,
+                "recall": 0.8088235294117647,
+                "f1-score": 0.8461538461538461,
+                "support": 68.0
+              },
+              "netral": {
+                "precision": 0.711340206185567,
+                "recall": 0.7931034482758621,
+                "f1-score": 0.75,
+                "support": 87.0
+              },
+              "positif": {
+                "precision": 0.9436619718309859,
+                "recall": 0.9305555555555556,
+                "f1-score": 0.9370629370629371,
+                "support": 288.0
+              }
+            }
+          },
+          {
+            "fold": 4,
+            "train_size": 1773,
+            "validation_size": 443,
+            "train_f1_macro": 0.9829413428932607,
+            "train_validation_gap": 0.12922163174291157,
+            "accuracy": 0.8961625282167043,
+            "f1_macro": 0.8537197111503492,
+            "precision_macro": 0.8616894719649494,
+            "recall_macro": 0.8471499824111763,
+            "per_class": {
+              "negatif": {
+                "precision": 0.8852459016393442,
+                "recall": 0.8059701492537313,
+                "f1-score": 0.84375,
+                "support": 67.0
+              },
+              "netral": {
+                "precision": 0.7582417582417582,
+                "recall": 0.7840909090909091,
+                "f1-score": 0.770949720670391,
+                "support": 88.0
+              },
+              "positif": {
+                "precision": 0.9415807560137457,
+                "recall": 0.9513888888888888,
+                "f1-score": 0.9464594127806563,
+                "support": 288.0
+              }
+            }
+          },
+          {
+            "fold": 5,
+            "train_size": 1773,
+            "validation_size": 443,
+            "train_f1_macro": 0.9865607559701449,
+            "train_validation_gap": 0.15496371095405626,
+            "accuracy": 0.871331828442438,
+            "f1_macro": 0.8315970450160887,
+            "precision_macro": 0.8305275279666594,
+            "recall_macro": 0.8341625207296849,
+            "per_class": {
+              "negatif": {
+                "precision": 0.875,
+                "recall": 0.835820895522388,
+                "f1-score": 0.8549618320610687,
+                "support": 67.0
+              },
+              "netral": {
+                "precision": 0.6804123711340206,
+                "recall": 0.75,
+                "f1-score": 0.7135135135135136,
+                "support": 88.0
+              },
+              "positif": {
+                "precision": 0.9361702127659575,
+                "recall": 0.9166666666666666,
+                "f1-score": 0.9263157894736842,
+                "support": 288.0
+              }
+            }
+          }
+        ]
+      },
+      "cv": {
+        "macro_f1_mean": 0.8500956283344883,
+        "macro_f1_std": 0.012933959683268622,
+        "paired_train_validation_gap_mean": 0.13304506249901255
+      },
+      "expert_oof": {
+        "rows": 243,
+        "accuracy": 0.8683127572016461,
+        "f1_macro": 0.6852911826506158,
+        "precision_macro": 0.6900412391924432,
+        "recall_macro": 0.6833315136295811,
+        "per_class": {
+          "negatif": {
+            "precision": 0.922077922077922,
+            "recall": 0.8255813953488372,
+            "f1-score": 0.8711656441717791,
+            "support": 86.0
+          },
+          "netral": {
+            "precision": 0.23529411764705882,
+            "recall": 0.26666666666666666,
+            "f1-score": 0.25,
+            "support": 15.0
+          },
+          "positif": {
+            "precision": 0.912751677852349,
+            "recall": 0.9577464788732394,
+            "f1-score": 0.9347079037800687,
+            "support": 142.0
+          }
+        }
+      }
+    },
+    "regularized": {
+      "oof": {
+        "accuracy": 0.8808664259927798,
+        "f1_macro": 0.8386947256520284,
+        "precision_macro": 0.8374594808356522,
+        "recall_macro": 0.842927515543427,
+        "per_class": {
+          "negatif": {
+            "precision": 0.8670886075949367,
+            "recall": 0.8106508875739645,
+            "f1-score": 0.8379204892966361,
+            "support": 338.0
+          },
+          "netral": {
+            "precision": 0.6946107784431138,
+            "recall": 0.7945205479452054,
+            "f1-score": 0.7412140575079872,
+            "support": 438.0
+          },
+          "positif": {
+            "precision": 0.9506790564689064,
+            "recall": 0.9236111111111112,
+            "f1-score": 0.9369496301514618,
+            "support": 1440.0
+          }
+        },
+        "folds": [
+          {
+            "fold": 1,
+            "train_size": 1772,
+            "validation_size": 444,
+            "train_f1_macro": 0.9789569933221317,
+            "train_validation_gap": 0.12593163360215243,
+            "accuracy": 0.8918918918918919,
+            "f1_macro": 0.8530253597199793,
+            "precision_macro": 0.8482443112954713,
+            "recall_macro": 0.85813403644286,
+            "per_class": {
+              "negatif": {
+                "precision": 0.855072463768116,
+                "recall": 0.8676470588235294,
+                "f1-score": 0.8613138686131386,
+                "support": 68.0
+              },
+              "netral": {
+                "precision": 0.7391304347826086,
+                "recall": 0.7727272727272727,
+                "f1-score": 0.7555555555555555,
+                "support": 88.0
+              },
+              "positif": {
+                "precision": 0.950530035335689,
+                "recall": 0.9340277777777778,
+                "f1-score": 0.9422066549912435,
+                "support": 288.0
+              }
+            }
+          },
+          {
+            "fold": 2,
+            "train_size": 1773,
+            "validation_size": 443,
+            "train_f1_macro": 0.9511266767809236,
+            "train_validation_gap": 0.09940439807058454,
+            "accuracy": 0.891647855530474,
+            "f1_macro": 0.851722278710339,
+            "precision_macro": 0.8372344542367861,
+            "recall_macro": 0.8722367778529035,
+            "per_class": {
+              "negatif": {
+                "precision": 0.8285714285714286,
+                "recall": 0.8529411764705882,
+                "f1-score": 0.8405797101449275,
+                "support": 68.0
+              },
+              "netral": {
+                "precision": 0.6981132075471698,
+                "recall": 0.8505747126436781,
+                "f1-score": 0.7668393782383419,
+                "support": 87.0
+              },
+              "positif": {
+                "precision": 0.9850187265917603,
+                "recall": 0.9131944444444444,
+                "f1-score": 0.9477477477477477,
+                "support": 288.0
+              }
+            }
+          },
+          {
+            "fold": 3,
+            "train_size": 1773,
+            "validation_size": 443,
+            "train_f1_macro": 0.9504428740187995,
+            "train_validation_gap": 0.11343444254022317,
+            "accuracy": 0.8781038374717833,
+            "f1_macro": 0.8370084314785763,
+            "precision_macro": 0.8437679067661213,
+            "recall_macro": 0.8358735256554729,
+            "per_class": {
+              "negatif": {
+                "precision": 0.8983050847457628,
+                "recall": 0.7794117647058824,
+                "f1-score": 0.8346456692913385,
+                "support": 68.0
+              },
+              "netral": {
+                "precision": 0.693069306930693,
+                "recall": 0.8045977011494253,
+                "f1-score": 0.7446808510638298,
+                "support": 87.0
+              },
+              "positif": {
+                "precision": 0.9399293286219081,
+                "recall": 0.9236111111111112,
+                "f1-score": 0.9316987740805605,
+                "support": 288.0
+              }
+            }
+          },
+          {
+            "fold": 4,
+            "train_size": 1773,
+            "validation_size": 443,
+            "train_f1_macro": 0.9776281607257545,
+            "train_validation_gap": 0.1434165594185649,
+            "accuracy": 0.8826185101580135,
+            "f1_macro": 0.8342116013071896,
+            "precision_macro": 0.8413915992823261,
+            "recall_macro": 0.8284964068546158,
+            "per_class": {
+              "negatif": {
+                "precision": 0.8688524590163934,
+                "recall": 0.7910447761194029,
+                "f1-score": 0.828125,
+                "support": 67.0
+              },
+              "netral": {
+                "precision": 0.717391304347826,
+                "recall": 0.75,
+                "f1-score": 0.7333333333333333,
+                "support": 88.0
+              },
+              "positif": {
+                "precision": 0.9379310344827586,
+                "recall": 0.9444444444444444,
+                "f1-score": 0.9411764705882353,
+                "support": 288.0
+              }
+            }
+          },
+          {
+            "fold": 5,
+            "train_size": 1773,
+            "validation_size": 443,
+            "train_f1_macro": 0.94908121261436,
+            "train_validation_gap": 0.13186882333608185,
+            "accuracy": 0.8600451467268623,
+            "f1_macro": 0.8172123892782781,
+            "precision_macro": 0.8243764879920485,
+            "recall_macro": 0.8198087843610232,
+            "per_class": {
+              "negatif": {
+                "precision": 0.8947368421052632,
+                "recall": 0.7611940298507462,
+                "f1-score": 0.8225806451612904,
+                "support": 67.0
+              },
+              "netral": {
+                "precision": 0.6363636363636364,
+                "recall": 0.7954545454545454,
+                "f1-score": 0.7070707070707071,
+                "support": 88.0
+              },
+              "positif": {
+                "precision": 0.9420289855072463,
+                "recall": 0.9027777777777778,
+                "f1-score": 0.9219858156028369,
+                "support": 288.0
+              }
+            }
+          }
+        ]
+      },
+      "cv": {
+        "macro_f1_mean": 0.8386360120988725,
+        "macro_f1_std": 0.01311106207044762,
+        "paired_train_validation_gap_mean": 0.12281117139352138
+      },
+      "expert_oof": {
+        "rows": 243,
+        "accuracy": 0.8641975308641975,
+        "f1_macro": 0.6927362707535122,
+        "precision_macro": 0.6964821964821964,
+        "recall_macro": 0.6978017978673071,
+        "per_class": {
+          "negatif": {
+            "precision": 0.9324324324324325,
+            "recall": 0.8023255813953488,
+            "f1-score": 0.8625,
+            "support": 86.0
+          },
+          "netral": {
+            "precision": 0.23809523809523808,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.2777777777777778,
+            "support": 15.0
+          },
+          "positif": {
+            "precision": 0.918918918918919,
+            "recall": 0.9577464788732394,
+            "f1-score": 0.9379310344827586,
+            "support": 142.0
+          }
+        }
+      }
+    }
+  },
+  "inner_search_by_fold": [
+    {
+      "fold": 1,
+      "selected": {
+        "parameters": {
+          "tfidf__ngram_range": [
+            1,
+            3
+          ],
+          "tfidf__min_df": 1,
+          "tfidf__max_features": 2000,
+          "classifier__estimator__C": 2.0
+        },
+        "f1_macro": 0.8323795385984726,
+        "f1_netral": 0.7223366116558735,
+        "gap": 0.14704789138961427
+      },
+      "inner_cv": [
+        {
+          "parameters": {},
+          "f1_macro": 0.8250202657118201,
+          "f1_netral": 0.7122334842379635,
+          "gap": 0.15582495758632617
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8129535858994723,
+          "f1_netral": 0.6970459249674236,
+          "gap": 0.1317512946209106
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8276410776878623,
+          "f1_netral": 0.721283516269324,
+          "gap": 0.13410992197571703
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8145457540137485,
+          "f1_netral": 0.7041593824634003,
+          "gap": 0.11121133146405844
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8283441837176547,
+          "f1_netral": 0.7278521451664903,
+          "gap": 0.11006177420317027
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8102717501484556,
+          "f1_netral": 0.6899086916905857,
+          "gap": 0.14480769568216767
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8185173374026152,
+          "f1_netral": 0.7072942982910546,
+          "gap": 0.15334281892773693
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8127300093572095,
+          "f1_netral": 0.6953652822763936,
+          "gap": 0.12258900832663433
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8292168623910161,
+          "f1_netral": 0.7269129106920307,
+          "gap": 0.1220565333869003
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 1,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 2.0
+          },
+          "f1_macro": 0.8323795385984726,
+          "f1_netral": 0.7223366116558735,
+          "gap": 0.14704789138961427
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 1,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8223584023940074,
+          "f1_netral": 0.7015790811528246,
+          "gap": 0.1522363580502859
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8160624305224604,
+          "f1_netral": 0.701396736605948,
+          "gap": 0.15513802104648824
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 2.0
+          },
+          "f1_macro": 0.8242535157686633,
+          "f1_netral": 0.7121961609328236,
+          "gap": 0.15151230259027057
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0,
+            "classifier__estimator__class_weight": "balanced"
+          },
+          "f1_macro": 0.816121526236723,
+          "f1_netral": 0.709878153125329,
+          "gap": 0.13042782403342
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "selected": {
+        "parameters": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 2000,
+          "classifier__estimator__C": 1.0,
+          "classifier__estimator__class_weight": "balanced"
+        },
+        "f1_macro": 0.804642940944393,
+        "f1_netral": 0.6978666556066596,
+        "gap": 0.14271181833496174
+      },
+      "inner_cv": [
+        {
+          "parameters": {},
+          "f1_macro": 0.7999613850527885,
+          "f1_netral": 0.6748614441883306,
+          "gap": 0.17894781295766218
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.7858717231056335,
+          "f1_netral": 0.6536848072562358,
+          "gap": 0.16002584483123372
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.7960072443669776,
+          "f1_netral": 0.6818683827501428,
+          "gap": 0.16223746827052066
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.7854712284534866,
+          "f1_netral": 0.664874913211942,
+          "gap": 0.1381718717254471
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.7917278279804901,
+          "f1_netral": 0.6791539491298528,
+          "gap": 0.14511182201915815
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.7834117045234047,
+          "f1_netral": 0.6400215858457327,
+          "gap": 0.16961568289786244
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.7974753689525208,
+          "f1_netral": 0.673975035431928,
+          "gap": 0.1718993309909221
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.7860428182257757,
+          "f1_netral": 0.6528787117022411,
+          "gap": 0.1458917444830454
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.7948983563552883,
+          "f1_netral": 0.678300722721664,
+          "gap": 0.150491361030043
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 1,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 2.0
+          },
+          "f1_macro": 0.8004988803439117,
+          "f1_netral": 0.6811791383219955,
+          "gap": 0.17889291121362616
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 1,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.7896195889474594,
+          "f1_netral": 0.6530767910801121,
+          "gap": 0.185292285480021
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.7956688312687504,
+          "f1_netral": 0.6692593219860559,
+          "gap": 0.17463960009104906
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 2.0
+          },
+          "f1_macro": 0.7960686005217678,
+          "f1_netral": 0.6791755415724978,
+          "gap": 0.17916837733665417
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0,
+            "classifier__estimator__class_weight": "balanced"
+          },
+          "f1_macro": 0.804642940944393,
+          "f1_netral": 0.6978666556066596,
+          "gap": 0.14271181833496174
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "selected": {
+        "parameters": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 2000,
+          "classifier__estimator__C": 1.5
+        },
+        "f1_macro": 0.8192361970870996,
+        "f1_netral": 0.722250151937652,
+        "gap": 0.12152278375599923
+      },
+      "inner_cv": [
+        {
+          "parameters": {},
+          "f1_macro": 0.817276266696405,
+          "f1_netral": 0.712522944527879,
+          "gap": 0.16406713044357638
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8116863225588792,
+          "f1_netral": 0.7006195182058347,
+          "gap": 0.13666951949191056
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8121266066559113,
+          "f1_netral": 0.7064964349727525,
+          "gap": 0.15102228713052956
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8108951563670446,
+          "f1_netral": 0.7074768017240478,
+          "gap": 0.11942567961483068
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8192361970870996,
+          "f1_netral": 0.722250151937652,
+          "gap": 0.12152278375599923
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8078753552722121,
+          "f1_netral": 0.6908305635026631,
+          "gap": 0.15820892693255237
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.811871049467458,
+          "f1_netral": 0.7069134898059702,
+          "gap": 0.16279120838756245
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8075715875873036,
+          "f1_netral": 0.7047322727021145,
+          "gap": 0.1318869594964244
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8106526611130151,
+          "f1_netral": 0.7096890789885831,
+          "gap": 0.13945108581744534
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 1,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 2.0
+          },
+          "f1_macro": 0.8125216786894378,
+          "f1_netral": 0.6975743488884917,
+          "gap": 0.1681999084317838
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 1,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8077217992470122,
+          "f1_netral": 0.6876624180972007,
+          "gap": 0.16938554429598465
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8119828894327569,
+          "f1_netral": 0.707133178474642,
+          "gap": 0.1632723730909148
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 2.0
+          },
+          "f1_macro": 0.8066323279785353,
+          "f1_netral": 0.702892195171413,
+          "gap": 0.1715800455588998
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0,
+            "classifier__estimator__class_weight": "balanced"
+          },
+          "f1_macro": 0.8121252790115245,
+          "f1_netral": 0.7035077400192606,
+          "gap": 0.13730319569018842
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "selected": {
+        "parameters": {
+          "tfidf__ngram_range": [
+            1,
+            2
+          ],
+          "tfidf__min_df": 2,
+          "tfidf__max_features": 2000,
+          "classifier__estimator__C": 1.5
+        },
+        "f1_macro": 0.8379534479337085,
+        "f1_netral": 0.7366273598349089,
+        "gap": 0.13168714104374646
+      },
+      "inner_cv": [
+        {
+          "parameters": {},
+          "f1_macro": 0.8323167498061858,
+          "f1_netral": 0.72089204720006,
+          "gap": 0.14882248188559355
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8252064362048378,
+          "f1_netral": 0.7121956867853525,
+          "gap": 0.12561791088679344
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.830067093224066,
+          "f1_netral": 0.7339350691958959,
+          "gap": 0.12979056431110567
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8199128170321176,
+          "f1_netral": 0.7127315940150165,
+          "gap": 0.10336998346817627
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8232730654485199,
+          "f1_netral": 0.7169137573728679,
+          "gap": 0.11035048807338121
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8215291311094565,
+          "f1_netral": 0.6999939973558554,
+          "gap": 0.13524178862953207
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8379534479337085,
+          "f1_netral": 0.7366273598349089,
+          "gap": 0.13168714104374646
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8193273591457425,
+          "f1_netral": 0.7040643300566077,
+          "gap": 0.11609283797173538
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8222922735949187,
+          "f1_netral": 0.7165976198234262,
+          "gap": 0.12328210184000359
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 1,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 2.0
+          },
+          "f1_macro": 0.8312632440883049,
+          "f1_netral": 0.7234003586884494,
+          "gap": 0.14468369766004355
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 1,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8286135463986836,
+          "f1_netral": 0.7157478318136311,
+          "gap": 0.14581217216765388
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8358304989403886,
+          "f1_netral": 0.7337414599313847,
+          "gap": 0.1328308721132585
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 2.0
+          },
+          "f1_macro": 0.8376354161576431,
+          "f1_netral": 0.7377089690491685,
+          "gap": 0.13462499552705445
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0,
+            "classifier__estimator__class_weight": "balanced"
+          },
+          "f1_macro": 0.8305493185116058,
+          "f1_netral": 0.7318893188931889,
+          "gap": 0.11176967960466355
+        }
+      ]
+    },
+    {
+      "fold": 5,
+      "selected": {
+        "parameters": {
+          "tfidf__ngram_range": [
+            1,
+            1
+          ],
+          "tfidf__min_df": 3,
+          "tfidf__max_features": 2000,
+          "classifier__estimator__C": 1.5
+        },
+        "f1_macro": 0.8264127815399495,
+        "f1_netral": 0.7254216285506155,
+        "gap": 0.11796730501895374
+      },
+      "inner_cv": [
+        {
+          "parameters": {},
+          "f1_macro": 0.8161730048230836,
+          "f1_netral": 0.7093933589097502,
+          "gap": 0.17077191945427841
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.825017096336731,
+          "f1_netral": 0.7168229680991135,
+          "gap": 0.12562062986667574
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8250306609990349,
+          "f1_netral": 0.7271277741865978,
+          "gap": 0.14086011743100693
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8208900902031754,
+          "f1_netral": 0.7166411208782756,
+          "gap": 0.11224171656182495
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              1
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8264127815399495,
+          "f1_netral": 0.7254216285506155,
+          "gap": 0.11796730501895374
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8089001508541799,
+          "f1_netral": 0.6950516428434234,
+          "gap": 0.15031023423766474
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8137056838904279,
+          "f1_netral": 0.7018277371647835,
+          "gap": 0.1619422595151396
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0
+          },
+          "f1_macro": 0.8029920987707945,
+          "f1_netral": 0.6807423480095186,
+          "gap": 0.133528650955731
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 3,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8087205709161053,
+          "f1_netral": 0.6961578533307818,
+          "gap": 0.14449037355435956
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 1,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 2.0
+          },
+          "f1_macro": 0.8177135193900793,
+          "f1_netral": 0.7135995473366097,
+          "gap": 0.16566976644936723
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 1,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8149381833795633,
+          "f1_netral": 0.7046777566184982,
+          "gap": 0.16498808908134346
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.5
+          },
+          "f1_macro": 0.8084220101353684,
+          "f1_netral": 0.6931013169780821,
+          "gap": 0.16767804924116167
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              3
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 2.0
+          },
+          "f1_macro": 0.8206706351666687,
+          "f1_netral": 0.7215426839234492,
+          "gap": 0.15872284364651398
+        },
+        {
+          "parameters": {
+            "tfidf__ngram_range": [
+              1,
+              2
+            ],
+            "tfidf__min_df": 2,
+            "tfidf__max_features": 2000,
+            "classifier__estimator__C": 1.0,
+            "classifier__estimator__class_weight": "balanced"
+          },
+          "f1_macro": 0.8162716798249385,
+          "f1_netral": 0.715777850330602,
+          "gap": 0.1346547947964408
+        }
+      ]
+    }
+  ],
+  "full_development_search": [
+    {
+      "parameters": {},
+      "f1_macro": 0.8409915807018732,
+      "f1_netral": 0.7414394579161138,
+      "gap": 0.14018471367670737
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          1
+        ],
+        "tfidf__min_df": 2,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 1.0
+      },
+      "f1_macro": 0.8235614327500209,
+      "f1_netral": 0.7200350832195266,
+      "gap": 0.1282977643519657
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          1
+        ],
+        "tfidf__min_df": 2,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 1.5
+      },
+      "f1_macro": 0.8329406760077792,
+      "f1_netral": 0.7463156631513629,
+      "gap": 0.1304688944432285
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          1
+        ],
+        "tfidf__min_df": 3,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 1.0
+      },
+      "f1_macro": 0.8271889325465857,
+      "f1_netral": 0.7293407721531376,
+      "gap": 0.10432360245535284
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          1
+        ],
+        "tfidf__min_df": 3,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 1.5
+      },
+      "f1_macro": 0.8303853069349647,
+      "f1_netral": 0.7313598097632438,
+      "gap": 0.11289074529668153
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          2
+        ],
+        "tfidf__min_df": 2,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 1.0
+      },
+      "f1_macro": 0.8255751916538167,
+      "f1_netral": 0.7212914061393391,
+      "gap": 0.13755779386125164
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          2
+        ],
+        "tfidf__min_df": 2,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 1.5
+      },
+      "f1_macro": 0.8305632750098098,
+      "f1_netral": 0.7368535007763893,
+      "gap": 0.14436444069725007
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          2
+        ],
+        "tfidf__min_df": 3,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 1.0
+      },
+      "f1_macro": 0.8225515669786385,
+      "f1_netral": 0.7186592462492328,
+      "gap": 0.11997015682344903
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          2
+        ],
+        "tfidf__min_df": 3,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 1.5
+      },
+      "f1_macro": 0.8320050908539924,
+      "f1_netral": 0.7346724233801066,
+      "gap": 0.12295585901655326
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          3
+        ],
+        "tfidf__min_df": 1,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 2.0
+      },
+      "f1_macro": 0.8409559650680837,
+      "f1_netral": 0.7447810400229423,
+      "gap": 0.13968040982617336
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          3
+        ],
+        "tfidf__min_df": 1,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 1.5
+      },
+      "f1_macro": 0.8379317783195853,
+      "f1_netral": 0.7410051251430562,
+      "gap": 0.13939157502202804
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          3
+        ],
+        "tfidf__min_df": 2,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 1.5
+      },
+      "f1_macro": 0.8326630552379558,
+      "f1_netral": 0.7380588302160364,
+      "gap": 0.1435076169263897
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          3
+        ],
+        "tfidf__min_df": 2,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 2.0
+      },
+      "f1_macro": 0.8365218238993816,
+      "f1_netral": 0.7417405750445689,
+      "gap": 0.1415917778895901
+    },
+    {
+      "parameters": {
+        "tfidf__ngram_range": [
+          1,
+          2
+        ],
+        "tfidf__min_df": 2,
+        "tfidf__max_features": 2000,
+        "classifier__estimator__C": 1.0,
+        "classifier__estimator__class_weight": "balanced"
+      },
+      "f1_macro": 0.8303946024663297,
+      "f1_netral": 0.7303916117154888,
+      "gap": 0.11835766675466468
+    }
+  ],
+  "full_development_selected": {
+    "parameters": {},
+    "f1_macro": 0.8409915807018732,
+    "f1_netral": 0.7414394579161138,
+    "gap": 0.14018471367670737
+  },
+  "candidate_confirmed_on_outer_cv": false,
+  "candidate_pipeline": null
+}

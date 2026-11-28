@@ -1,0 +1,3 @@
+dataset_index,reviewId,actual_sentiment,predicted_sentiment
+3,id-a,negatif,netral
+12,id-b,positif,positif

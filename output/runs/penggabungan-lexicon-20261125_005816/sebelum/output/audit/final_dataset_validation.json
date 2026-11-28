@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "dataset": "data\\pipeline_output\\stage3_final_labeled.csv",
+  "dataset_sha256": "4eebb505d209d50ea1c3b670a41122996c9a0d8bbab511a28959c7cbdc774be7",
+  "rows": 2780,
+  "columns": [
+    "tanggal",
+    "content",
+    "rating",
+    "appVersion",
+    "reviewId",
+    "processed_text",
+    "preprocessing_version",
+    "processed_clauses",
+    "sentiment_label",
+    "sentiment_score",
+    "sentiment_normalized",
+    "sentiment_label_inset",
+    "sentiment_score_normalized",
+    "labeling_method",
+    "labeling_signature",
+    "label_source",
+    "expert_validation_status",
+    "sentiment_label_expert",
+    "sentiment_label_final"
+  ],
+  "required_columns": [
+    "processed_text",
+    "sentiment_label_final"
+  ],
+  "text_column": "processed_text",
+  "label_column": "sentiment_label_final",
+  "checks": {
+    "empty_text": 0,
+    "empty_label": 0,
+    "invalid_labels": [],
+    "missing_classes": [],
+    "duplicate_review_id_rows": 0,
+    "duplicate_review_id_groups": 0,
+    "duplicate_processed_text_rows": 0,
+    "duplicate_processed_text_groups": 0,
+    "label_conflict_rows": 0,
+    "label_conflict_groups": 0
+  },
+  "class_distribution": {
+    "negatif": {
+      "count": 419,
+      "percentage": 15.0719
+    },
+    "netral": {
+      "count": 578,
+      "percentage": 20.7914
+    },
+    "positif": {
+      "count": 1783,
+      "percentage": 64.1367
+    }
+  },
+  "expert_validation": {
+    "label_column_present": true,
+    "status_column_present": true,
+    "validated_rows": 289,
+    "coverage_percentage": 10.3957
+  },
+  "errors": [],
+  "warnings": [],
+  "outputs": {
+    "report": "output\\audit\\final_dataset_validation.json",
+    "distribution": "output\\audit\\final_dataset_distribution.csv",
+    "duplicates": "output\\audit\\final_dataset_duplicates.csv",
+    "label_conflicts": "output\\audit\\final_dataset_label_conflicts.csv"
+  }
+}

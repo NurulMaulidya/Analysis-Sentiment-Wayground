@@ -1,0 +1,2 @@
+﻿reviewId;content;processed_text;sentiment_label;sentiment_score;sentiment_normalized;sentiment_label_inset;sentiment_score_normalized;labeling_method;labeling_signature;label_source;expert_validation_status;sentiment_label_expert;sentiment_label_final
+001;Bagus;bagus;Positif;2.0;2.0;Positif;2.0;Lexicon positif dan negatif terkurasi;b14145d36007280575d4fb3e8664248a3d164ac3fb59f367ee55b67782039913;InSet;Tidak tervalidasi;;Positif

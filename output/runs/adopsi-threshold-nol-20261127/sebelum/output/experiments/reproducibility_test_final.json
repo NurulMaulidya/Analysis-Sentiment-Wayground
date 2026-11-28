@@ -1,0 +1,86 @@
+{
+  "experiment": "reproducibility_test_final",
+  "verdict": "PASS",
+  "configuration_source": {
+    "exp3": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_3_tfidf_results.json",
+    "exp4": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_4_svm_results.json",
+    "exp5": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_5_class_imbalance_results.json",
+    "exp6": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_6_ovo_ovr_results.json",
+    "exp7": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_7_regularization_gap_constrained.json"
+  },
+  "final_configuration": {
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "imbalance": "none",
+    "multiclass": "ovo"
+  },
+  "random_state": 42,
+  "holdout_ratio": 0.2,
+  "number_of_runs": 3,
+  "dataset": {
+    "total_rows": 3060,
+    "development_rows": 2448,
+    "holdout_rows": 612,
+    "development_text_hash": "5865ac6c3f540a45d9ceca8f1a27ef66df95fe6cb87de7fb475ca9308e07af51",
+    "holdout_text_hash": "e694b6fd7df0a7e165b9da551b8f64bff7d503cfbd60afff33fa2544fbe0c8ff",
+    "holdout_label_hash": "0c3807bf54d02b3dbc736e46e372255bb6f0f9ebbda2ab3ec52ac65f180feb6f"
+  },
+  "runs": [
+    {
+      "run": 1,
+      "prediction_count": 612,
+      "prediction_hash": "8c73f2589bc5829ed3316a567b9f41385547001a362e40c3f1bd56e92d435b43",
+      "accuracy": 0.8790849673202614,
+      "f1_macro": 0.8386890442087589
+    },
+    {
+      "run": 2,
+      "prediction_count": 612,
+      "prediction_hash": "8c73f2589bc5829ed3316a567b9f41385547001a362e40c3f1bd56e92d435b43",
+      "accuracy": 0.8790849673202614,
+      "f1_macro": 0.8386890442087589
+    },
+    {
+      "run": 3,
+      "prediction_count": 612,
+      "prediction_hash": "8c73f2589bc5829ed3316a567b9f41385547001a362e40c3f1bd56e92d435b43",
+      "accuracy": 0.8790849673202614,
+      "f1_macro": 0.8386890442087589
+    }
+  ],
+  "run_consistency": {
+    "all_runs_identical": true,
+    "pairwise_comparison": [
+      {
+        "run_a": 1,
+        "run_b": 2,
+        "identical": true,
+        "different_predictions": 0
+      },
+      {
+        "run_a": 1,
+        "run_b": 3,
+        "identical": true,
+        "different_predictions": 0
+      }
+    ]
+  },
+  "existing_artifact": {
+    "status": "NOT_FOUND",
+    "match_with_run_1": null
+  }
+}

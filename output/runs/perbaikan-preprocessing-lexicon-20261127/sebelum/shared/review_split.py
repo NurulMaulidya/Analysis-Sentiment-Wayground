@@ -1,0 +1,72 @@
+"""Pembagian ulasan yang menjaga seluruh versi reviewId di partisi yang sama."""
+import numpy as np
+import pandas as pd
+from sklearn.model_selection import GroupShuffleSplit, StratifiedGroupKFold, StratifiedKFold, train_test_split
+
+
+def review_groups(frame):
+    if "reviewId" not in frame:
+        return None
+    review_ids = frame["reviewId"].fillna("").astype(str).str.strip()
+    if not review_ids[review_ids.ne("")].duplicated().any():
+        return None
+    codes, distinct = pd.factorize(review_ids.mask(review_ids.eq("")))
+    missing = codes < 0
+    codes[missing] = len(distinct) + np.arange(missing.sum())
+    return codes
+
+
+def cv_review_folds(frame, labels, *, n_splits, seed):
+    groups = review_groups(frame)
+    if groups is None:
+        splitter = StratifiedKFold(n_splits=n_splits, shuffle=True, random_state=seed)
+    else:
+        splitter = StratifiedGroupKFold(n_splits=n_splits, shuffle=True, random_state=seed)
+    return list(splitter.split(frame, labels, groups))
+
+
+def split_review_rows(frame, labels, *, test_size, seed, stratify):
+    groups = review_groups(frame)
+    if groups is None:
+        train, holdout = train_test_split(frame, test_size=test_size, random_state=seed,
+                                          stratify=labels if stratify else None)
+        return train, holdout, "train_test_split"
+
+    if stratify:
+        expected = labels.value_counts(normalize=True)
+        folds = cv_review_folds(frame, labels, n_splits=max(2, round(1 / test_size)), seed=seed)
+        train, holdout = min(folds, key=lambda pair: (
+            int(labels.iloc[pair[1]].nunique() < len(expected)),
+            abs(len(pair[1]) / len(frame) - test_size),
+            float((labels.iloc[pair[1]].value_counts(normalize=True).reindex(expected.index, fill_value=0)
+                   - expected).abs().sum()),
+        ))
+        method = "StratifiedGroupKFold"
+    else:
+        train, holdout = next(GroupShuffleSplit(n_splits=1, test_size=test_size, random_state=seed).split(frame, labels, groups))
+        method = "GroupShuffleSplit"
+    return frame.iloc[train], frame.iloc[holdout], method
+
+
+def shared_review_ids(development, holdout):
+    if "reviewId" not in development or "reviewId" not in holdout:
+        return set()
+    left, right = (set(frame["reviewId"].fillna("").astype(str).str.strip()) for frame in (development, holdout))
+    return (left & right) - {""}
+
+
+def rebind_review_split(canonical, development, holdout):
+    """Gunakan partisi ulasan yang sudah ditetapkan jika kohort mentah sama."""
+    keys = ["reviewId", "content"]
+    if any(not set(keys).issubset(frame.columns) for frame in (canonical, development, holdout)):
+        return None
+    current = pd.MultiIndex.from_frame(canonical[keys].fillna("").astype(str))
+    previous = pd.MultiIndex.from_frame(pd.concat([development[keys], holdout[keys]]).fillna("").astype(str))
+    if len(current) != len(previous) or not current.is_unique or not previous.is_unique:
+        return None
+    positions = current.get_indexer(previous)
+    if (positions < 0).any():
+        return None
+    train = canonical.iloc[positions[:len(development)]]
+    test = canonical.iloc[positions[len(development):]]
+    return None if shared_review_ids(train, test) else (train, test)

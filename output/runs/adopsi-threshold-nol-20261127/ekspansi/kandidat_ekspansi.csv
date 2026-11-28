@@ -1,0 +1,305 @@
+﻿kata,jumlah_ulasan_pengembangan,bobot_inset,bobot_oov,bobot_gabungan,sumber_kata_inset
+aplikasi,402,-4.0,,-4.0,aplikasi
+buat,243,1.0,,1.0,buat | buatan | membuat
+game,77,2.0,,2.0,game
+guru,54,3.0,,3.0,berguru | guru
+kalau,43,-1.0,,-1.0,kalau
+siswa,41,3.0,,3.0,siswa
+guna,38,1.0,,1.0,kegunaan | pengguna | penggunaan
+sekolah,37,3.0,,3.0,bersekolah | sekolah
+kelas,29,-3.0,,-3.0,kelas
+pakai,29,4.0,,4.0,berpakaian
+kadang,28,3.0,,3.0,kadang
+sekali,26,-1.0,,-1.0,sekali
+makin,23,2.0,,2.0,makin | semakin
+semua,23,-3.0,,-3.0,semua | semuanya
+apa,21,-2.0,,-2.0,apa | apaan | apalah | apanya
+salah,21,-4.0,,-4.0,bersalah | bersalahan | kesalahan | salah | salahku
+tugas,21,-1.0,,-1.0,menugaskan | petugas | tugas
+ilmu,20,4.0,,4.0,ilmu
+masuk,20,-3.0,,-3.0,kemasukan | masuk | termasuk
+oke,20,2.0,,2.0,ok | oke
+pas,20,3.0,,3.0,pas
+baru,16,4.0,,4.0,pembaruan | terbaru
+moga,16,1.0,,1.0,moga
+pencet,16,-2.0,,-2.0,kepencet | pencet
+harus,15,-5.0,,-5.0,harus
+gara,14,-4.0,,-4.0,gara
+teman,14,-3.0,,-3.0,berteman
+sendiri,13,-3.0,,-3.0,kesendirian | sendiri | sendirian
+kali,12,-3.0,,-3.0,dua kali
+murid,12,3.0,,3.0,murid
+paham,12,3.0,,3.0,memahami
+saja,12,-2.0,,-2.0,begitu saja | saja
+utama,12,4.0,,4.0,terutama
+cuma,11,-3.0,,-3.0,cuma
+dikit,11,-4.0,,-4.0,dikit
+kayak,10,-3.0,,-3.0,kayak | kayaknya
+cari,9,-3.0,,-3.0,cari | mencari | mencemari
+dah,9,-3.0,,-3.0,dah | dahlah
+hapus,9,-3.0,,-3.0,hapus | menghapus | penghapus | penghapusan
+ingin,9,3.0,,3.0,berkeinginan | menginginkan
+ngerjain,9,-2.0,,-2.0,ngerjain
+sedikit,9,-4.0,,-4.0,sedikit
+suruh,9,-2.0,,-2.0,disuruh | suruh
+gara gara,8,-5.0,,-5.0,gara-gara
+keluar,8,,-2.0,-2.0,keluar | keluaran | keluarkan | pengeluaran
+langsung,8,3.0,,3.0,langsung
+malas,8,-4.0,,-4.0,malas | males
+masalah,8,-4.0,,-4.0,masalah
+sistem,8,-4.0,,-4.0,sistem
+alhamdulillah,7,5.0,,5.0,alhamdulillah
+bagaimana,7,-2.0,,-2.0,bagaimana pun
+beda,7,-2.0,,-2.0,beda | berbeda | perbedaan
+mulai,6,1.0,,1.0,dimulai | mulai
+punya,6,3.0,,3.0,berpunya | mempunyai | punya
+siap,6,1.0,,1.0,bersiap | mempersiapkan | menyiapkan | persiapan | siap
+tiba,6,3.0,,3.0,ketibaan
+anjay,5,-3.0,,-3.0,anjay
+bahasa,5,-4.0,,-4.0,bahasa
+dukung,5,4.0,,4.0,dukung | dukungan | pendukung
+hanya,5,-3.0,,-3.0,hanya
+jauh,5,-3.0,,-3.0,jauh | menjauh | menjauhkan
+kasi,5,-3.0,,-3.0,kasi | kasian
+kode,5,-3.0,,-3.0,kode
+naik,5,1.0,,1.0,naik | naikkan
+rumah,5,3.0,,3.0,rumah
+seko,5,-3.0,,-3.0,seko
+tantang,5,-4.0,,-4.0,menantang | tantang
+allah,4,2.0,,2.0,allah | karena allah
+asah,4,-3.0,,-3.0,asah
+buku,4,-5.0,,-5.0,membukukan
+cipta,4,3.0,,3.0,ciptaan
+dasar,4,-4.0,,-4.0,berdasarkan | mendasar
+gatau,4,-1.0,,-1.0,gatau
+kadang kadang,4,3.0,,3.0,kadang-kadang
+kalah,4,-2.0,,-2.0,kalah | mengalah | mengalahkan
+lain,4,-4.0,,-4.0,berlainan | kelainan
+laksana,4,-3.0,,-3.0,melaksanakan | pelaksanaan
+mata,4,-2.0,,-2.0,mata | matanya
+minimal,4,-3.0,,-3.0,minimal
+sesuai,4,3.0,,3.0,penyesuaian | persesuaian | sesuai
+tempat,4,-3.0,,-3.0,menempati | tempat
+akses,3,2.0,,2.0,akses
+bagai,3,3.0,,3.0,berbagai
+bentuk,3,3.0,,3.0,bentuk | bentukan | berbentuk
+dikit dikit,3,-3.0,,-3.0,berdikit-dikit
+diri,3,-1.0,,-1.0,diri | dirimu
+gaada,3,-3.0,,-3.0,gaada
+gua,3,-3.0,,-3.0,gua
+hasil,3,3.0,,3.0,berhasil | hasil
+help,3,2.0,,2.0,help
+jaya,3,4.0,,4.0,berjaya | jaya | kejayaan
+join,3,1.0,,1.0,join
+kerjain,3,-3.0,,-3.0,kerjain
+mainin,3,-2.0,,-2.0,mainin
+mandiri,3,-3.0,,-3.0,mandiri
+metode,3,-5.0,,-5.0,metode
+panjang,3,2.0,,2.0,memanjang | panjang | perpanjangan
+parah,3,-5.0,,-5.0,memarahi | parah
+pasti,3,3.0,,3.0,pastikan
+perlu,3,2.0,,2.0,keperluan | perlu
+rasa,3,-2.0,,-2.0,merasa | rasa | sampai rasa
+solusi,3,3.0,,3.0,solusi | solusinya
+tau,3,-4.0,,-4.0,ketauan | tau
+terkadang,3,3.0,,3.0,terkadang
+tertawa,3,3.0,,3.0,tertawa | wkwkwk
+tua,3,-4.0,,-4.0,tua
+tutup,3,-2.0,,-2.0,menutup | penutup | penutupan | tertutup | tutup
+ubah,3,4.0,,4.0,perubahan
+analisis,2,4.0,,4.0,analisis
+anti,2,-2.0,,-2.0,anti
+bahan,2,-3.0,,-3.0,bahan | bersebelahan
+balik,2,-2.0,,-2.0,balik | berbalik | dibalik | kebalik | kesebalikan
+berkah,2,4.0,,4.0,berkah
+berkat,2,1.0,,1.0,berkat
+bikin,2,3.0,,3.0,bikinan
+bos,2,3.0,,3.0,bos
+bulan,2,-1.0,,-1.0,bulan
+cepet,2,2.0,,2.0,cepet
+dadak,2,3.0,,3.0,dadak
+gabut,2,-5.0,,-5.0,gabut
+gilir,2,3.0,,3.0,giliran
+haram,2,-3.0,,-3.0,mengharamkan
+ihh,2,-5.0,,-5.0,ihh
+info,2,-3.0,,-3.0,info
+inovasi,2,4.0,,4.0,inovasi
+inspirasi,2,-3.0,,-3.0,inspirasi
+jir,2,-3.0,,-3.0,jir
+kata kata,2,-4.0,,-4.0,kata-kata
+kejar,2,-3.0,,-3.0,kejar | mengejar | terkejar
+kocak,2,-2.0,,-2.0,kocak
+kualitas,2,4.0,,4.0,berkualitas | kualitas
+luas,2,2.0,,2.0,keluasan | luas | meluas
+maen,2,3.0,,3.0,maen
+milik,2,1.0,,1.0,dimiliki | milik | pemilik | pemilikan
+modern,2,3.0,,3.0,modern
+mungkin,2,-1.0,,-1.0,kemungkinan | mungkin
+musik,2,2.0,,2.0,musik
+nyari,2,-2.0,,-2.0,nyari
+nyontek,2,-5.0,,-5.0,nyontek
+paket,2,4.0,,4.0,paket
+perhati,2,4.0,,4.0,perhatian
+peringkat,2,4.0,,4.0,berperingkat
+poin,2,2.0,,2.0,kepoin | poin
+serang,2,-3.0,,-3.0,diserang | menyerang | serang | serangan
+singkat,2,-3.0,,-3.0,singkat
+tanya jawab,2,3.0,,3.0,tanya jawab
+teks,2,-3.0,,-3.0,teks
+tepat,2,3.0,,3.0,bertepat guna | bertepatan | tepat guna
+aamiin,1,2.0,,2.0,aamiin
+ada ada,1,-4.0,,-4.0,mengada-ada
+aksi,1,2.0,,2.0,aksi
+amit,1,-4.0,,-4.0,amit | pengamitan
+anak didik,1,3.0,,3.0,anak didik
+anak sekolah,1,3.0,,3.0,anak sekolah
+anjeng,1,-5.0,,-5.0,anjeng
+anjg,1,-5.0,,-5.0,anjg
+antap,1,-5.0,,-5.0,antap
+aspek,1,-3.0,,-3.0,aspek
+assalamualaikum,1,3.0,,3.0,assalamualaikum
+babi,1,-4.0,,-4.0,babi
+baby,1,2.0,,2.0,baby
+ban,1,-4.0,,-4.0,berbantah | pembantah
+bangsat,1,-5.0,,-5.0,bangsat
+banteng,1,-3.0,,-3.0,banteng
+benar benar,1,2.0,,2.0,benar-benar
+berandal,1,-5.0,,-5.0,berandalan
+bicara,1,-3.0,,-3.0,berbicara
+bismillah,1,4.0,,4.0,bismillah
+bokep,1,-5.0,,-5.0,bokep
+boong,1,-4.0,,-4.0,boong
+bujang,1,4.0,,4.0,bujang
+cape,1,-3.0,,-3.0,cape | kecapekan
+cek,1,-4.0,,-4.0,cek
+dana,1,4.0,,4.0,dana
+dedikasi,1,-3.0,,-3.0,berdedikasi
+desain,1,4.0,,4.0,desain
+dimarahin,1,-5.0,,-5.0,dimarahin
+duit,1,4.0,,4.0,berduit
+efek,1,3.0,,3.0,efek
+entah,1,-3.0,,-3.0,entah
+excited,1,-1.0,,-1.0,excited
+folder,1,-5.0,,-5.0,folder
+free,1,3.0,,3.0,free
+fresh,1,-2.0,,-2.0,fresh
+gado gado,1,-4.0,,-4.0,gado-gado
+ganda,1,-3.0,,-3.0,berganda | ganda
+garing,1,5.0,,5.0,garing
+gas,1,-4.0,,-4.0,gas
+gel,1,-3.0,,-3.0,gelis
+genap,1,-3.0,,-3.0,genap
+gugup,1,-5.0,,-5.0,gugup
+guys,1,1.0,,1.0,guys
+hack,1,-4.0,,-4.0,hack
+hadeh,1,-4.0,,-4.0,hadeh
+harga,1,3.0,,3.0,berharga | harga | penghargaan
+henti,1,-3.0,,-3.0,henti | memberhentikan | menghentikan | terhenti
+hi,1,1.0,,1.0,hi
+hitam,1,-4.0,,-4.0,hitam | menghitamkan
+injek,1,-3.0,,-3.0,injek
+irama,1,4.0,,4.0,berirama | irama
+iring,1,-3.0,,-3.0,iringan | pengiring
+iseng,1,-3.0,,-3.0,iseng
+jadi jadi,1,1.0,,1.0,menjadi-jadi
+jaman,1,-2.0,,-2.0,jaman
+jasa,1,4.0,,4.0,berjasa | jasa
+jelang,1,3.0,,3.0,jelang | menjelang
+judul,1,2.0,,2.0,judul
+jumat,1,2.0,,2.0,jumat
+kalimat,1,-3.0,,-3.0,kalimat
+karya,1,3.0,,3.0,berkarya | karya
+kawan,1,-3.0,,-3.0,berkawan | berkawanan
+kelompok,1,-5.0,,-5.0,kelompok
+kesan,1,4.0,,4.0,mengesankan
+ketes,1,-3.0,,-3.0,mengetes
+kini,1,3.0,,3.0,kini | terkini
+kipas,1,3.0,,3.0,mengipasi
+kontol,1,-5.0,,-5.0,kontol
+korupsi,1,-4.0,,-4.0,korupsi
+kreasi,1,3.0,,3.0,kreasi
+kuota,1,-2.0,,-2.0,kuota
+kurang_ajar,1,-5.0,,-5.0,kurang ajar
+lagi,1,-3.0,,-3.0,lagian
+lagu,1,2.0,,2.0,berlagu | lagu
+lambang,1,-3.0,,-3.0,lambang
+laper,1,-3.0,,-3.0,laper
+libur,1,3.0,,3.0,libur | liburan
+lik,1,-4.0,,-4.0,berlik
+lingkar,1,-3.0,,-3.0,lingkar
+live,1,3.0,,3.0,live
+luck,1,4.0,,4.0,luck
+makna,1,4.0,,4.0,bermakna | makna
+mamah,1,-4.0,,-4.0,mamah | memamah
+man,1,-1.0,,-1.0,man
+mantan,1,-3.0,,-3.0,mantan | mantannya
+meski,1,-2.0,,-2.0,meskipun
+milih,1,-2.0,,-2.0,milih
+minus,1,-3.0,,-3.0,minus
+miring,1,-4.0,,-4.0,miring
+miss,1,-4.0,,-4.0,miss
+mls,1,-4.0,,-4.0,mls
+monyet,1,-3.0,,-3.0,monyet
+mood,1,2.0,,2.0,mood
+mundur,1,-5.0,,-5.0,kemunduran
+music,1,1.0,,1.0,music
+nama,1,4.0,,4.0,bernama | kenamaan
+nang,1,-5.0,,-5.0,nang | nangis
+ngantuk,1,-2.0,,-2.0,ngantuk
+ngeri,1,-4.0,,-4.0,ngeri
+ngilang,1,-3.0,,-3.0,ngilang
+nila,1,2.0,,2.0,bernilai | nila
+nyenyak,1,-4.0,,-4.0,nyenyak
+nyuruh,1,-3.0,,-3.0,nyuruh
+olah,1,-4.0,,-4.0,memperolahkan
+ora,1,-3.0,,-3.0,ora
+pantau,1,2.0,,2.0,dipantau | pantau
+papas,1,-5.0,,-5.0,memapas
+paruh,1,-3.0,,-3.0,paruh | separuh
+pecah,1,-4.0,,-4.0,memecah
+penasaran,1,-3.0,,-3.0,penasaran
+penuh,1,-3.0,,-3.0,memenuhi
+perbaikan,1,3.0,,3.0,perbaikan
+plus,1,2.0,,2.0,plus
+poko,1,-2.0,,-2.0,pokonya
+pola,1,3.0,,3.0,berpola | pola
+potong,1,-2.0,,-2.0,memotong | potong | potongan | terpotong
+pucuk,1,-4.0,,-4.0,berpucuk
+raja,1,-3.0,,-3.0,kerajaan
+rana,1,4.0,,4.0,rana
+random,1,-4.0,,-4.0,random
+remaja,1,-2.0,,-2.0,remaja
+respons,1,2.0,,2.0,respon | respons
+ruok,1,-5.0,,-5.0,meruok
+saji,1,4.0,,4.0,bersaji | saji | sesaji | tersaji
+sama sekali,1,-3.0,,-3.0,sama sekali
+segi,1,-4.0,,-4.0,segi
+selamat,1,4.0,,4.0,selamat | selamatan
+sengaja,1,-2.0,,-2.0,bersengaja | sengaja
+sepenuh,1,-3.0,,-3.0,sepenuhnya
+seperti,1,-2.0,,-2.0,sepertinya
+serius,1,-5.0,,-5.0,serius
+sertifikat,1,-4.0,,-4.0,penyertifikatan
+sholat,1,5.0,,5.0,sholat
+sihh,1,-2.0,,-2.0,sihh
+smartphone,1,1.0,,1.0,smartphone
+suak,1,-2.0,,-2.0,suak
+suasana,1,4.0,,4.0,suasana
+tagih,1,-3.0,,-3.0,ketagihan | menagih | tagih
+tahun,1,-5.0,,-5.0,menahun
+tambak,1,-3.0,,-3.0,menambak | tambak
+teh,1,1.0,,1.0,teh
+tenaga,1,3.0,,3.0,bertenaga | tenaga
+terus terus,1,4.0,,4.0,terus-menerus
+timbul,1,-3.0,,-3.0,timbul
+tt,1,-2.0,,-2.0,tt
+tuhan,1,3.0,,3.0,tuhan
+tunjuk,1,-3.0,,-3.0,menunjukkan | pertunjuk | pertunjukan
+tuntut,1,-3.0,,-3.0,menuntut | tuntut
+tuntut ilmu,1,4.0,,4.0,menuntut ilmu | tuntut ilmu
+typo,1,-2.0,,-2.0,typo
+ukur,1,3.0,,3.0,pengukur | ukur
+undang,1,1.0,,1.0,undang | undangan
+why,1,-2.0,,-2.0,why
+yaaaa,1,1.0,,1.0,yaaaa
+yes,1,3.0,,3.0,yes

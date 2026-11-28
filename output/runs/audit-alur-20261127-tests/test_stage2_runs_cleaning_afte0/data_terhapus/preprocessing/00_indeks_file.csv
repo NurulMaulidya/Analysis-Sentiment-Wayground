@@ -1,0 +1,9 @@
+﻿tahap,kode,jumlah,file,status_arsip
+Teks masukan kosong,input,0,00_masukan_kosong.csv,Tersedia
+Cleaning,1_cleaning,1,01_cleaning.csv,Tersedia
+Case Folding,2_case_folding,0,02_case_folding.csv,Tersedia
+Tokenizing,3_tokenizing,0,03_tokenizing.csv,Tersedia
+Normalisasi Slang + Phrase,4_normalization,0,04_normalization.csv,Tersedia
+Negation Handling,5_negation,0,05_negation.csv,Tersedia
+Stopword Removal,6_stopwords,0,06_stopwords.csv,Tersedia
+Stemming,7_stemming,0,07_stemming.csv,Tersedia

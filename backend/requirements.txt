@@ -1,0 +1,31 @@
+# Sentiment Analysis Wayground - Backend Requirements
+
+# Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+flask-sqlalchemy==3.1.1
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+# NOTE: Must use sklearn==1.7.2 to be compatible with trained model
+# The final_pipeline.joblib was trained with sklearn 1.7.2
+scikit-learn==1.7.2
+imbalanced-learn==0.14.2
+
+# NLP - Indonesian
+Sastrawi==1.0.1
+
+# Web Scraping (for scraper.py)
+google-play-scraper==1.2.6
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+wordcloud==1.9.2
+
+# Progress Bar
+tqdm==4.66.1
+
+# Utilities
+python-dotenv==1.0.0

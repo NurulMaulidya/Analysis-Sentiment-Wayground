@@ -1,0 +1,64 @@
+{
+  "purpose": "Visualisasi eksploratif PCA/t-SNE dan visualisasi pendukung SVM 2D.",
+  "dataset": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+  "canonical_rows": 2772,
+  "development_rows": 2216,
+  "holdout_rows_excluded": 556,
+  "holdout_used": false,
+  "random_state": 42,
+  "tfidf_source": "models/final/final_pipeline.joblib",
+  "pca_visualization": {
+    "samples": 1200,
+    "explained_variance_pc1": 2.0506203876006612,
+    "explained_variance_pc2": 1.4659648026358574,
+    "explained_variance_total": 3.5165851902365186,
+    "class_counts": {
+      "negatif": 169,
+      "netral": 238,
+      "positif": 793
+    }
+  },
+  "pca_3d_visualization": {
+    "samples": 1200,
+    "explained_variance": [
+      2.050619923731852,
+      1.46600382873181,
+      1.3798540480630643
+    ],
+    "total_explained_variance": 4.896477800526727
+  },
+  "tsne": {
+    "samples": 600,
+    "perplexity": 30,
+    "pre_tsne_svd_components": 50
+  },
+  "svm_2d_visualization": {
+    "purpose": "Binary Linear SVM khusus visualisasi positif vs negatif.",
+    "classes": [
+      "negatif",
+      "positif"
+    ],
+    "kernel": "linear",
+    "C": 2.0,
+    "samples": 1778,
+    "negative_samples": 338,
+    "positive_samples": 1440,
+    "support_vectors": 678,
+    "support_vector_ratio": 0.3813273340832396,
+    "accuracy_diagnostic": 0.8098987626546682,
+    "macro_f1_diagnostic": 0.44748290863890616,
+    "w": [
+      3.309944532237097e-06,
+      -5.196052108469296e-06
+    ],
+    "b": 0.999999951909565,
+    "norm_w": 6.160737806498055e-06,
+    "half_margin": 162318.22087043655,
+    "margin_width": 324636.4417408731,
+    "pca_explained_variance": [
+      0.02076662374691879,
+      0.015876348967066505
+    ]
+  },
+  "methodological_note": "PCA/t-SNE adalah visualisasi eksploratif. SVM 2D bukan model multiclass final. Holdout 612 baris tidak digunakan."
+}

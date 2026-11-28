@@ -1,0 +1,5 @@
+﻿reviewId,userName,content,rating,thumbsUpCount,at,appVersion,replyContent,repliedAt,platform,packageName,language_source,scraped_at,pass_name,batch,language_detected,language_confidence,language_keep
+001,,Bagus,5,0,2024-01-01,,,,Google Play Store,com.quizizz_mobile,id,2026-11-27 15:51:32.744501,,,id_or_mixed,0.0,True
+001,,Seru,5,0,2026-06-30,,,,Google Play Store,com.quizizz_mobile,id,2026-11-27 15:51:32.744501,,,id_or_mixed,0.0,True
+002,,BAGUS,5,0,2026-06-30,,,,Google Play Store,com.quizizz_mobile,id,2026-11-27 15:51:32.744501,,,id_or_mixed,0.0,True
+003,,,4,0,2026-06-30,,,,Google Play Store,com.quizizz_mobile,id,2026-11-27 15:51:32.744501,,,empty,0.0,True

@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-11-24T23:44:46.581196+07:00",
+  "experiments": [
+    {
+      "experiment": 7,
+      "name": "Regularization / Generalization Gap",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\runs\\20261124_234327_898601\\artifacts\\experiment_7_regularization_gap_constrained.json",
+          "size_bytes": 7363,
+          "cv_macro_f1": 0.859795492693142,
+          "selection_status": "REFERENCE_RETAINED",
+          "C": 2.0
+        },
+        {
+          "file": "output\\experiments\\runs\\20261124_234327_898601\\artifacts\\experiment_7_regularization_gap_constrained.csv",
+          "size_bytes": 1908
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 77.846
+    }
+  ]
+}

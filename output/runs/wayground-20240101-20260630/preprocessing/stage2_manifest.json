@@ -1,0 +1,16 @@
+{
+  "fingerprint": {
+    "input_sha256": "3a53e451922d6ef230636a05f0f95bda85ecb925c4f3b2ca428e0286a673760f",
+    "files_sha256": {
+      "shared\\preprocessing.py": "d3d014526b094a087bcb58474a037be6d6630f94e35a380c73f3aa0c62140d13",
+      "pipeline\\clean_data.py": "0c0d3a879404032c38f3f4e382e20b2ef5dc5bf3c200c31caa5d85016366d4f6",
+      "pipeline\\run_pipeline.py": "6d3bb1e200d86a5ab28847a762a6e525983134571c113c1b9508c805c8503965",
+      "shared\\constants.py": "f9402738bf6e7ff8f1b9cc03bc48f81a8752d8ae826747ec1c4bfb043505d557",
+      "shared\\stemmer.py": "fc1621b4b8528a2bd4fe74e76bd4cce01519aad59bb2764e16567c19abb6d4be",
+      "data\\slang_dict.json": "54328920d46e8ba548d46034ac21bf68c4406cd5362e641ecb053a6787165dba",
+      "data\\normalization_dict.json": "3c318e209410a1fdf48fb7dcaeb2b5c7178d4526a9de7d275dcfa8f7ced60afb"
+    }
+  },
+  "input_rows": 3116,
+  "cleaned_rows": 2825
+}

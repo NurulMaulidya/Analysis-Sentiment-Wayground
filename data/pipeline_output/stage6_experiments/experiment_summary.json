@@ -1,0 +1,35 @@
+{
+  "stage": 6,
+  "identity": {
+    "dataset_sha256": "630cdfedd3445270977ff87e430a8c507537a22588f77fba2fb80f76d7c75353",
+    "development_sha256": "f387816105d317f355c7988e14ee9da7a2c383231529ad54600884c5bb161c3c",
+    "config_sha256": "c9d15971a9aa011bbbd6443cae5cb8aa6a4bdaa735055ea448dec61fe9c24870",
+    "cv_folds": 5
+  },
+  "method": "Cross-validation konfigurasi terkunci",
+  "development_rows": 2216,
+  "holdout_used_for_selection": false,
+  "configuration_source": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\best_config.json",
+  "cv": {
+    "accuracy": {
+      "mean": 0.8930520814267993,
+      "folds": [
+        0.8896396396396397,
+        0.8939051918735892,
+        0.8893905191873589,
+        0.8984198645598194,
+        0.8939051918735892
+      ]
+    },
+    "f1_macro": {
+      "mean": 0.8542994327538025,
+      "folds": [
+        0.8515692376988343,
+        0.8464841108857337,
+        0.8451762476245938,
+        0.8626034984222469,
+        0.8656640691376035
+      ]
+    }
+  }
+}

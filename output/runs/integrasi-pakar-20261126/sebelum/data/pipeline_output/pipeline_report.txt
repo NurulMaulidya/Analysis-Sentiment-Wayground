@@ -1,0 +1,56 @@
+================================================================================
+LAPORAN PIPELINE ANALISIS SENTIMEN
+Generated: 2026-10-15 09:55:05
+================================================================================
+
+## DATASET SUMMARY
+--------------------------------------------------
+Total samples: 2936
+Training samples: 2348
+Test samples: 588
+
+## MODEL CONFIGURATION
+--------------------------------------------------
+Algorithm: SVM
+Kernel: sigmoid
+C: 100.0
+Gamma: 0.1
+Class Weight: None
+
+## EVALUATION METRICS
+--------------------------------------------------
+Accuracy: 0.9337
+Macro Precision: 0.8832
+Macro Recall: 0.8994
+Macro F1-Score: 0.8911
+Weighted F1-Score: 0.9344
+
+## PER-CLASS METRICS
+--------------------------------------------------
+
+Positif:
+  Precision: 0.9778
+  Recall:    0.9613
+  F1-Score: 0.9695
+  Support:   413
+
+Netral:
+  Precision: 0.8247
+  Recall:    0.8696
+  F1-Score: 0.8466
+  Support:   92
+
+Negatif:
+  Precision: 0.8471
+  Recall:    0.8675
+  F1-Score: 0.8571
+  Support:   83
+
+## CONFUSION MATRIX
+--------------------------------------------------
+               Positif      Netral     Negatif
+     Positif       397          10           6
+      Netral         5          80           7
+     Negatif         4           7          72
+
+================================================================================

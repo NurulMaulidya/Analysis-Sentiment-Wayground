@@ -1,0 +1,247 @@
+{
+  "experiment": "experiment_7_regularization_final",
+  "purpose": [
+    "Evaluate effect of SVM C",
+    "Use Experiment 3-6 as locked base configuration",
+    "Diagnose train-CV generalization gap",
+    "Keep holdout isolated"
+  ],
+  "configuration_source": {
+    "exp3": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_3_tfidf_results.json",
+    "exp4": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_4_svm_results.json",
+    "exp5": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_5_class_imbalance_results.json",
+    "exp6": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_6_ovo_ovr_results.json"
+  },
+  "dataset": {
+    "total_samples": 3060,
+    "development_samples": 2448,
+    "holdout_samples": 612,
+    "holdout_used_for_selection": false
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true
+  },
+  "cv": {
+    "folds": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "locked_configuration": {
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "imbalance": "none",
+    "multiclass": "ovo"
+  },
+  "c_candidates": [
+    0.01,
+    0.1,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "selection_rule": {
+    "primary": "CV Macro F1 mean descending",
+    "secondary": "CV Macro F1 standard deviation ascending",
+    "tertiary": "lower C",
+    "holdout": "reserved for final evaluation"
+  },
+  "best_by_exp7": {
+    "C": 1.5,
+    "kernel": "linear",
+    "gamma": "scale",
+    "class_weight": null,
+    "train_accuracy": 0.9750816993464052,
+    "train_macro_f1": 0.9686985437382901,
+    "cv_accuracy_mean": 0.8786686699219566,
+    "cv_macro_f1_mean": 0.8489130667536283,
+    "cv_macro_f1_std": 0.025793131659888162,
+    "train_cv_gap": 0.1197854769846618,
+    "train_cv_gap_pp": 11.97854769846618,
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "multiclass": "ovo",
+    "imbalance": "none"
+  },
+  "comparison_with_exp4": {
+    "exp4_C": 1.5,
+    "winner_is_same_as_exp4": true,
+    "note": "Experiment 7 is diagnostic. Final model configuration should only change if the stated model-selection policy explicitly permits it."
+  },
+  "results": [
+    {
+      "C": 0.01,
+      "kernel": "linear",
+      "gamma": "scale",
+      "class_weight": null,
+      "train_accuracy": 0.5841503267973857,
+      "train_macro_f1": 0.2458311844593433,
+      "cv_accuracy_mean": 0.5841509118985018,
+      "cv_macro_f1_mean": 0.24583128256290876,
+      "cv_macro_f1_std": 0.00017364887645101573,
+      "train_cv_gap": -9.810356546569032e-08,
+      "train_cv_gap_pp": -9.810356546569032e-06,
+      "tfidf": {
+        "max_features": 3000,
+        "ngram_range": [
+          1,
+          1
+        ],
+        "sublinear_tf": true,
+        "min_df": 1,
+        "max_df": 0.9
+      },
+      "multiclass": "ovo",
+      "imbalance": "none"
+    },
+    {
+      "C": 0.1,
+      "kernel": "linear",
+      "gamma": "scale",
+      "class_weight": null,
+      "train_accuracy": 0.6511437908496732,
+      "train_macro_f1": 0.41157131823892973,
+      "cv_accuracy_mean": 0.6266257668711657,
+      "cv_macro_f1_mean": 0.35753736566574384,
+      "cv_macro_f1_std": 0.024472175681774313,
+      "train_cv_gap": 0.054033952573185884,
+      "train_cv_gap_pp": 5.403395257318588,
+      "tfidf": {
+        "max_features": 3000,
+        "ngram_range": [
+          1,
+          1
+        ],
+        "sublinear_tf": true,
+        "min_df": 1,
+        "max_df": 0.9
+      },
+      "multiclass": "ovo",
+      "imbalance": "none"
+    },
+    {
+      "C": 0.5,
+      "kernel": "linear",
+      "gamma": "scale",
+      "class_weight": null,
+      "train_accuracy": 0.9309640522875817,
+      "train_macro_f1": 0.9134553487273616,
+      "cv_accuracy_mean": 0.852125537331497,
+      "cv_macro_f1_mean": 0.811751657807838,
+      "cv_macro_f1_std": 0.02184480903563874,
+      "train_cv_gap": 0.10170369091952358,
+      "train_cv_gap_pp": 10.170369091952358,
+      "tfidf": {
+        "max_features": 3000,
+        "ngram_range": [
+          1,
+          1
+        ],
+        "sublinear_tf": true,
+        "min_df": 1,
+        "max_df": 0.9
+      },
+      "multiclass": "ovo",
+      "imbalance": "none"
+    },
+    {
+      "C": 1.0,
+      "kernel": "linear",
+      "gamma": "scale",
+      "class_weight": null,
+      "train_accuracy": 0.9603758169934641,
+      "train_macro_f1": 0.951010635979776,
+      "cv_accuracy_mean": 0.8713158883185175,
+      "cv_macro_f1_mean": 0.8396894683335475,
+      "cv_macro_f1_std": 0.030617149370763957,
+      "train_cv_gap": 0.11132116764622846,
+      "train_cv_gap_pp": 11.132116764622847,
+      "tfidf": {
+        "max_features": 3000,
+        "ngram_range": [
+          1,
+          1
+        ],
+        "sublinear_tf": true,
+        "min_df": 1,
+        "max_df": 0.9
+      },
+      "multiclass": "ovo",
+      "imbalance": "none"
+    },
+    {
+      "C": 1.5,
+      "kernel": "linear",
+      "gamma": "scale",
+      "class_weight": null,
+      "train_accuracy": 0.9750816993464052,
+      "train_macro_f1": 0.9686985437382901,
+      "cv_accuracy_mean": 0.8786686699219566,
+      "cv_macro_f1_mean": 0.8489130667536283,
+      "cv_macro_f1_std": 0.025793131659888162,
+      "train_cv_gap": 0.1197854769846618,
+      "train_cv_gap_pp": 11.97854769846618,
+      "tfidf": {
+        "max_features": 3000,
+        "ngram_range": [
+          1,
+          1
+        ],
+        "sublinear_tf": true,
+        "min_df": 1,
+        "max_df": 0.9
+      },
+      "multiclass": "ovo",
+      "imbalance": "none"
+    },
+    {
+      "C": 2.0,
+      "kernel": "linear",
+      "gamma": "scale",
+      "class_weight": null,
+      "train_accuracy": 0.9803921568627451,
+      "train_macro_f1": 0.975088984195045,
+      "cv_accuracy_mean": 0.8770310087225074,
+      "cv_macro_f1_mean": 0.8460475559633022,
+      "cv_macro_f1_std": 0.02806559644058024,
+      "train_cv_gap": 0.1290414282317428,
+      "train_cv_gap_pp": 12.904142823174281,
+      "tfidf": {
+        "max_features": 3000,
+        "ngram_range": [
+          1,
+          1
+        ],
+        "sublinear_tf": true,
+        "min_df": 1,
+        "max_df": 0.9
+      },
+      "multiclass": "ovo",
+      "imbalance": "none"
+    }
+  ]
+}

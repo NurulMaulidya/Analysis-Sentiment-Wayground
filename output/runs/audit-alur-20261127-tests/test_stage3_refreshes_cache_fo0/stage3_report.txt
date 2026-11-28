@@ -1,0 +1,14 @@
+================================================================================
+LAPORAN PELABELAN SENTIMEN
+================================================================================
+
+[DISTRIBUSI SENTIMEN KESELURUHAN]
+  Positif   :     1 (100.00%)
+  Netral    :     0 ( 0.00%)
+  Negatif   :     0 ( 0.00%)
+
+[STATISTIK SKOR]
+  Skor Total - Mean: 2.0000, Std: nan
+  Skor Normalisasi - Mean: 2.0000, Std: nan
+  Threshold Netral: 0.0
+================================================================================

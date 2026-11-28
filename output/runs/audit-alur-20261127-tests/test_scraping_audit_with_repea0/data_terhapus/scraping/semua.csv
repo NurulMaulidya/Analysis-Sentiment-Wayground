@@ -1,0 +1,4 @@
+﻿source_row,reviewId,at,rating,content,appVersion,pass_name,batch,language_detected,language_confidence,status,reason,matched_reviewId,matched_source_row
+3,002,2026-06-30,5,BAGUS,,,,id_or_mixed,0.0,DROP_DUPLICATE_CONTENT,Teks mentah sama setelah normalisasi,001,1
+4,003,2026-06-30,4,,,,,empty,0.0,DROP_EMPTY_CONTENT,Konten mentah kosong,,
+5,004,2026-07-01,5,Kuis,,,,id_or_mixed,0.0,DROP_PERIOD,Tanggal di luar periode penelitian atau tidak valid,,

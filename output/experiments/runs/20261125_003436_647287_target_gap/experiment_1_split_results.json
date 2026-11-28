@@ -1,0 +1,203 @@
+{
+  "experiment": "experiment_1_split_ratio_sensitivity",
+  "version": "stage5_development_shared_validation_folds",
+  "input_identity": {
+    "dataset_sha256": "4eebb505d209d50ea1c3b670a41122996c9a0d8bbab511a28959c7cbdc774be7",
+    "labeling_signature": "35556cd8aa83a4c5672c24c09b9d243881fe3e56e5374592103beb8a729b1137",
+    "development_sha256": "3e318d4120d4c08f7d6002567e4a637d9174c5a971fd8d58144817f92d53a3fc",
+    "holdout_sha256": "bf5b545c2d8764f4278f6c651d96f70bc1d5866c6094f7e76d05e4bda60ff600",
+    "dataset_rows": 2780,
+    "development_rows": 2224,
+    "holdout_rows": 556,
+    "random_state": 42,
+    "cv_folds": 5
+  },
+  "dataset": {
+    "total_samples": 2780,
+    "development_rows": 2224,
+    "reserved_holdout_rows": 556,
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final"
+  },
+  "configuration": {
+    "config_source": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\best_config.json",
+    "dataset_source": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "multiclass": "ovo",
+    "imbalance": "none"
+  },
+  "methodology": {
+    "ratio_scope": "fraction_of_each_development_cv_training_fold",
+    "same_validation_folds": true,
+    "holdout_used_for_selection": false,
+    "development_holdout_ratio": "Stage 5",
+    "selection_method": "highest_cv_macro_f1_then_lower_std",
+    "cv_folds": 5
+  },
+  "test_set_used_for_selection": false,
+  "results": [
+    {
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "training_pool_rows_per_fold": [
+        1779,
+        1779,
+        1779,
+        1779,
+        1780
+      ],
+      "train_samples_per_fold": [
+        1245,
+        1245,
+        1245,
+        1245,
+        1246
+      ],
+      "same_validation_fold_rows": [
+        445,
+        445,
+        445,
+        445,
+        444
+      ],
+      "cv_f1_macro_mean": 0.8163549527719927,
+      "cv_f1_macro_std": 0.021171537758681042,
+      "cv_scores": [
+        0.825274436807942,
+        0.8539939007388612,
+        0.8022211144865697,
+        0.8032635477945171,
+        0.7970217640320735
+      ],
+      "test_set_used": false,
+      "rank": 3,
+      "selected": false
+    },
+    {
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "training_pool_rows_per_fold": [
+        1779,
+        1779,
+        1779,
+        1779,
+        1780
+      ],
+      "train_samples_per_fold": [
+        1423,
+        1423,
+        1423,
+        1423,
+        1424
+      ],
+      "same_validation_fold_rows": [
+        445,
+        445,
+        445,
+        445,
+        444
+      ],
+      "cv_f1_macro_mean": 0.8227130701656048,
+      "cv_f1_macro_std": 0.022954926549817328,
+      "cv_scores": [
+        0.8366785787365898,
+        0.8590162560750795,
+        0.7934278848270025,
+        0.8169069649330226,
+        0.8075356662563289
+      ],
+      "test_set_used": false,
+      "rank": 2,
+      "selected": false
+    },
+    {
+      "train_ratio": 0.9,
+      "test_ratio": 0.1,
+      "training_pool_rows_per_fold": [
+        1779,
+        1779,
+        1779,
+        1779,
+        1780
+      ],
+      "train_samples_per_fold": [
+        1601,
+        1601,
+        1601,
+        1601,
+        1602
+      ],
+      "same_validation_fold_rows": [
+        445,
+        445,
+        445,
+        445,
+        444
+      ],
+      "cv_f1_macro_mean": 0.8273055696347338,
+      "cv_f1_macro_std": 0.022502418701616168,
+      "cv_scores": [
+        0.820928599456133,
+        0.8710251704205954,
+        0.8128556900464735,
+        0.8232377763351214,
+        0.8084806119153454
+      ],
+      "test_set_used": false,
+      "rank": 1,
+      "selected": true
+    }
+  ],
+  "selected_result": {
+    "train_ratio": 0.9,
+    "test_ratio": 0.1,
+    "training_pool_rows_per_fold": [
+      1779,
+      1779,
+      1779,
+      1779,
+      1780
+    ],
+    "train_samples_per_fold": [
+      1601,
+      1601,
+      1601,
+      1601,
+      1602
+    ],
+    "same_validation_fold_rows": [
+      445,
+      445,
+      445,
+      445,
+      444
+    ],
+    "cv_f1_macro_mean": 0.8273055696347338,
+    "cv_f1_macro_std": 0.022502418701616168,
+    "cv_scores": [
+      0.820928599456133,
+      0.8710251704205954,
+      0.8128556900464735,
+      0.8232377763351214,
+      0.8084806119153454
+    ],
+    "test_set_used": false,
+    "rank": 1,
+    "selected": true
+  }
+}

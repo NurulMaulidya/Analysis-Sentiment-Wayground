@@ -1,0 +1,3 @@
+﻿tahap,kode,jumlah,file,status_arsip
+Teks hasil preprocessing kosong,DROP_EMPTY_AFTER_PREPROCESSING,48,01_teks_kosong.csv,Tersedia
+Duplikat teks hasil preprocessing,DROP_DUPLICATE_PROCESSED_TEXT,288,02_duplikat_teks.csv,Tersedia

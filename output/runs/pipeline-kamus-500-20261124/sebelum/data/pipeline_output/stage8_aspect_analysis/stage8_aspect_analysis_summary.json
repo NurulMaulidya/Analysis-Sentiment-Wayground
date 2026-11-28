@@ -1,0 +1,20 @@
+{
+  "stage": 8,
+  "description": "Final aspect analysis",
+  "scripts_executed": [
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\pipeline\\per_aspect_analysis.py",
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\scripts\\evaluasi_per_aspek.py"
+  ],
+  "artifacts": [
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\stage4_aspects.csv",
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\stage4_aspects_summary.xlsx",
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\aspect_sentiment_summary.json",
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\per_aspect_results.json",
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\per_aspect_summary.csv",
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\per_aspect_evaluation_summary.csv",
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\per_aspect_evaluation.json",
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\expert_comparison.csv",
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\labeling_validation_report.json",
+    "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\pipeline_report.txt"
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "experiment": "oof_generalization_final",
+  "configuration_source": {
+    "type": "experiment_artifacts",
+    "exp3": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\experiment_3_tfidf_results.json",
+    "exp4": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\experiment_4_svm_results.json",
+    "exp5": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\experiment_5_class_imbalance_results.json",
+    "exp6": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\experiment_6_ovo_ovr_results.json",
+    "exp7": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\experiment_7_regularization_gap_constrained.json"
+  },
+  "configuration": {
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "imbalance": "none",
+    "multiclass": "ovo"
+  },
+  "methodology": {
+    "random_state": 42,
+    "cv_folds": 5,
+    "holdout_ratio": 0.2,
+    "holdout_used_for_selection": false,
+    "oof_is_true_out_of_fold": true,
+    "tfidf_fit_scope": "train_fold_only",
+    "holdout_fit_scope": "full_development_only"
+  },
+  "dataset": {
+    "total_rows": 2780,
+    "development_rows": 2224,
+    "holdout_rows": 556,
+    "class_distribution": {
+      "positif": 1783,
+      "netral": 578,
+      "negatif": 419
+    }
+  },
+  "train": {
+    "accuracy": 0.9901079136690647,
+    "f1_macro": 0.9877330681606574,
+    "precision_macro": 0.9903324723491621,
+    "recall_macro": 0.9852580534200466
+  },
+  "oof": {
+    "accuracy": 0.8812949640287769,
+    "f1_macro": 0.8345242607897178,
+    "precision_macro": 0.840868223674116,
+    "recall_macro": 0.8285524087049048,
+    "folds": [
+      {
+        "fold": 1,
+        "train_size": 1779,
+        "validation_size": 445,
+        "accuracy": 0.8741573033707866,
+        "f1_macro": 0.8297464181127193,
+        "precision_macro": 0.8389348760173626,
+        "recall_macro": 0.8213069647203327
+      },
+      {
+        "fold": 2,
+        "train_size": 1779,
+        "validation_size": 445,
+        "accuracy": 0.8921348314606742,
+        "f1_macro": 0.8575630703166935,
+        "precision_macro": 0.8597305232253328,
+        "recall_macro": 0.8557002158559589
+      },
+      {
+        "fold": 3,
+        "train_size": 1779,
+        "validation_size": 445,
+        "accuracy": 0.8831460674157303,
+        "f1_macro": 0.8328417334860635,
+        "precision_macro": 0.8483776271603669,
+        "recall_macro": 0.8193176730946288
+      },
+      {
+        "fold": 4,
+        "train_size": 1779,
+        "validation_size": 445,
+        "accuracy": 0.8876404494382022,
+        "f1_macro": 0.8383300009032423,
+        "precision_macro": 0.8342471125156637,
+        "recall_macro": 0.8441229055627352
+      },
+      {
+        "fold": 5,
+        "train_size": 1780,
+        "validation_size": 444,
+        "accuracy": 0.8693693693693694,
+        "f1_macro": 0.8142584457966316,
+        "precision_macro": 0.8298566049827766,
+        "recall_macro": 0.8023241913999795
+      }
+    ]
+  },
+  "cv": {
+    "macro_f1_mean": 0.8345479337230701,
+    "macro_f1_std": 0.014011634710488108
+  },
+  "holdout": {
+    "accuracy": 0.8902877697841727,
+    "f1_macro": 0.8479740769947947,
+    "precision_macro": 0.8512688367131677,
+    "recall_macro": 0.8466987078959183
+  },
+  "generalization_gaps": {
+    "train_oof": 0.15320880737093967,
+    "train_holdout": 0.13975899116586277,
+    "cv_holdout": -0.013426143271724533,
+    "oof_holdout": -0.013449816205076903
+  }
+}

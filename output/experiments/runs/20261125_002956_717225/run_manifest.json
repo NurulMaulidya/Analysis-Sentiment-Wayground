@@ -1,0 +1,96 @@
+{
+  "run_id": "20261125_002956_717225",
+  "started_at": "2026-11-25T00:29:57.229922+07:00",
+  "project_root": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground",
+  "python_executable": "C:\\laragon\\bin\\python\\python-3.10\\python.exe",
+  "python_version": "3.10.6 (tags/v3.10.6:9c7b4bd, Aug  1 2022, 21:53:49) [MSC v.1932 64 bit (AMD64)]",
+  "experiment_order": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "input_identity": {
+    "dataset_sha256": "4eebb505d209d50ea1c3b670a41122996c9a0d8bbab511a28959c7cbdc774be7",
+    "labeling_signature": "35556cd8aa83a4c5672c24c09b9d243881fe3e56e5374592103beb8a729b1137",
+    "development_sha256": "3e318d4120d4c08f7d6002567e4a637d9174c5a971fd8d58144817f92d53a3fc",
+    "holdout_sha256": "bf5b545c2d8764f4278f6c651d96f70bc1d5866c6094f7e76d05e4bda60ff600",
+    "dataset_rows": 2780,
+    "development_rows": 2224,
+    "holdout_rows": 556,
+    "random_state": 42,
+    "cv_folds": 5
+  },
+  "artifact_dir": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261125_002956_717225\\artifacts",
+  "inherited_from": null,
+  "inherited_experiments": [],
+  "continue_on_error": false,
+  "dry_run": false,
+  "status": "failed",
+  "results": [
+    {
+      "experiment": 3,
+      "name": "TF-IDF",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\runs\\20261125_002956_717225\\artifacts\\experiment_3_tfidf_results.json",
+          "size_bytes": 65620,
+          "cv_macro_f1": 0.8652257454127419,
+          "max_features": 2000,
+          "ngram_range": [
+            1,
+            3
+          ]
+        },
+        {
+          "file": "output\\experiments\\runs\\20261125_002956_717225\\artifacts\\experiment_3_tfidf_results.csv",
+          "size_bytes": 22060
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 322.941
+    },
+    {
+      "experiment": 4,
+      "name": "SVM",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\runs\\20261125_002956_717225\\artifacts\\experiment_4_svm_results.json",
+          "size_bytes": 47813,
+          "cv_macro_f1": 0.859396445292874,
+          "C": 2.0,
+          "kernel": "linear"
+        },
+        {
+          "file": "output\\experiments\\runs\\20261125_002956_717225\\artifacts\\experiment_4_svm_results.csv",
+          "size_bytes": 16672
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 244.039
+    },
+    {
+      "experiment": 5,
+      "name": "Class Imbalance",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\runs\\20261125_002956_717225\\artifacts\\experiment_5_class_imbalance_results.json",
+          "size_bytes": 5331,
+          "cv_macro_f1": 0.859396445292874,
+          "method": "none"
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 24.851
+    },
+    {
+      "experiment": 6,
+      "name": "Multiclass OvO vs OvR",
+      "status": "failed",
+      "error": "Experiment 6 gagal dengan exit code 1.",
+      "time": "2026-11-25T00:39:49.340814+07:00"
+    }
+  ],
+  "finished_at": "2026-11-25T00:39:49.340814+07:00"
+}

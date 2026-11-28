@@ -1,0 +1,51 @@
+{
+  "confusion_matrix_labels": [
+    "negatif",
+    "netral",
+    "positif"
+  ],
+  "confusion_matrix": [
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      6
+    ]
+  ],
+  "holdout_metrics": {
+    "accuracy": 0.8,
+    "f1_macro": 0.7,
+    "error_rate": 0.2,
+    "misclassified": 2
+  },
+  "metrics": {
+    "holdout_accuracy": 0.8,
+    "holdout_error_rate": 0.2
+  },
+  "per_class": {
+    "negatif": {
+      "support": 3,
+      "error_rate": 0.3333333333333333,
+      "misclassified": 1
+    },
+    "netral": {
+      "support": 0,
+      "error_rate": null,
+      "misclassified": 0
+    },
+    "positif": {
+      "support": 7,
+      "error_rate": 0.14285714285714285,
+      "misclassified": 1
+    }
+  }
+}

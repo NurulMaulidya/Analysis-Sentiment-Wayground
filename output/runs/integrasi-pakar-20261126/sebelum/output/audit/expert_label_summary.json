@@ -1,0 +1,45 @@
+{
+  "stage3_rows": 2780,
+  "expert_meta": {
+    "expert_rows_raw": 300,
+    "expert_rows_valid": 300,
+    "expert_rows_invalid_or_blank": 0,
+    "invalid_label_count": 0,
+    "expert_review_id_available": false,
+    "expert_number_column": "No",
+    "expert_text_column": "Ulasan Asli",
+    "expert_label_column": "Label"
+  },
+  "stage3_review_id_available": true,
+  "stage3_review_id_column": "reviewId",
+  "stage3_text_column": "content",
+  "stage3_inset_column": "sentiment_label_inset",
+  "matching": {
+    "matched_review_id": 0,
+    "matched_content_unique": 289,
+    "unmatched": 11,
+    "ambiguous_content": 0,
+    "expert_duplicate_review_id": 0,
+    "label_same": 244,
+    "label_changed": 45
+  },
+  "final_label_counts": {
+    "Positif": 1793,
+    "Netral": 563,
+    "Negatif": 424
+  },
+  "validation_status_counts": {
+    "Tidak tervalidasi": 2491,
+    "Tervalidasi pakar": 289
+  },
+  "methodological_note": "Jika form pakar tidak memiliki Review ID, pencocokan dilakukan dengan exact normalized Ulasan Asli. Tidak ada positional matching.",
+  "stage3_file": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_labeled.csv",
+  "expert_file": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\dataset\\Hasil_Validasi_Pakar.tsv",
+  "output_file": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+  "labeling_signatures": [
+    "84a264e9b62342b955a7222fa59d12542db81fb0a0b5ffa0dfc72ee90532b266"
+  ],
+  "stage3_sha256": "cb01ea4cb1ac853659a44bbbb6abeffd2dc7f2cbcdddc1a3677e25e2f29a77f8",
+  "expert_sha256": "1656a0fbfbaecf7f536b875c64107bd05acee5aebd5ff65143849e31467b8a59",
+  "output_sha256": "8f5c91b16b22cde8f6f09b9bc7f6f723ec89cc9f99b1a35ae89c7a87a029f0b3"
+}

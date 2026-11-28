@@ -1,0 +1,119 @@
+{
+  "experiment": "reproducibility_test_final",
+  "checked_at": "2026-11-28T13:28:48.593028+07:00",
+  "verdict": "PASS",
+  "model_version": "20261127_231215",
+  "input_identity": {
+    "dataset_sha256": "630cdfedd3445270977ff87e430a8c507537a22588f77fba2fb80f76d7c75353",
+    "labeling_signature": "20d4408077b6af4d358868ff58072dca70370e44f168d1bae37a54c7449ed40e",
+    "development_sha256": "f387816105d317f355c7988e14ee9da7a2c383231529ad54600884c5bb161c3c",
+    "holdout_sha256": "ab23e2752938416825a2b12a8705d09e4e3358cf26b933173bfea6635dc66339",
+    "dataset_rows": 2772,
+    "development_rows": 2216,
+    "holdout_rows": 556,
+    "random_state": 42,
+    "cv_folds": 5
+  },
+  "configuration_source": {
+    "lock": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\best_config.json",
+    "locked_evidence": {
+      "exp3": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_3_tfidf_results.json",
+      "exp4": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_4_svm_results.json",
+      "exp5": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_5_class_imbalance_results.json",
+      "exp6": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_6_ovo_ovr_results.json",
+      "exp7": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_7_regularization_gap_constrained.json"
+    },
+    "model_configuration_sha256": "c9d15971a9aa011bbbd6443cae5cb8aa6a4bdaa735055ea448dec61fe9c24870"
+  },
+  "final_configuration": {
+    "tfidf": {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 2.0,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "multiclass": {
+      "strategy": "ovo"
+    },
+    "imbalance": {
+      "method": "random_over"
+    }
+  },
+  "random_state": 42,
+  "number_of_runs": 3,
+  "methodology": {
+    "fit_scope": "stage5_development",
+    "prediction_scope": "stage5_holdout",
+    "holdout_used_for_selection": false
+  },
+  "dataset": {
+    "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+    "total_rows": 2772,
+    "development": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage5_split\\development.csv",
+    "development_rows": 2216,
+    "holdout": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage5_split\\holdout.csv",
+    "holdout_rows": 556
+  },
+  "runs": [
+    {
+      "run": 1,
+      "prediction_count": 556,
+      "prediction_hash": "98dc5018b4a86292e53e8ceba6371982675096b53b186022f89a5c7c8cf707da",
+      "accuracy": 0.9154676258992805,
+      "f1_macro": 0.8791721695135571,
+      "match_with_saved_predictions": true
+    },
+    {
+      "run": 2,
+      "prediction_count": 556,
+      "prediction_hash": "98dc5018b4a86292e53e8ceba6371982675096b53b186022f89a5c7c8cf707da",
+      "accuracy": 0.9154676258992805,
+      "f1_macro": 0.8791721695135571,
+      "match_with_saved_predictions": true
+    },
+    {
+      "run": 3,
+      "prediction_count": 556,
+      "prediction_hash": "98dc5018b4a86292e53e8ceba6371982675096b53b186022f89a5c7c8cf707da",
+      "accuracy": 0.9154676258992805,
+      "f1_macro": 0.8791721695135571,
+      "match_with_saved_predictions": true
+    }
+  ],
+  "run_consistency": {
+    "all_runs_identical": true,
+    "pairwise_comparison": [
+      {
+        "run_a": 1,
+        "run_b": 2,
+        "identical": true,
+        "different_predictions": 0
+      },
+      {
+        "run_a": 1,
+        "run_b": 3,
+        "identical": true,
+        "different_predictions": 0
+      }
+    ]
+  },
+  "existing_artifact": {
+    "predictions": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_holdout_predictions.csv",
+    "sha256": "09e25a3b7b8b383585e5c904958688195e216f6053aae52996e3b496553c7502",
+    "prediction_hash": "98dc5018b4a86292e53e8ceba6371982675096b53b186022f89a5c7c8cf707da",
+    "match_with_run_1": true,
+    "all_runs_match": true,
+    "active_pipeline_matches": true,
+    "saved_metrics_match": true
+  }
+}

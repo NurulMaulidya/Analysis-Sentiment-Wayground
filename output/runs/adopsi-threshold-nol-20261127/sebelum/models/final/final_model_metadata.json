@@ -1,0 +1,74 @@
+{
+  "status": "FINAL",
+  "model_version": "20261018_032439",
+  "training_timestamp": "2026-10-18T03:24:39.285026+07:00",
+  "config_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\best_config.json",
+  "dataset_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+  "dataset": {
+    "path": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+    "total_samples": 3065,
+    "development_samples": 2452,
+    "holdout_samples": 613,
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final",
+    "class_distribution": {
+      "positif": 1997,
+      "netral": 625,
+      "negatif": 443
+    },
+    "classes": [
+      "positif",
+      "netral",
+      "negatif"
+    ]
+  },
+  "split": {
+    "train_size": 0.8,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true
+  },
+  "model": {
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 10.0,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "imbalance": {
+      "method": "none"
+    },
+    "multiclass": {
+      "strategy": "ovo"
+    }
+  },
+  "evaluation": {
+    "selection_metric": "f1_macro",
+    "holdout_used_for_selection": false,
+    "holdout_evaluated_once": true,
+    "accuracy": 0.8874388254486134,
+    "precision_macro": 0.8339090909090908,
+    "recall_macro": 0.8318044549576188,
+    "f1_macro": 0.8328481034438058,
+    "train_accuracy_diagnostic": 0.9951060358890701,
+    "train_f1_macro_diagnostic": 0.9933170213399061
+  },
+  "artifacts": {
+    "pipeline": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\final_pipeline.joblib",
+    "model": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\svm_model_latest.joblib",
+    "vectorizer": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\vectorizer_latest.joblib",
+    "metadata": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\final_model_metadata.json",
+    "predictions": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\final_holdout_predictions.csv"
+  },
+  "canonical_inference_artifact": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\final_pipeline.joblib"
+}

@@ -1,0 +1,619 @@
+﻿sumber	baris	entri_sumber	bobot_sumber	hasil_preprocessing	bobot_aktif	jumlah_ulasan_pengembangan	duplikat_mentah	keputusan	entri_ditambahkan	bobot_ditambahkan	frekuensi_frasa	contoh_reviewId
+kamus_positive.tsv	2	bagus	4.0	bagus	2.0	448	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	3	ajar	4.0	ajar		372	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	4	bantu	4.0	bantu	1.0	193	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	5	seru	4.0	seru	2.0	179	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	6	senang	4.0	senang	2.0	84	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	7	suka	4.0	suka	2.0	80	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	8	mudah	4.0	mudah	2.0	61	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	9	keren	4.0	keren	2.0	62	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	10	tarik	4.0	tarik		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	11	manfaat	4.0	manfaat	2.0	47	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	12	cocok	4.0	cocok	2.0	38	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	13	mantap	4.0	mantap	2.0	39	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	14	tambah	4.0	tambah		37	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	15	pintar	4.0	pintar		23	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	16	terimakasih	4.0	terima kasih	1.0	56	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	17	good	4.0	good	2.0	24	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	18	didik	4.0	didik		22	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	19	pokok	4.0	pokok		24	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	20	semangat	4.0	semangat		16	False	ditambahkan	semangat ajar | tambah semangat | buat semangat	1 | 1 | 1	9 | 3 | 3	a2ac044d-1e6c-4cd8-9d1d-93acf7cd5a9d, 81fae99d-d992-4ac7-b0c0-01f29d1e8678, 37e478cf-8fe9-4a9d-af38-7ea6ffe2f0b5 | 81fae99d-d992-4ac7-b0c0-01f29d1e8678, 68d20a88-fbe2-49ff-8e12-b9ef8ac7a87d, 83a531a3-7b48-4dc3-861a-b9ccda0648e6 | 37e478cf-8fe9-4a9d-af38-7ea6ffe2f0b5, 8c231c21-a6fc-45a1-a486-b9536e89596e, 664e7a36-382b-4fe3-adfd-7223ff86fb54
+kamus_positive.tsv	21	makin	4.0	makin		16	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	22	seruu	4.0	seruu	2.0	18	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	23	ilmu	4.0	ilmu		15	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	24	asik	4.0	asik	2.0	17	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	25	alam	4.0	alam		10	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	26	nice	4.0	nice	2.0	17	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	27	asyik	4.0	asyik	2.0	12	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	28	cerdas	4.0	cerdas	1.0	5	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	29	puas	4.0	puas	2.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	30	sukses	4.0	sukses	2.0	1	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	31	main	3.0	main		72	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	32	guna	3.0			0	False	hilang_pada_preprocessing				
+kamus_positive.tsv	33	latih	3.0	latih		61	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	34	uji	3.0	uji		36	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	35	kerja	3.0	kerja		29	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	36	otak	3.0	otak		37	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	37	beri	3.0	beri		19	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	38	asah	3.0	asah		26	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	39	biasa	3.0	biasa		19	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	40	serta	3.0			0	False	hilang_pada_preprocessing				
+kamus_positive.tsv	41	gratis	3.0	gratis	1.0	10	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	42	best	3.0	best	2.0	10	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	43	love	3.0	love	2.0	9	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	44	seruuu	3.0	seruuu	2.0	8	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	45	evaluasi	3.0	evaluasi		9	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	46	online	3.0	online		7	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	47	utama	3.0	utama		9	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	48	wawas	3.0	wawas		8	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	49	giat	3.0	giat		9	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	50	lalu	3.0	lalu		6	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	51	bgus	3.0	bgus	2.0	10	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	52	interaktif	3.0	interaktif	2.0	7	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	53	asesmen	3.0	asesmen		8	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	54	the	3.0	the		9	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	55	siap	3.0	siap		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	56	meme	3.0	meme		8	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	57	mampu	3.0	mampu		11	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	58	kembang	3.0	kembang		6	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	59	very	3.0	very		8	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	60	media	3.0	media		7	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	61	edukasi	3.0	edukasi		8	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	62	ada	3.0	ada		60	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	63	quizz	3.0	quizz		9	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	64	bgs	3.0	bgs	2.0	6	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	65	hebat	3.0	hebat	2.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	66	nyaman	3.0	nyaman	2.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	67	sekali	2.0	sekali		73	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	68	ulang	2.0	ulang		54	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	69	sama	2.0	sama		40	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	70	kuis	2.0	kuis		25	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	71	quiziz	2.0	quizizz		81	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	72	tanya	2.0	tanya		17	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	73	lumayan	2.0	lumayan		12	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	74	paham	2.0	paham		14	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	75	sekarang	2.0	sekarang		10	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	76	langsung	2.0	langsung		8	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	77	sini	2.0			0	False	hilang_pada_preprocessing				
+kamus_positive.tsv	78	quizziz	2.0	quizizz		81	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	79	laku	2.0	laku		6	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	80	lengkap	2.0	lengkap	2.0	8	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	81	developer	2.0	developer		7	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	82	buku	2.0	buku		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	83	quis	2.0	quis		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	84	fun	2.0	fun	2.0	6	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	85	alhamdulillah	2.0	alhamdulillah		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	86	les	2.0	les		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	87	tes	2.0	tes		6	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	88	matematika	2.0	matematika		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	89	karakter	2.0	karakter		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	90	ingat	2.0	ingat		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	91	muas	2.0	muas	2.0	5	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	92	amazing	2.0	amazing	3.0	5	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	93	for	2.0	for		8	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	94	pikir	2.0	pikir		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	95	bgtt	2.0	bgtt		7	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	96	lomba	2.0	lomba		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	97	jalan	2.0	jalan		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	98	kak	2.0	kak		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	99	yaa	2.0	yaa		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	100	gila	2.0	gila		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	101	agam	2.0	agam		6	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	102	dukung	2.0	dukung		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	103	nambah	2.0	nambah		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	104	bareng	2.0	bareng		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	105	naik	2.0	naik		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	106	tinggal	2.0	tinggal		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	107	sukaa	2.0	sukaa	2.0	5	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	108	lewat	2.0	lewat		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	109	paper	2.0	paper		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	110	kerenn	2.0	kerenn	2.0	4	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	111	variasi	2.0	variasi		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	112	inovatif	2.0	inovatif	2.0	4	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	113	laksana	2.0	laksana		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	114	tantang	2.0	tantang		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	115	wow	2.0	wow		4	False	ditambahkan	wow	1	4	b6b7336b-8920-4864-a8fa-cef29b46c17e, 662cda48-b090-47cb-8bce-e873831f9041, 8868f0ec-ffc7-4cbc-9b8d-72615a1e0f0c
+kamus_positive.tsv	116	sesuai	2.0	sesuai		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	117	apps	2.0	apps		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	118	asa	2.0	asa		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	119	osn	2.0	osn		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	120	ngebantu	2.0	ngebantu	1.0	5	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	121	kualitas	2.0	kualitas		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	122	ken	2.0	ken		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	123	juara	2.0	juara	1.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	124	great	2.0	great	2.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	125	sedang	2.0	sedang		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	126	akses	2.0	akses		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	127	mata	2.0	mata		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	128	handphone	2.0	handphone		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	129	tampil	2.0	tampil		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	130	job	2.0	job		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	131	lihat	2.0	lihat		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	132	top	2.0	top		4	False	ditambahkan	top	1	4	72247ebf-9d84-4212-8ba6-4a8f421bebc0, 17509bac-3ee7-4d33-8ea6-cf303371c796, 7e74d592-59e0-4e4f-92c8-abda50801ae3
+kamus_positive.tsv	133	diri	2.0	diri		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	134	kreatif	2.0	kreatif	2.0	5	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	135	maen	2.0	maen		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	136	happy	2.0	happy	2.0	4	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	137	kaya	2.0	kaya		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	138	scan	2.0	scan		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	139	sya	2.0	sya		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	140	mapel	2.0	mapel		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	141	fiturnya	2.0	fiturnya		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	142	you	2.0	you		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	143	digital	2.0	digital		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	144	terkadang	2.0	terkadang		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	145	bayar	2.0	bayar		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	146	super	2.0	super		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	147	lucuu	2.0	lucuu	1.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	148	mainin	2.0	mainin		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	149	pasti	2.0			0	False	hilang_pada_preprocessing				
+kamus_positive.tsv	150	sekaliii	2.0	sekaliii		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	151	sukaaa	2.0	sukaaa	2.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	152	learning	2.0	learning		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	153	erti	2.0	erti		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	154	olimpiade	2.0	olimpiade		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	155	hibur	2.0	hibur	2.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	156	simple	2.0	simple	2.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	157	cool	2.0	cool	1.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	158	antusias	2.0	antusias	1.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	159	tunjang	2.0	tunjang		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	160	bangus	2.0	bangus	2.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	161	praktis	2.0	praktis	2.0	1	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	162	helpfull	2.0	helpfull	2.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	163	perfect	2.0	perfect	3.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	164	rekomendasi	2.0	rekomendasi		0	False	belum_teramati_di_development				
+kamus_positive.tsv	165	bngtt	2.0	bngtt		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	166	bgttt	2.0	bgttt		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	167	semester	2.0	semester		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	168	sedia	2.0	sedia		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	169	like	2.0	like		4	False	ditambahkan	like	1	4	5f9842d5-210a-4aaa-9b15-a41929b59a58, 5eb6e215-5ff8-4564-807a-e2b0f118a882, d2c46fd4-58f4-4b24-b7b6-3c60c40f7e59
+kamus_positive.tsv	170	motivasi	2.0	motivasi		3	False	ditambahkan	tambah motivasi | tingkat motivasi	1 | 1	1 | 1	ff49f12a-afad-476f-a4b3-3861aae66c47 | 664e7a36-382b-4fe3-adfd-7223ff86fb54
+kamus_positive.tsv	171	gacor	2.0	gacor	2.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	172	cipta	2.0	cipta		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	173	allah	2.0	allah		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	174	its	2.0	its		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	175	ngasah	2.0	ngasah		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	176	donlod	2.0	donlod		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	177	cuy	2.0	cuy		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	178	this	2.0	this		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	179	batu	2.0	batu		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	180	quizzz	2.0	quizzz		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	181	rating	2.0	rating		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	182	and	2.0	and		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	183	belajarr	2.0	belajarr		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	184	buru	2.0	buru		0	False	belum_teramati_di_development				
+kamus_positive.tsv	185	recomended	2.0	recomended	3.0	0	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	186	bljr	2.0	bljr		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	187	sangan	2.0	sangan		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	188	berkat	2.0	berkat		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	189	kereen	2.0	kereen	2.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	190	thank	2.0	thank	1.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	191	pbm	2.0	pbm		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	192	ngisi	2.0	ngisi		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	193	contoh	2.0	contoh		0	False	belum_teramati_di_development				
+kamus_positive.tsv	194	asesment	2.0	asesment		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	195	kerennn	2.0	kerennn	2.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	196	belajarrr	2.0	belajarrr		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	197	menang	2.0	menang		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	198	paket	2.0	paket		0	False	belum_teramati_di_development				
+kamus_positive.tsv	199	ranking	2.0	ranking		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	200	help	2.0	help		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	201	kbm	2.0	kbm		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	202	bangkit	2.0	bangkit		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	203	jos	2.0	jos	1.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	204	efisien	2.0	efisien	2.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	205	kls	2.0	kls		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	206	rangking	2.0	rangking		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	207	ipa	2.0	ipa		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	208	sehat	2.0	sehat		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	209	recommended	2.0	recommended	3.0	4	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	210	maju	2.0	maju		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	211	awesome	2.0	awesome	3.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	212	untk	2.0	untk		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	213	lagu	2.0	lagu		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	214	poll	2.0	poll		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	215	pro	2.0	pro		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	216	masyaallah	2.0	masyaallah		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	217	asikk	2.0	asikk	2.0	1	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	218	epep	2.0	epep		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	219	bestt	2.0	bestt	2.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	220	siapa	2.0	siapa		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	221	siswi	2.0	siswi		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	222	more	2.0	more		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	223	buanget	2.0	buanget		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	224	nyala	2.0	nyala		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	225	aktif	2.0	aktif		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	226	tagih	2.0	tagih		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	227	lama	2.0	lama		15	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	228	simpel	2.0	simpel	2.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	229	euy	2.0	euy		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	230	kelompok	2.0	kelompok		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	231	koin	2.0	koin		0	False	belum_teramati_di_development				
+kamus_positive.tsv	232	hadap	2.0	hadap		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	233	sejarah	2.0	sejarah		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	234	panas	2.0	panas		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	235	fix	2.0	fix		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	236	milik	2.0	milik		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	237	akuu	2.0	akuu		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	238	gpp	2.0	gpp		0	False	belum_teramati_di_development				
+kamus_positive.tsv	239	kuat	2.0	kuat		0	False	belum_teramati_di_development				
+kamus_positive.tsv	240	offline	2.0	offline		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	241	tertawa	2.0	tertawa		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	242	animasi	2.0	animasi		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	243	makanya	2.0	makanya		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	244	jiwa	2.0	jiwa		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	245	kompetitif	2.0	kompetitif		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	246	variatif	2.0	variatif		0	False	belum_teramati_di_development				
+kamus_positive.tsv	247	lopp	2.0	lopp		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	248	useful	2.0	useful	2.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	249	terap	2.0	terap		0	False	belum_teramati_di_development				
+kamus_positive.tsv	250	weh	2.0	weh		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	251	excellent	2.0	excellent	3.0	1	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	252	likee	2.0	likee		1	False	ditambahkan	likee	1	1	2d625667-0964-402f-a2b1-19508d71da85
+kamus_positive.tsv	253	dewasa	2.0	dewasa		0	False	belum_teramati_di_development				
+kamus_positive.tsv	254	sebentar	2.0	sebentar		0	False	belum_teramati_di_development				
+kamus_positive.tsv	255	enjoy	2.0	enjoy	2.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	256	aplication	2.0	aplication		0	False	belum_teramati_di_development				
+kamus_positive.tsv	257	ayok	2.0	ayok		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	258	but	2.0	but		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	259	barcode	2.0	barcode		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	260	minus	2.0	minus		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	261	markotop	2.0	markotop	1.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	262	adek	2.0	adek		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	263	dati	2.0	dati		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	264	menyenangkann	2.0	menyenangkann	1.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	265	kesini	2.0	kesini		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	266	profesional	2.0	profesional	1.0	1	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	267	berkah	2.0	berkah		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	268	individu	2.0	individu		0	False	belum_teramati_di_development				
+kamus_positive.tsv	269	sekaligus	2.0	sekaligus		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	270	rekomend	2.0	rekomend		1	False	ditambahkan	rekomend	1	1	476a3804-d976-4a64-a5de-50acad4ed9b3
+kamus_positive.tsv	271	modern	2.0	modern		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	272	didownload	2.0	didownload		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	273	tunjuk	2.0	tunjuk		0	False	belum_teramati_di_development				
+kamus_positive.tsv	274	rebah	2.0	rebah		0	False	belum_teramati_di_development				
+kamus_positive.tsv	275	bagusa	2.0	bagusa	2.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	276	mntap	2.0	mntap	2.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	277	ajaa	2.0	ajaa		0	False	belum_teramati_di_development				
+kamus_positive.tsv	278	mainn	2.0	mainn		0	False	belum_teramati_di_development				
+kamus_positive.tsv	279	application	2.0	application		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	280	efektif	2.0	efektif	1.0	0	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	281	ank	2.0	ank		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	282	inovasi	2.0	inovasi		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	283	assesment	2.0	assesment		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	284	semngat	2.0	semngat		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	285	english	2.0	english		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	286	tepat	2.0	tepat		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	287	terimah	2.0	terimah		0	False	belum_teramati_di_development				
+kamus_positive.tsv	288	berapa	2.0	berapa		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	289	quiznya	2.0	quiznya		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	290	dlam	2.0	dlam		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	291	cermat	2.0	cermat		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	292	ikan	2.0	ikan		0	False	belum_teramati_di_development				
+kamus_positive.tsv	293	tuhan	2.0	tuhan		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	294	cepetan	2.0	cepetan		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	295	agk	2.0	agk		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	296	bangat	2.0	bangat		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	297	ragu	2.0	ragu	-1.0	2	False	konflik_polaritas_aktif				
+kamus_positive.tsv	298	kapan	2.0	kapan		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	299	varian	2.0	varian		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	300	mas	2.0	mas		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	301	ngantuk	2.0	ngantuk		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	302	lima	2.0	lima		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	303	mahasiswa	2.0	mahasiswa		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	304	edukatif	2.0	edukatif	1.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	305	sii	2.0	sii		0	False	belum_teramati_di_development				
+kamus_positive.tsv	306	loveee	2.0	loveee		1	False	ditambahkan	loveee	1	1	627bb5df-4db7-4e9e-83f3-7494fd0c7843
+kamus_positive.tsv	307	iniii	2.0	iniii		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	308	analisis	2.0	analisis		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	309	masya	2.0	masya		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	310	education	2.0	education		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	311	platform	2.0	platform		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	312	mantapp	2.0	mantapp	2.0	1	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	313	hidup	2.0	hidup		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	314	yaaa	2.0	yaaa		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	315	era	2.0	era		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	316	pakek	2.0	pakek		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	317	kola	2.0	kola		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	318	lahh	2.0	lahh		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	319	jago	2.0	jago	1.0	0	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	320	making	2.0	making		0	False	belum_teramati_di_development				
+kamus_positive.tsv	321	bos	2.0	bos		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	322	amin	2.0	amin		0	False	belum_teramati_di_development				
+kamus_positive.tsv	323	smoga	2.0	smoga		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	324	guys	2.0	guys		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	325	experience	2.0	experience		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	326	sangant	2.0	sangant		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	327	luas	2.0	luas		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	328	lov	2.0	lov		2	False	ditambahkan	lov	1	2	289388e4-0ba8-4ec1-958d-5a97370883a4, b3297b83-e1b7-44bf-a2d3-8620fdb0e9e8
+kamus_positive.tsv	329	ever	2.0	ever		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	330	adaa	2.0	adaa		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	331	kuu	2.0	kuu		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	332	aikasi	2.0	aikasi		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	333	mengunakan	2.0	mengunakan		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	334	smartphone	2.0	smartphone		0	False	belum_teramati_di_development				
+kamus_positive.tsv	335	bngett	2.0	bngett		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	336	oke	2.0	oke		14	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	337	woww	2.0	woww		1	False	ditambahkan	woww	1	1	1a7a1b0f-1195-4fe1-9170-4b10c28ae35b
+kamus_positive.tsv	338	saiki	2.0	saiki		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	339	tuju	2.0	tuju		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	340	appnya	2.0	appnya		0	False	belum_teramati_di_development				
+kamus_positive.tsv	341	beljarr	2.0	beljarr		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	342	bett	2.0	bett		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	343	pintarrr	2.0	pintarrr		2	False	ditambahkan	lebih pintarrr	1	1	65a90e0f-7adf-4526-8c0b-07c5d4c59229
+kamus_positive.tsv	344	ter	2.0	ter		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	345	wujud	2.0	wujud		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	346	gada	2.0	gada		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	347	tekan	2.0	tekan		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	348	qiz	2.0	qiz		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	349	gembira	2.0	gembira	1.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	350	bnget	2.0	bnget		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	351	dehh	2.0	dehh		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	352	gud	2.0	gud	1.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	353	wau	2.0	wau		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	354	quizis	2.0	quizis		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	355	efek	2.0	efek		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	356	really	2.0	really		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	357	fokus	2.0	fokus		0	False	belum_teramati_di_development				
+kamus_positive.tsv	358	baby	2.0	baby		0	False	belum_teramati_di_development				
+kamus_positive.tsv	359	bakal	2.0	bakal		0	False	belum_teramati_di_development				
+kamus_positive.tsv	360	umum	2.0	umum		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	361	percaya	2.0	percaya		0	False	belum_teramati_di_development				
+kamus_positive.tsv	362	always	2.0	always		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	363	goodd	2.0	goodd	1.0	1	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	364	ibu	2.0	ibu		0	False	belum_teramati_di_development				
+kamus_positive.tsv	365	kepala	2.0	kepala		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	366	men	2.0	men		0	False	belum_teramati_di_development				
+kamus_positive.tsv	367	dwonload	2.0	dwonload		0	False	belum_teramati_di_development				
+kamus_positive.tsv	368	bimbel	2.0	bimbel		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	369	interesting	2.0	interesting	1.0	2	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	370	nonton	2.0	nonton		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	371	youtube	2.0	youtube		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	372	kirim	2.0	kirim		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	373	baik	1.0	baik	1.0	34	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	374	quiz	1.0	quiz		29	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	375	nilai	1.0	nilai		30	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	376	bangett	1.0	bangett		18	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	377	biar	1.0	biar		6	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	378	enak	1.0	enak	2.0	9	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	379	mode	1.0	mode		9	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	380	gamenya	1.0	gamenya		8	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	381	inggris	1.0	inggris		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	382	seko	1.0	seko		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	383	liat	1.0	liat		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	384	maupun	1.0	maupun		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	385	wifi	1.0	wifi		6	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	386	perlu	1.0	perlu		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	387	kertas	1.0	kertas		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	388	sayang	1.0	sayang		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	389	saran	1.0	saran		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	390	nyata	1.0	nyata		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	391	mungkin	1.0	mungkin		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	392	link	1.0	link		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	393	favorit	1.0	favorit	2.0	1	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	394	bilang	1.0	bilang		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	395	tema	1.0	tema		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	396	kira	1.0	kira		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	397	tadi	1.0	tadi		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	398	avatar	1.0	avatar		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	399	sempurna	1.0	sempurna	3.0	3	False	bobot_aktif_dipertahankan				
+kamus_positive.tsv	400	aman	1.0	aman		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	401	wah	1.0	wah		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	402	than	1.0	than		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_positive.tsv	403	usia	1.0	usia		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	2	bug	-4.0	bug	-2.0	42	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	3	error	-4.0	error	-2.0	22	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	4	jelek	-4.0	jelek	-2.0	22	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	5	pencet	-4.0	pencet		12	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	6	susah	-4.0	susah	-2.0	11	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	7	parah	-4.0	parah		10	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	8	lambat	-4.0	lambat	-2.0	6	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	9	kecewa	-4.0	kecewa	-2.0	3	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	10	sulit	-4.0	sulit	-2.0	7	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	11	buruk	-4.0	buruk	-2.0	0	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	12	ribet	-4.0	ribet	-2.0	4	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	13	sampah	-4.0	sampah	-2.0	4	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	14	gagal	-4.0	gagal	-2.0	2	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	15	rusak	-4.0	rusak	-2.0	4	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	16	ganggu	-4.0	ganggu	-2.0	1	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	17	lag	-3.0	lag	-2.0	40	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	18	malah	-3.0	malah		18	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	19	kecil	-3.0	kecil		10	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	20	tulis	-3.0	tulis		11	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	21	mulu	-3.0	mulu		12	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	22	gara	-3.0	gara		13	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	23	situs	-3.0	situs		9	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	24	cari	-3.0	cari		8	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	25	masa	-3.0	masa		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	26	dikit	-3.0	dikit		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	27	ngelek	-3.0	ngelek	-2.0	11	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	28	masalah	-3.0	masalah		9	False	ditambahkan	masalah terus	-1	1	c4f1c08b-51f6-4c96-b6cd-ef584c906c67
+kamus_negative.tsv	29	baca	-3.0	baca		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	30	kata	-3.0	kata		6	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	31	pilih	-3.0	pilih		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	32	mati	-3.0	mati		9	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	33	hilang	-3.0	hilang		4	False	ditambahkan	malah hilang | suka hilang	-1 | -1	1 | 1	233bc390-c016-4736-bb96-6b22a25a3023 | 589a9ec4-f1e1-4ae1-95ef-927cfefc6c24
+kamus_negative.tsv	34	vpn	-3.0	vpn		8	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	35	marah	-3.0	marah	-1.0	1	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	36	padahal	-2.0			0	False	hilang_pada_preprocessing				
+kamus_negative.tsv	37	lot	-2.0	lot	-2.0	26	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	38	apa	-2.0	apa		18	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	39	salah	-2.0	salah		18	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	40	semua	-2.0	semua		16	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	41	ngebug	-2.0	bug	-2.0	42	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	42	suruh	-2.0	suruh		7	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	43	mulai	-2.0	mulai		8	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	44	tiba	-2.0	tiba		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	45	min	-2.0	min		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	46	ngeleg	-2.0	lag	-2.0	40	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	47	malas	-2.0	malas		6	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	48	berat	-2.0	berat		5	False	ditambahkan	berat banget aplikasi	-1	1	5b53e33c-2014-4207-86da-49d92a8eac41
+kamus_negative.tsv	49	aneh	-2.0	aneh		3	False	ditambahkan	aneh	-1	3	ae9a88f8-5325-44c6-902f-39e170d2f03b, 50208bff-fc72-42f3-babf-488cee72ad2a, 0204574f-c4ac-4c7e-8c8b-dfb6bab20350
+kamus_negative.tsv	50	log	-2.0	log		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	51	mending	-2.0	mending		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	52	kode	-2.0	kode		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	53	hubung	-2.0	hubung		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	54	bet	-2.0	bet		6	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	55	minta	-2.0	minta		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	56	sumpah	-2.0	sumpah		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	57	nyaa	-2.0	nyaa		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	58	lain	-2.0			0	False	hilang_pada_preprocessing				
+kamus_negative.tsv	59	gajelas	-2.0	gajelas	-2.0	5	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	60	besar	-2.0	besar		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	61	tetep	-2.0	tetep		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	62	inti	-2.0	inti		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	63	daftar	-2.0	daftar		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	64	beli	-2.0	beli		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	65	connecting	-2.0	connecting		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	66	teks	-2.0	teks		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	67	anjay	-2.0	anjay		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	68	tolol	-2.0	tolol	-1.0	5	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	69	jauh	-2.0	jauh		5	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	70	pusing	-2.0	pusing	-2.0	3	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	71	simpan	-2.0	simpan		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	72	ngulang	-2.0	ngulang		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	73	notif	-2.0	notif		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	74	cape	-2.0	cape		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	75	burik	-2.0	burik	-2.0	2	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	76	benerin	-2.0	benerin		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	77	gatau	-2.0	gatau		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	78	minimal	-2.0	minimal		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	79	semenjak	-2.0	semenjak		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	80	kalah	-2.0	kalah		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	81	kerjain	-2.0	kerjain		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	82	entah	-2.0	entah		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	83	nyesel	-2.0	nyesel	-2.0	1	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	84	bodoh	-2.0	bodoh		1	False	ditambahkan	bodoh	-1	1	8b12313a-9cdd-482a-a8b7-f07f7b176199
+kamus_negative.tsv	85	bugnya	-2.0	bugnya	-2.0	3	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	86	kendala	-2.0	kendala	-2.0	2	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	87	ganda	-2.0	ganda		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	88	mendownload	-2.0	mendownload		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	89	out	-2.0	out		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	90	jaya	-2.0	jaya		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	91	delay	-2.0	delay	-2.0	3	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	92	batas	-2.0	batas		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	93	email	-2.0	email		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	94	ilang	-2.0	ilang		1	False	ditambahkan	ilang	-1	1	ec2fad22-cdef-4246-a709-cd3d17b9aaf0
+kamus_negative.tsv	95	disalahin	-2.0	disalahin		2	False	ditambahkan	disalahin	-1	2	8b12313a-9cdd-482a-a8b7-f07f7b176199, 704b703a-037f-4217-93f3-67ccfa22637f
+kamus_negative.tsv	96	balik	-2.0	balik		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	97	alami	-2.0	alami		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	98	aktivitas	-2.0	aktivitas		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	99	cmn	-2.0	cmn		0	False	belum_teramati_di_development				
+kamus_negative.tsv	100	tua	-2.0	tua		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	101	ketik	-2.0	ketik		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	102	hpnya	-2.0	hpnya		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	103	bahan	-2.0	bahan		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	104	segera	-2.0	segera		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	105	misal	-2.0	misal		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	106	mandiri	-2.0	mandiri		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	107	point	-2.0	point		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	108	bawa	-2.0	bawa		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	109	serang	-2.0	serang		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	110	muat	-2.0	muat		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	111	kejar	-2.0	kejar		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	112	jir	-2.0	jir		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	113	henti	-2.0	henti		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	114	firewall	-2.0	firewall		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	115	tutup	-2.0	tutup		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	116	pihak	-2.0	pihak		0	False	belum_teramati_di_development				
+kamus_negative.tsv	117	sejak	-2.0	sejak		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	118	gabung	-2.0	gabung		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	119	ngerjakan	-2.0	ngerjakan		0	False	belum_teramati_di_development				
+kamus_negative.tsv	120	review	-2.0	review		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	121	stuck	-2.0	stuck	-2.0	2	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	122	kuota	-2.0	kuota		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	123	muter	-2.0	muter		3	False	ditambahkan	loading muter | muter mulu	-1 | -1	1 | 1	ad19bd9e-2aa6-40a2-911d-bd6114206077 | 4d023486-83c6-4811-bae3-68ce25c3e8a0
+kamus_negative.tsv	124	huruf	-2.0	huruf		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	125	gabut	-2.0	gabut		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	126	repot	-2.0	repot	-2.0	3	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	127	besok	-2.0	besok		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	128	remedial	-2.0	remedial		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	129	save	-2.0	save		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	130	capek	-2.0	capek	-1.0	1	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	131	ngetik	-2.0	ngetik		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	132	loginnya	-2.0	loginnya		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	133	info	-2.0	info		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	134	kau	-2.0	kau		0	False	belum_teramati_di_development				
+kamus_negative.tsv	135	serius	-2.0	serius		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	136	saranin	-2.0	saranin		0	False	belum_teramati_di_development				
+kamus_negative.tsv	137	samsek	-2.0	samsek		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	138	ampe	-2.0	ampe		0	False	belum_teramati_di_development				
+kamus_negative.tsv	139	perintah	-2.0	perintah		0	False	belum_teramati_di_development				
+kamus_negative.tsv	140	lemott	-2.0	lemott	-2.0	2	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	141	butut	-2.0	butut		1	False	ditambahkan	butut	-1	1	c27f6bd6-096b-47bf-b604-d76c3ecbc4a0
+kamus_negative.tsv	142	beratt	-2.0	beratt		0	False	belum_teramati_di_development				
+kamus_negative.tsv	143	patah	-2.0	patah		1	False	ditambahkan	patah patah	-1	1	e6d31b89-9e3f-47b4-9c2e-646978462300
+kamus_negative.tsv	144	gilir	-2.0	gilir		0	False	belum_teramati_di_development				
+kamus_negative.tsv	145	sebal	-2.0	sebal	-2.0	1	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	146	kenceng	-2.0	kenceng		0	False	belum_teramati_di_development				
+kamus_negative.tsv	147	skin	-2.0	skin		0	False	belum_teramati_di_development				
+kamus_negative.tsv	148	milih	-2.0	milih		0	False	belum_teramati_di_development				
+kamus_negative.tsv	149	dak	-2.0	dak		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	150	posisi	-2.0	posisi		0	False	belum_teramati_di_development				
+kamus_negative.tsv	151	off	-2.0	off		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	152	lebar	-2.0	lebar		0	False	belum_teramati_di_development				
+kamus_negative.tsv	153	mula	-2.0	mula		0	False	belum_teramati_di_development				
+kamus_negative.tsv	154	jam	-2.0	jam		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	155	kouta	-2.0	kouta		0	False	belum_teramati_di_development				
+kamus_negative.tsv	156	servernya	-2.0	servernya		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	157	keluh	-2.0	keluh		0	False	belum_teramati_di_development				
+kamus_negative.tsv	158	ihh	-2.0	ihh		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	159	jlek	-2.0	jlek	-2.0	2	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	160	gugel	-2.0	gugel		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	161	gaje	-2.0	gaje	-2.0	1	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	162	banding	-2.0	banding		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	163	bad	-2.0	bad	-2.0	1	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	164	inspirasi	-2.0	inspirasi		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	165	ampas	-2.0	ampas	-2.0	1	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	166	rang	-2.0	rang		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	167	paksa	-2.0	paksa	-1.0	1	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	168	curang	-2.0	curang	-1.0	2	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	169	asu	-2.0	asu		2	False	ditambahkan	asu	-1	2	c1bec9fe-9bb0-4413-86de-9c9233077ca7, 8a2bde88-ecbb-474f-877e-480feee092ef
+kamus_negative.tsv	170	jgn	-2.0	jgn		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	171	beranda	-2.0	beranda		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	172	ngelekan	-2.0	ngelekan	-1.0	1	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	173	bank	-2.0	bank		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	174	coin	-2.0	coin		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	175	friendly	-2.0	friendly	1.0	1	False	konflik_polaritas_aktif				
+kamus_negative.tsv	176	nyontek	-2.0	nyontek		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	177	komen	-2.0	komen		0	False	belum_teramati_di_development				
+kamus_negative.tsv	178	ratus	-2.0	ratus		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	179	madrasah	-2.0	madrasah		0	False	belum_teramati_di_development				
+kamus_negative.tsv	180	qbits	-2.0	qbits		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	181	pandai	-2.0	pandai		2	False	ditambahkan_dengan_koreksi_polaritas	jadi pandai	1	1	bb28a93a-27ee-49e5-9ce8-7f0e419250c7
+kamus_negative.tsv	182	pendo	-2.0	pendo		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	183	bom	-2.0	bom		0	False	belum_teramati_di_development				
+kamus_negative.tsv	184	kocak	-2.0	kocak		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	185	neng	-2.0	neng		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	186	woi	-2.0	woi		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	187	device	-2.0	device		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	188	dibukak	-2.0	dibukak		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	189	hmmm	-2.0	hmmm		0	False	belum_teramati_di_development				
+kamus_negative.tsv	190	waw	-2.0	waw		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	191	pen	-2.0	pen		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	192	quziz	-2.0	quziz		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	193	haram	-2.0	haram		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	194	atur	-2.0	atur		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	195	rada	-2.0	rada		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	196	rawr	-2.0	rawr		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	197	kli	-2.0	kli		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	198	sebel	-2.0	sebel		2	False	ditambahkan	sebel	-1	2	99e6ffe9-f8a3-4f26-9ee8-1a436cd5a1a3, 497e4943-2259-4d66-85e5-1f7eeff53f41
+kamus_negative.tsv	199	fontnya	-2.0	fontnya		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	200	leg	-2.0	leg		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	201	dibenerin	-2.0	diperbaiki		18	False	ditambahkan	harus diperbaiki	-1	1	2c69e1a2-d02c-4ce2-99f7-fbabd316020c
+kamus_negative.tsv	202	dah	-1.0	dah		9	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	203	ngerjain	-1.0	ngerjain		9	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	204	nge	-1.0	nge		7	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	205	tiap	-1.0	tiap		7	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	206	cepet	-1.0	cepet		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	207	nyari	-1.0	nyari		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	208	panjang	-1.0	panjang		1	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	209	jujur	-1.0	jujur		0	False	belum_teramati_di_development				
+kamus_negative.tsv	210	lanjut	-1.0	lanjut		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	211	bang	-1.0	bang		4	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	212	solusi	-1.0	solusi		3	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	213	tinggi	-1.0	tinggi		0	False	belum_teramati_di_development				
+kamus_negative.tsv	214	join	-1.0	join		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	215	penting	-1.0	penting		2	False	polaritas_tunggal_tidak_cukup_jelas				
+kamus_negative.tsv	216	macet	-1.0	macet	-2.0	1	False	bobot_aktif_dipertahankan				
+kamus_negative.tsv	217	tambahin	-1.0	tambahin		2	False	polaritas_tunggal_tidak_cukup_jelas				

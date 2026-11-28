@@ -1,0 +1,270 @@
+{
+  "Kemudahan Akses": {
+    "status": "complete",
+    "samples": 1393,
+    "train_samples": 1114,
+    "test_samples": 279,
+    "distribution": {
+      "Positif": {
+        "count": 932,
+        "percentage": 66.90595836324479
+      },
+      "Netral": {
+        "count": 149,
+        "percentage": 10.696338837042354
+      },
+      "Negatif": {
+        "count": 312,
+        "percentage": 22.39770279971285
+      }
+    },
+    "cv_f1_mean": 0.592615308512093,
+    "cv_f1_std": 0.029990475565263703,
+    "test_accuracy": 0.8494623655913979,
+    "test_f1_macro": 0.6862156326415448,
+    "test_precision_macro": 0.7650765076507651,
+    "test_recall_macro": 0.6710444099438407,
+    "per_class": {
+      "accuracy": 0.8494623655913979,
+      "f1_macro": 0.6862156326415448,
+      "precision_macro": 0.7650765076507651,
+      "recall_macro": 0.6710444099438407,
+      "Positif": {
+        "precision": 0.8861386138613861,
+        "recall": 0.9572192513368984,
+        "f1": 0.9203084832904884,
+        "support": 187
+      },
+      "Netral": {
+        "precision": 0.6363636363636364,
+        "recall": 0.23333333333333334,
+        "f1": 0.34146341463414637,
+        "support": 30
+      },
+      "Negatif": {
+        "precision": 0.7727272727272727,
+        "recall": 0.8225806451612904,
+        "f1": 0.796875,
+        "support": 62
+      }
+    },
+    "confusion_matrix": [
+      [
+        179,
+        2,
+        6
+      ],
+      [
+        14,
+        7,
+        9
+      ],
+      [
+        9,
+        2,
+        51
+      ]
+    ]
+  },
+  "Gamifikasi": {
+    "status": "complete",
+    "samples": 688,
+    "train_samples": 550,
+    "test_samples": 138,
+    "distribution": {
+      "Positif": {
+        "count": 594,
+        "percentage": 86.33720930232558
+      },
+      "Netral": {
+        "count": 42,
+        "percentage": 6.104651162790697
+      },
+      "Negatif": {
+        "count": 52,
+        "percentage": 7.55813953488372
+      }
+    },
+    "cv_f1_mean": 0.5478296528443968,
+    "cv_f1_std": 0.04793464068073999,
+    "test_accuracy": 0.8840579710144928,
+    "test_f1_macro": 0.470275759706273,
+    "test_precision_macro": 0.5202020202020202,
+    "test_recall_macro": 0.4517443340972753,
+    "per_class": {
+      "accuracy": 0.8840579710144928,
+      "f1_macro": 0.470275759706273,
+      "precision_macro": 0.5202020202020202,
+      "recall_macro": 0.4517443340972753,
+      "Positif": {
+        "precision": 0.8939393939393939,
+        "recall": 0.9915966386554622,
+        "f1": 0.9402390438247012,
+        "support": 119
+      },
+      "Netral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 8
+      },
+      "Negatif": {
+        "precision": 0.6666666666666666,
+        "recall": 0.36363636363636365,
+        "f1": 0.47058823529411764,
+        "support": 11
+      }
+    },
+    "confusion_matrix": [
+      [
+        118,
+        0,
+        1
+      ],
+      [
+        7,
+        0,
+        1
+      ],
+      [
+        7,
+        0,
+        4
+      ]
+    ]
+  },
+  "Materi/Konten": {
+    "status": "complete",
+    "samples": 1373,
+    "train_samples": 1098,
+    "test_samples": 275,
+    "distribution": {
+      "Positif": {
+        "count": 1113,
+        "percentage": 81.06336489439184
+      },
+      "Netral": {
+        "count": 96,
+        "percentage": 6.991988346686089
+      },
+      "Negatif": {
+        "count": 164,
+        "percentage": 11.944646758922069
+      }
+    },
+    "cv_f1_mean": 0.5440054102044907,
+    "cv_f1_std": 0.02896373909019749,
+    "test_accuracy": 0.8763636363636363,
+    "test_f1_macro": 0.5461089538342757,
+    "test_precision_macro": 0.5448559670781893,
+    "test_recall_macro": 0.5495764823119083,
+    "per_class": {
+      "accuracy": 0.8763636363636363,
+      "f1_macro": 0.5461089538342757,
+      "precision_macro": 0.5448559670781893,
+      "recall_macro": 0.5495764823119083,
+      "Positif": {
+        "precision": 0.9012345679012346,
+        "recall": 0.9820627802690582,
+        "f1": 0.9399141630901288,
+        "support": 223
+      },
+      "Netral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 19
+      },
+      "Negatif": {
+        "precision": 0.7333333333333333,
+        "recall": 0.6666666666666666,
+        "f1": 0.6984126984126984,
+        "support": 33
+      }
+    },
+    "confusion_matrix": [
+      [
+        219,
+        0,
+        4
+      ],
+      [
+        15,
+        0,
+        4
+      ],
+      [
+        9,
+        2,
+        22
+      ]
+    ]
+  },
+  "Performa Teknis": {
+    "status": "complete",
+    "samples": 358,
+    "train_samples": 286,
+    "test_samples": 72,
+    "distribution": {
+      "Positif": {
+        "count": 95,
+        "percentage": 26.536312849162012
+      },
+      "Netral": {
+        "count": 30,
+        "percentage": 8.379888268156424
+      },
+      "Negatif": {
+        "count": 233,
+        "percentage": 65.08379888268156
+      }
+    },
+    "cv_f1_mean": 0.6527008494223411,
+    "cv_f1_std": 0.019413983022456997,
+    "test_accuracy": 0.75,
+    "test_f1_macro": 0.49037037037037035,
+    "test_precision_macro": 0.48612652608213097,
+    "test_recall_macro": 0.49794699514744306,
+    "per_class": {
+      "accuracy": 0.75,
+      "f1_macro": 0.49037037037037035,
+      "precision_macro": 0.48612652608213097,
+      "recall_macro": 0.49794699514744306,
+      "Positif": {
+        "precision": 0.6470588235294118,
+        "recall": 0.5789473684210527,
+        "f1": 0.6111111111111112,
+        "support": 19
+      },
+      "Netral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 6
+      },
+      "Negatif": {
+        "precision": 0.8113207547169812,
+        "recall": 0.9148936170212766,
+        "f1": 0.86,
+        "support": 47
+      }
+    },
+    "confusion_matrix": [
+      [
+        11,
+        1,
+        7
+      ],
+      [
+        3,
+        0,
+        3
+      ],
+      [
+        3,
+        1,
+        43
+      ]
+    ]
+  }
+}

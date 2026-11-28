@@ -1,0 +1,19 @@
+{
+  "stage": 7,
+  "identity": {
+    "dataset_sha256": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "development_sha256": "b5a3d53efbad5c4baa81401e6992bffa7a475b21356b7f864cb71cb20684fcee",
+    "holdout_sha256": "a51736b16cd60396e78274a386fd51036fdc78831bd201e97b4c0fa4c8e0b3c5",
+    "config_sha256": "046430281edccb3e11c6efc8488c85cbeebe8af6815128bede61aadd0854c4c2"
+  },
+  "final_model": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib",
+  "artifacts": [
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage7_final\\final_pipeline.joblib",
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage7_final\\metadata.json",
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage7_final\\final_model_evaluation.json",
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage7_final\\final_classification_report.json",
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage7_final\\final_confusion_matrix.csv",
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage7_final\\final_holdout_predictions.csv"
+  ],
+  "audit_executed": true
+}

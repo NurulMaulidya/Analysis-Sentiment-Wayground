@@ -1,0 +1,162 @@
+{
+  "status": "final",
+  "identity": {
+    "dataset_sha256": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "config_sha256": "ce679e4847eda889637918465d5493f997c113467f4109f850c7aa561013ba8e",
+    "development_sha256": "b5a3d53efbad5c4baa81401e6992bffa7a475b21356b7f864cb71cb20684fcee",
+    "holdout_sha256": "a51736b16cd60396e78274a386fd51036fdc78831bd201e97b4c0fa4c8e0b3c5"
+  },
+  "model_version": "20261127_213123",
+  "evaluation_timestamp": "2026-11-27T21:31:23.030487+07:00",
+  "methodology": {
+    "selection_metric": "f1_macro",
+    "holdout_used_for_selection": false,
+    "holdout_evaluated_once": true,
+    "final_evaluation_set": "untouched_holdout",
+    "training_data": "development_only",
+    "configuration_policy": "reuse_locked_research_configuration"
+  },
+  "dataset": {
+    "path": "data\\pipeline_output\\stage3_final_labeled.csv",
+    "sha256": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "labeling_signature": "b14145d36007280575d4fb3e8664248a3d164ac3fb59f367ee55b67782039913",
+    "total_samples": 2772,
+    "development_samples": 2216,
+    "holdout_samples": 556,
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final",
+    "class_distribution": {
+      "negatif": 425,
+      "netral": 547,
+      "positif": 1800
+    },
+    "classes": [
+      "negatif",
+      "netral",
+      "positif"
+    ]
+  },
+  "split": {
+    "train_size": 0.8,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true
+  },
+  "configuration": {
+    "tfidf": {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 2.0,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "multiclass": {
+      "strategy": "ovo"
+    },
+    "imbalance": {
+      "method": "none"
+    }
+  },
+  "metrics": {
+    "holdout_accuracy": 0.908273381294964,
+    "holdout_precision_macro": 0.8717069892473118,
+    "holdout_recall_macro": 0.8737216891044793,
+    "holdout_f1_macro": 0.8710775151245467,
+    "holdout_f1_weighted": 0.9101312442715213,
+    "train_accuracy_diagnostic": 0.9882671480144405,
+    "train_f1_macro_diagnostic": 0.984546714208722,
+    "holdout_error_rate": 0.09172661870503597
+  },
+  "holdout_metrics": {
+    "accuracy": 0.908273381294964,
+    "precision_macro": 0.8717069892473118,
+    "recall_macro": 0.8737216891044793,
+    "f1_macro": 0.8710775151245467,
+    "f1_weighted": 0.9101312442715213,
+    "error_rate": 0.09172661870503597,
+    "misclassified": 51
+  },
+  "confusion_matrix": [
+    [
+      73,
+      14,
+      0
+    ],
+    [
+      7,
+      91,
+      11
+    ],
+    [
+      0,
+      19,
+      341
+    ]
+  ],
+  "expert_holdout": {
+    "rows": 51,
+    "accuracy": 0.9019607843137255,
+    "f1_macro": 0.7261165335699497,
+    "support": {
+      "negatif": 23,
+      "netral": 3,
+      "positif": 25
+    }
+  },
+  "confusion_matrix_labels": [
+    "negatif",
+    "netral",
+    "positif"
+  ],
+  "per_class": {
+    "negatif": {
+      "precision": 0.9125,
+      "recall": 0.8390804597701149,
+      "f1-score": 0.874251497005988,
+      "support": 87.0,
+      "error_rate": 0.16091954022988506,
+      "misclassified": 14
+    },
+    "netral": {
+      "precision": 0.7338709677419355,
+      "recall": 0.8348623853211009,
+      "f1-score": 0.7811158798283262,
+      "support": 109.0,
+      "error_rate": 0.1651376146788991,
+      "misclassified": 18
+    },
+    "positif": {
+      "precision": 0.96875,
+      "recall": 0.9472222222222222,
+      "f1-score": 0.9578651685393258,
+      "support": 360.0,
+      "error_rate": 0.05277777777777778,
+      "misclassified": 19
+    }
+  },
+  "versions": {
+    "python": "3.10.6",
+    "scikit_learn": "1.7.2",
+    "numpy": "1.26.2",
+    "pandas": "2.1.4"
+  },
+  "artifacts": {
+    "pipeline": "models\\final\\final_pipeline.joblib",
+    "model": "models\\final\\final_pipeline.joblib",
+    "vectorizer": "models\\final\\final_pipeline.joblib",
+    "metadata": "models\\final\\metadata.json",
+    "predictions": "output\\experiments\\final_holdout_predictions.csv",
+    "evaluation": "output\\experiments\\final_model_evaluation.json",
+    "classification_report": "output\\experiments\\final_classification_report.json",
+    "confusion_matrix": "output\\experiments\\final_confusion_matrix.csv"
+  }
+}

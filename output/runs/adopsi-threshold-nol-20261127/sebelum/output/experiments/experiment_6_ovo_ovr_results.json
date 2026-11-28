@@ -1,0 +1,285 @@
+{
+  "experiment": "experiment_6_ovo_ovr",
+  "version": "FINAL",
+  "timestamp": "2026-10-26T23:10:55",
+  "configuration_source": {
+    "final_config_dependency": false,
+    "tfidf_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_3_tfidf_results.json",
+    "svm_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_4_svm_results.json",
+    "imbalance_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_5_class_imbalance_results.json",
+    "final_config_is_locked_after_all_experiments": true
+  },
+  "dataset": {
+    "path": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+    "rows_total": 3060,
+    "rows_development_train": 2448,
+    "rows_holdout": 612,
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final",
+    "classes": [
+      "negatif",
+      "netral",
+      "positif"
+    ],
+    "class_distribution": {
+      "positif": 1787,
+      "negatif": 705,
+      "netral": 568
+    }
+  },
+  "methodology": {
+    "cv": "StratifiedKFold",
+    "cv_folds": 5,
+    "random_state": 42,
+    "selection_metric": "mean_cv_f1_macro",
+    "selection_tiebreaker": "lower_cv_f1_macro_std",
+    "holdout_used_for_selection": false,
+    "tfidf_inside_cv_pipeline": true,
+    "imbalance_method": "none",
+    "scope": "Only One-vs-One vs One-vs-Rest",
+    "multiclass_base_estimator": "SVC",
+    "ovo_implementation": "OneVsOneClassifier(SVC)",
+    "ovr_implementation": "OneVsRestClassifier(SVC)"
+  },
+  "artifact_chain": {
+    "experiment_3_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_3_tfidf_results.json",
+    "experiment_4_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_4_svm_results.json",
+    "experiment_5_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_5_class_imbalance_results.json",
+    "artifact_validation": "PASS",
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale"
+    },
+    "imbalance": {
+      "method": "none",
+      "cv_macro_f1_mean": 0.8489130667536283,
+      "cv_macro_f1_std": 0.025793131659888162
+    }
+  },
+  "strategies": [
+    {
+      "strategy": "ovo",
+      "cv_folds": 5,
+      "fold_results": [
+        {
+          "fold": 1,
+          "accuracy": 0.889795918367347,
+          "precision_macro": 0.8778287659986345,
+          "recall_macro": 0.8553496650841783,
+          "f1_macro": 0.8658387679690742,
+          "f1_weighted": 0.8885869853046698
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.8938775510204081,
+          "precision_macro": 0.8770818168480806,
+          "recall_macro": 0.867315575280177,
+          "f1_macro": 0.8720279604278591,
+          "f1_weighted": 0.8934393029828266
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.8714285714285714,
+          "precision_macro": 0.8480036158607587,
+          "recall_macro": 0.8355803488546852,
+          "f1_macro": 0.8401754272438501,
+          "f1_weighted": 0.8699256681134457
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.8895705521472392,
+          "precision_macro": 0.8786776113508786,
+          "recall_macro": 0.8458121033342273,
+          "f1_macro": 0.8604958242928881,
+          "f1_weighted": 0.8875394165835611
+        },
+        {
+          "fold": 5,
+          "accuracy": 0.8486707566462167,
+          "precision_macro": 0.810455599014921,
+          "recall_macro": 0.7990551115551116,
+          "f1_macro": 0.8043391373673829,
+          "f1_weighted": 0.8469758055915451
+        }
+      ],
+      "mean_accuracy": 0.8786686699219566,
+      "std_accuracy": 0.018882998870537883,
+      "mean_precision_macro": 0.8584094818146546,
+      "mean_recall_macro": 0.840622560821676,
+      "mean_f1_macro": 0.8485754234602109,
+      "std_f1_macro": 0.02746611300122252,
+      "mean_f1_weighted": 0.8772934357152096,
+      "oof_confusion_matrix": [
+        [
+          444,
+          46,
+          74
+        ],
+        [
+          31,
+          360,
+          63
+        ],
+        [
+          52,
+          31,
+          1347
+        ]
+      ],
+      "oof_classification_report": {
+        "negatif": {
+          "precision": 0.8425047438330171,
+          "recall": 0.7872340425531915,
+          "f1-score": 0.8139321723189734,
+          "support": 564.0
+        },
+        "netral": {
+          "precision": 0.8237986270022883,
+          "recall": 0.7929515418502202,
+          "f1-score": 0.8080808080808081,
+          "support": 454.0
+        },
+        "positif": {
+          "precision": 0.9076819407008087,
+          "recall": 0.941958041958042,
+          "f1-score": 0.9245024021962938,
+          "support": 1430.0
+        },
+        "accuracy": 0.8786764705882353,
+        "macro avg": {
+          "precision": 0.8579951038453714,
+          "recall": 0.8407145421204846,
+          "f1-score": 0.8488384608653584,
+          "support": 2448.0
+        },
+        "weighted avg": {
+          "precision": 0.8771088347152846,
+          "recall": 0.8786764705882353,
+          "f1-score": 0.8774366287570622,
+          "support": 2448.0
+        }
+      }
+    },
+    {
+      "strategy": "ovr",
+      "cv_folds": 5,
+      "fold_results": [
+        {
+          "fold": 1,
+          "accuracy": 0.8857142857142857,
+          "precision_macro": 0.8773448807200587,
+          "recall_macro": 0.8419574525769216,
+          "f1_macro": 0.8578477768777478,
+          "f1_weighted": 0.8836699291121278
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.8816326530612245,
+          "precision_macro": 0.8646792846275786,
+          "recall_macro": 0.8535432119502916,
+          "f1_macro": 0.858761160417342,
+          "f1_weighted": 0.8811799570654453
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.8714285714285714,
+          "precision_macro": 0.8468912086959156,
+          "recall_macro": 0.838435900382803,
+          "f1_macro": 0.8419775561399051,
+          "f1_weighted": 0.8705089302054514
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.8916155419222904,
+          "precision_macro": 0.8827526865107975,
+          "recall_macro": 0.8447160509107411,
+          "f1_macro": 0.8606065647637863,
+          "f1_weighted": 0.8888573212951758
+        },
+        {
+          "fold": 5,
+          "accuracy": 0.8404907975460123,
+          "precision_macro": 0.8042604479386087,
+          "recall_macro": 0.7887112887112887,
+          "f1_macro": 0.7959970439129554,
+          "f1_weighted": 0.838576260181403
+        }
+      ],
+      "mean_accuracy": 0.8741763699344769,
+      "std_accuracy": 0.020218262548969596,
+      "mean_precision_macro": 0.8551857016985919,
+      "mean_recall_macro": 0.8334727809064091,
+      "mean_f1_macro": 0.8430380204223473,
+      "std_f1_macro": 0.02733668699430802,
+      "mean_f1_weighted": 0.8725584795719208,
+      "oof_confusion_matrix": [
+        [
+          448,
+          40,
+          76
+        ],
+        [
+          35,
+          348,
+          71
+        ],
+        [
+          52,
+          34,
+          1344
+        ]
+      ],
+      "oof_classification_report": {
+        "negatif": {
+          "precision": 0.8373831775700935,
+          "recall": 0.7943262411347518,
+          "f1-score": 0.8152866242038217,
+          "support": 564.0
+        },
+        "netral": {
+          "precision": 0.8246445497630331,
+          "recall": 0.7665198237885462,
+          "f1-score": 0.7945205479452054,
+          "support": 454.0
+        },
+        "positif": {
+          "precision": 0.9014084507042254,
+          "recall": 0.9398601398601398,
+          "f1-score": 0.9202327969873331,
+          "support": 1430.0
+        },
+        "accuracy": 0.8741830065359477,
+        "macro avg": {
+          "precision": 0.8544787260124508,
+          "recall": 0.8335687349278126,
+          "f1-score": 0.8433466563787867,
+          "support": 2448.0
+        },
+        "weighted avg": {
+          "precision": 0.8724210875200131,
+          "recall": 0.8741830065359477,
+          "f1-score": 0.8727397404043975,
+          "support": 2448.0
+        }
+      }
+    }
+  ],
+  "winner_by_cv_f1_macro": "ovo",
+  "locked_multiclass": {
+    "strategy": "ovo",
+    "mean_f1_macro": 0.8485754234602109,
+    "std_f1_macro": 0.02746611300122252
+  },
+  "holdout_note": "CV digunakan untuk memilih strategi multiclass. Holdout tetap tidak disentuh dan wajib digunakan satu kali pada evaluasi final setelah seluruh konfigurasi terkunci."
+}

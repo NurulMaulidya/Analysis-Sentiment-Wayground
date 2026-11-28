@@ -1,0 +1,70 @@
+{
+  "dataset": {
+    "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final"
+  },
+  "split": {
+    "train_size": 0.8,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true,
+    "cv_folds": 5
+  },
+  "labeling": {
+    "method": "InSetLexicon + ExpertValidation",
+    "neutral_threshold": 0.0,
+    "classes": [
+      "Positif",
+      "Netral",
+      "Negatif"
+    ],
+    "initial_label_column": "sentiment_label_inset",
+    "expert_label_column": "sentiment_label_expert",
+    "final_label_column": "sentiment_label_final"
+  },
+  "model": {
+    "tfidf": {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 2.0,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "multiclass": {
+      "strategy": "ovo"
+    },
+    "imbalance": {
+      "method": "none"
+    }
+  },
+  "evaluation": {
+    "average": "macro",
+    "selection_metric": "f1_macro",
+    "selection_rule": "Highest CV Macro F1, then lowest CV standard deviation, then simpler model",
+    "holdout_test_used_for_selection": false
+  },
+  "artifacts": {
+    "best_config": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\best_config.json",
+    "experiment_results": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\experiment_results.json",
+    "pipeline": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib",
+    "model": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib",
+    "vectorizer": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib",
+    "metadata": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\metadata.json",
+    "evaluation": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_model_evaluation.json",
+    "classification_report": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_classification_report.json",
+    "confusion_matrix": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_confusion_matrix.csv",
+    "predictions": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_holdout_predictions.csv"
+  },
+  "model_configuration_sha256": "ce679e4847eda889637918465d5493f997c113467f4109f850c7aa561013ba8e",
+  "locked_at": "2026-11-27T22:51:26.136968+07:00"
+}

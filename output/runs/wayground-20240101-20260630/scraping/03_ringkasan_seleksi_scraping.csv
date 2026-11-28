@@ -1,0 +1,4 @@
+﻿tahap,status,masuk,dikeluarkan,tersisa
+Filter periode,DROP_PERIOD,21989,17567,4422
+Konten mentah kosong,DROP_EMPTY_CONTENT,4422,0,4422
+Duplikat konten,DROP_DUPLICATE_CONTENT,4422,1306,3116

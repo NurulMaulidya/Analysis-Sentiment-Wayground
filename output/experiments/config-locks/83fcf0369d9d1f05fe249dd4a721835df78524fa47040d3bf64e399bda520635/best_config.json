@@ -1,0 +1,150 @@
+{
+  "config_version": "locked-from-final-config",
+  "locked_at": "2026-10-27T00:30:17.609322+07:00",
+  "source_of_truth": {
+    "file": "shared/final_config.py",
+    "role": "single_source_of_truth",
+    "selection_performed_here": false
+  },
+  "project": {
+    "name": "Wayground Sentiment Analysis",
+    "method": "TF-IDF + SVM"
+  },
+  "dataset": {
+    "path": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final",
+    "rows": 3060,
+    "classes": [
+      "positif",
+      "netral",
+      "negatif"
+    ],
+    "class_distribution": {
+      "negatif": 705,
+      "netral": 568,
+      "positif": 1787
+    },
+    "expert_validated_rows": 288
+  },
+  "split": {
+    "train_size": 0.8,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true,
+    "cv_folds": 5,
+    "train_rows": 2448,
+    "holdout_rows": 612
+  },
+  "labeling": {
+    "method": "InSetLexicon + ExpertValidation",
+    "base_method": "InSetLexicon",
+    "neutral_threshold": 0.0,
+    "final_label_column": "sentiment_label_final"
+  },
+  "model": {
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "imbalance": {
+      "method": "none"
+    },
+    "multiclass": {
+      "strategy": "ovo",
+      "implementation": "native_svc_ovo"
+    }
+  },
+  "evaluation": {
+    "selection_metric": "f1_macro",
+    "selection_rule": "Selection dilakukan sebelum locking, di luar lock_final_config.py",
+    "average": "macro",
+    "holdout_test_used_for_selection": false,
+    "final_holdout_size": 612,
+    "cv_macro_f1": 0.8489130667536283,
+    "cv_std": 0.023070078297644767
+  },
+  "experiment_verification": {
+    "experiment_3_tfidf": {
+      "source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_3_tfidf_results.json",
+      "configuration": {
+        "max_features": 3000,
+        "ngram_range": [
+          1,
+          1
+        ],
+        "sublinear_tf": true,
+        "min_df": 1,
+        "max_df": 0.9
+      },
+      "cv_macro_f1": 0.8414587012679273,
+      "cv_std": 0.019341156664406042
+    },
+    "experiment_4_svm": {
+      "source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_4_svm_results.json",
+      "configuration": {
+        "kernel": "linear",
+        "C": 1.5,
+        "gamma": "scale",
+        "class_weight": null
+      },
+      "cv_macro_f1": 0.8489130667536283,
+      "cv_std": 0.023070078297644767
+    },
+    "experiment_5_class_imbalance": {
+      "source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_5_class_imbalance_results.json",
+      "locked_method": "none",
+      "cv_macro_f1": 0.8489130667536283,
+      "cv_std": 0.025793131659888162
+    },
+    "experiment_6_multiclass": {
+      "source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_6_ovo_ovr_results.json",
+      "locked_strategy": "ovo",
+      "cv_macro_f1": 0.8485754234602109,
+      "cv_std": 0.02746611300122252
+    },
+    "experiment_7_regularization": {
+      "source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_7_regularization_gap_constrained.json",
+      "role": "diagnostic_only",
+      "diagnostic_winner": {
+        "available": true,
+        "role": "diagnostic_only",
+        "C": 0.01,
+        "cv_macro_f1": 0.24583128256290876,
+        "cv_std": 0.00015531627678437343,
+        "train_cv_gap": -9.810356546569032e-08
+      }
+    }
+  },
+  "artifacts": {
+    "final_config": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\shared\\final_config.py",
+    "best_config_snapshot": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\best_config.json",
+    "final_pipeline": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\final\\final_pipeline.joblib",
+    "metadata": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\final\\metadata.json",
+    "final_evaluation": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\final_model_evaluation.json",
+    "classification_report": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\final_classification_report.json",
+    "confusion_matrix": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\final_confusion_matrix.csv",
+    "predictions": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\final_holdout_predictions.csv"
+  },
+  "reproducibility": {
+    "random_state": 42,
+    "cv_folds": 5,
+    "split_ratio": "80:20",
+    "development_rows": 2448,
+    "holdout_rows": 612,
+    "selection_metric": "f1_macro",
+    "holdout_used_during_experiments": false
+  }
+}

@@ -1,0 +1,2 @@
+﻿source_row,reviewId,at,rating,content,appVersion,pass_name,batch,language_detected,language_confidence,status,reason,matched_reviewId,matched_source_row
+4,003,2026-06-30,4,,,,,empty,0.0,DROP_EMPTY_CONTENT,Konten mentah kosong,,

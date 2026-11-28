@@ -1,0 +1,66 @@
+﻿kata,jumlah_ulasan_pengembangan,bobot_inset,bobot_oov,bobot_gabungan,sumber_kata_inset
+bantu,227,,2.0,2.0,bantu | dibantu | membantu
+cocok,50,,2.0,2.0,cocok | mencocok
+pakai,29,4.0,,4.0,berpakaian
+baru,16,4.0,,4.0,pembaruan | terbaru
+paham,16,3.0,,3.0,memahami
+asyik,14,,2.0,2.0,
+teman,14,-3.0,,-3.0,berteman
+kali,12,-3.0,,-3.0,dua kali
+love,12,,2.0,2.0,love
+utama,12,4.0,,4.0,terutama
+mulai,8,1.0,,1.0,dimulai | mulai
+bagaimana,7,-2.0,,-2.0,bagaimana pun
+buku,4,-5.0,,-5.0,membukukan
+cipta,4,3.0,,3.0,ciptaan
+dasar,4,-4.0,,-4.0,berdasarkan | mendasar
+gatau,4,-1.0,,-1.0,gatau
+hebat,4,-4.0,,-4.0,menghebat
+laksana,4,-3.0,,-3.0,melaksanakan | pelaksanaan
+bagai,3,3.0,,3.0,berbagai
+jaya,3,4.0,,4.0,berjaya | jaya | kejayaan
+join,3,1.0,,1.0,join
+panjang,3,2.0,,2.0,memanjang | panjang | perpanjangan
+solusi,3,3.0,,3.0,solusi | solusinya
+ubah,3,4.0,,4.0,perubahan
+bikin,2,3.0,,3.0,bikinan
+cepet,2,2.0,,2.0,cepet
+favorit,2,5.0,,5.0,fav
+jiwa,2,3.0,,3.0,berjiwa
+kata kata,2,-4.0,,-4.0,kata-kata
+nama,2,4.0,,4.0,bernama | kenamaan
+perhati,2,4.0,,4.0,perhatian
+peringkat,2,4.0,,4.0,berperingkat
+tepat,2,3.0,,3.0,bertepat guna | bertepatan | tepat guna
+ada ada,1,-4.0,,-4.0,mengada-ada
+ban,1,-4.0,,-4.0,berbantah | pembantah
+benar benar,1,2.0,,2.0,benar-benar
+berandal,1,-5.0,,-5.0,berandalan
+bicara,1,-3.0,,-3.0,berbicara
+dedikasi,1,-3.0,,-3.0,berdedikasi
+duit,1,4.0,,4.0,berduit
+gado gado,1,-4.0,,-4.0,gado-gado
+gel,1,-3.0,,-3.0,gelis
+iring,1,-3.0,,-3.0,iringan | pengiring
+istimewa,1,-3.0,,-3.0,mengistimewakan
+jadi jadi,1,1.0,,1.0,menjadi-jadi
+kacau,1,-4.0,,-4.0,kekacauan | memperkacaukan
+kawan,1,-3.0,,-3.0,berkawan | berkawanan
+kesan,1,4.0,,4.0,mengesankan
+ketes,1,-3.0,,-3.0,mengetes
+kipas,1,3.0,,3.0,mengipasi
+lik,1,-4.0,,-4.0,berlik
+mundur,1,-5.0,,-5.0,kemunduran
+olah,1,-4.0,,-4.0,memperolahkan
+papas,1,-5.0,,-5.0,memapas
+pecah,1,-4.0,,-4.0,memecah
+penuh,1,-3.0,,-3.0,memenuhi
+pucuk,1,-4.0,,-4.0,berpucuk
+raja,1,-3.0,,-3.0,kerajaan
+ruok,1,-5.0,,-5.0,meruok
+salut,1,-3.0,,-3.0,penyalut
+sepenuh,1,-3.0,,-3.0,sepenuhnya
+sertifikat,1,-4.0,,-4.0,penyertifikatan
+tahun,1,-5.0,,-5.0,menahun
+terus terus,1,4.0,,4.0,terus-menerus
+tunjuk,1,-3.0,,-3.0,menunjukkan | pertunjuk | pertunjukan

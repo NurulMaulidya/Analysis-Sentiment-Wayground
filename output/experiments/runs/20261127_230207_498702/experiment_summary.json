@@ -1,0 +1,96 @@
+{
+  "generated_at": "2026-11-27T23:10:33.109611+07:00",
+  "experiments": [
+    {
+      "experiment": 3,
+      "name": "TF-IDF",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_3_tfidf_results.json",
+          "size_bytes": 65666,
+          "cv_macro_f1": 0.8543381163086522,
+          "max_features": 5000,
+          "ngram_range": [
+            1,
+            2
+          ]
+        },
+        {
+          "file": "output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_3_tfidf_results.csv",
+          "size_bytes": 22103
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 165.653
+    },
+    {
+      "experiment": 4,
+      "name": "SVM",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_4_svm_results.json",
+          "size_bytes": 47665,
+          "cv_macro_f1": 0.8478878892395599,
+          "C": 2.0,
+          "kernel": "linear"
+        },
+        {
+          "file": "output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_4_svm_results.csv",
+          "size_bytes": 16965
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 197.913
+    },
+    {
+      "experiment": 5,
+      "name": "Class Imbalance",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_5_class_imbalance_results.json",
+          "size_bytes": 5348,
+          "cv_macro_f1": 0.8551713136922853,
+          "method": "random_over"
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 18.17
+    },
+    {
+      "experiment": 6,
+      "name": "Multiclass OvO vs OvR",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_6_ovo_ovr_results.json",
+          "size_bytes": 9933,
+          "cv_macro_f1": 0.8542994327538025
+        },
+        {
+          "file": "output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_6_ovo_ovr_results.csv",
+          "size_bytes": 443
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 18.108
+    },
+    {
+      "experiment": 7,
+      "name": "Regularization / Generalization Gap",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_7_regularization_gap_constrained.json",
+          "size_bytes": 7426,
+          "cv_macro_f1": 0.8542994327538025,
+          "selection_status": "REFERENCE_RETAINED",
+          "C": 2.0
+        },
+        {
+          "file": "output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_7_regularization_gap_constrained.csv",
+          "size_bytes": 1951
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 105.072
+    }
+  ]
+}

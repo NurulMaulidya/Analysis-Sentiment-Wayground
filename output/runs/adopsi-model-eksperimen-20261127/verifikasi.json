@@ -1,0 +1,51 @@
+{
+  "status": "ok",
+  "experiment_run": "20261127_211741_973678",
+  "model_version": "20261127_213123",
+  "training_identity": {
+    "dataset_sha256": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "config_sha256": "ce679e4847eda889637918465d5493f997c113467f4109f850c7aa561013ba8e",
+    "development_sha256": "b5a3d53efbad5c4baa81401e6992bffa7a475b21356b7f864cb71cb20684fcee",
+    "holdout_sha256": "a51736b16cd60396e78274a386fd51036fdc78831bd201e97b4c0fa4c8e0b3c5"
+  },
+  "same_holdout_ids_and_gold_labels": true,
+  "same_dataset_and_stage5_split_hashes": true,
+  "vocabulary_size": 2000,
+  "holdout_before": {
+    "accuracy": 0.8902877697841727,
+    "precision_macro": 0.8499244813193317,
+    "recall_macro": 0.8419695478458529,
+    "f1_macro": 0.8454357335755294,
+    "f1_weighted": 0.8885828266038045,
+    "error_rate": 0.10971223021582734,
+    "misclassified": 61
+  },
+  "holdout_after": {
+    "accuracy": 0.908273381294964,
+    "precision_macro": 0.8717069892473118,
+    "recall_macro": 0.8737216891044793,
+    "f1_macro": 0.8710775151245467,
+    "f1_weighted": 0.9101312442715213,
+    "error_rate": 0.09172661870503597,
+    "misclassified": 51
+  },
+  "model_audit": {
+    "total_checks": 31,
+    "passed": 31,
+    "failed": 0
+  },
+  "output_sha256": {
+    "models/final/final_pipeline.joblib": "e066d852bd21917bee5da979b8d1ea95978a3adcb670f6551d9cad2dec4dea0e",
+    "models/final/metadata.json": "895cce5ff37bc0bb5b83f49ecd153ae1585b6c9c9c5596182713d1ccfe0a91c6",
+    "output/experiments/best_config.json": "af769a419e2667f9e561de113c8d875e40071c48923a60abf1edebada932d8e6",
+    "output/experiments/final_model_evaluation.json": "7610e386d0254beeb4f7700b70fb005ba863415e9b40d821a0ecd0f64195bcc7",
+    "output/audit/final_pipeline_audit.json": "78aa506d62bbe2780a95c079e4a64d766148a0528cc2454955a3ff80087ffb19",
+    "output/experiments/oof_generalization_final.json": "19fa6af037eea7124c36f0208e2d6d41de18e3de7e4bbbcb10ef4bfa02f3b532",
+    "data/04_tfidf_analysis.xlsx": "759feba9d99602399ab036dbce599f3281f67e61b2e6bcef2222af6e67e439f4",
+    "output/experiments/tfidf_analysis_results.json": "5b349c8f76867b2d6642b4b07b2de05a098ddb0bd92d99f573eb2170742b2a5d",
+    "output/experiments/final_classification_report.json": "1aaa1cacfc31dfea8d3501c11b0734f5370b5dec5f5d651c3862498351250e25",
+    "output/experiments/final_confusion_matrix.csv": "4da3f9cecd7dbc6642c26735e39eacb1f047aa633b49ce4944e578389b5f83eb",
+    "output/experiments/final_holdout_predictions.csv": "a3b9c7e5739f524469b2eca85adbe33a123385ae51749f23fa02ca9df8616caa",
+    "output/experiments/oof_generalization_final_summary.csv": "667c71669810660b1770aabad760c0216695fc5552bdfa7fa0c2ca90132c574f"
+  }
+}

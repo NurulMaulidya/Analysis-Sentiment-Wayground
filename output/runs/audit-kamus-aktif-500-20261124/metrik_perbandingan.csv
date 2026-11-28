@@ -1,0 +1,3 @@
+﻿mode,akurasi_pakar,macro_f1_pakar,presisi_netral,recall_netral,f1_netral,label_berubah_total,koreksi_pakar,kesalahan_baru_pakar,positif,netral,negatif,ulasan_dengan_bobot,token_berbobot
+aktif_lama,0.8339100346020761,0.6864170083671972,0.25,0.42105263157894735,0.3137254901960784,0,0,0,1762,629,389,2197,4135
+aktif_kurasi,0.8339100346020761,0.685872577069412,0.24242424242424243,0.42105263157894735,0.3076923076923077,43,0,0,1792,592,396,2234,4744

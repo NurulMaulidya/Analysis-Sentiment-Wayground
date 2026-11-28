@@ -1,0 +1,216 @@
+{
+  "experiment": "experiment_7_regularization_gap_constrained",
+  "version": "FINAL",
+  "gap_threshold": 0.03,
+  "selection_status": "PASS",
+  "holdout_used_for_selection": false,
+  "selection_metric": "cv_macro_f1_mean",
+  "selection_constraint": "train_cv_gap < 0.03 when eligible candidates exist",
+  "only_changed_parameter": "C",
+  "artifact_chain": {
+    "experiment_3_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_3_tfidf_results.json",
+    "experiment_4_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_4_svm_results.json",
+    "experiment_5_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_5_class_imbalance_results.json",
+    "experiment_6_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_6_ovo_ovr_results.json",
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm_from_experiment_4": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale"
+    },
+    "imbalance_from_experiment_5": {
+      "method": "none",
+      "cv_macro_f1_mean": 0.8489130667536283,
+      "cv_macro_f1_std": 0.025793131659888162
+    },
+    "multiclass_from_experiment_6": {
+      "strategy": "ovo",
+      "cv_macro_f1_mean": 0.8485754234602109,
+      "cv_macro_f1_std": 0.02746611300122252
+    },
+    "artifact_validation": "PASS"
+  },
+  "locked_base_configuration": {
+    "kernel": "linear",
+    "gamma": "scale",
+    "multiclass": "ovo",
+    "imbalance": "none",
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    }
+  },
+  "reference_C_from_experiment_4": 1.5,
+  "C_values": [
+    0.01,
+    0.05,
+    0.06,
+    0.1,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "best": {
+    "C": 0.06,
+    "train_f1": 0.28702389604439466,
+    "cv_f1_mean": 0.26870619844676685,
+    "cv_f1_std": 0.00675967226362943,
+    "train_cv_gap": 0.018317697597627802,
+    "gap_percentage_points": 1.8317697597627802,
+    "gap_pass": true,
+    "cv_f1_scores": [
+      0.27554646910974817,
+      0.26389942156993945,
+      0.27554646910974817,
+      0.2582522451581454,
+      0.27028638728625315
+    ]
+  },
+  "results": [
+    {
+      "C": 0.01,
+      "train_f1": 0.2458311844593433,
+      "cv_f1_mean": 0.24583128256290876,
+      "cv_f1_std": 0.00015531627678437343,
+      "train_cv_gap": -9.810356546569032e-08,
+      "gap_percentage_points": -9.810356546569032e-06,
+      "gap_pass": true,
+      "cv_f1_scores": [
+        0.2457044673539519,
+        0.2457044673539519,
+        0.2457044673539519,
+        0.24602150537634407,
+        0.24602150537634407
+      ]
+    },
+    {
+      "C": 0.05,
+      "train_f1": 0.2664201780667644,
+      "cv_f1_mean": 0.2544429139257287,
+      "cv_f1_std": 0.0031519903057252692,
+      "train_cv_gap": 0.01197726414103567,
+      "gap_percentage_points": 1.197726414103567,
+      "gap_pass": true,
+      "cv_f1_scores": [
+        0.25186945859271836,
+        0.25186945859271836,
+        0.25186945859271836,
+        0.2582522451581454,
+        0.2583539486923432
+      ]
+    },
+    {
+      "C": 0.06,
+      "train_f1": 0.28702389604439466,
+      "cv_f1_mean": 0.26870619844676685,
+      "cv_f1_std": 0.00675967226362943,
+      "train_cv_gap": 0.018317697597627802,
+      "gap_percentage_points": 1.8317697597627802,
+      "gap_pass": true,
+      "cv_f1_scores": [
+        0.27554646910974817,
+        0.26389942156993945,
+        0.27554646910974817,
+        0.2582522451581454,
+        0.27028638728625315
+      ]
+    },
+    {
+      "C": 0.1,
+      "train_f1": 0.41157131823892973,
+      "cv_f1_mean": 0.35753736566574384,
+      "cv_f1_std": 0.02188857935270585,
+      "train_cv_gap": 0.054033952573185884,
+      "gap_percentage_points": 5.403395257318588,
+      "gap_pass": false,
+      "cv_f1_scores": [
+        0.3556930936241281,
+        0.3698257395935854,
+        0.3913934297440152,
+        0.3278487606091246,
+        0.3429258047578658
+      ]
+    },
+    {
+      "C": 0.5,
+      "train_f1": 0.913477571441938,
+      "cv_f1_mean": 0.8121760354463611,
+      "cv_f1_std": 0.01960638313050336,
+      "train_cv_gap": 0.1013015359955769,
+      "gap_percentage_points": 10.13015359955769,
+      "gap_pass": false,
+      "cv_f1_scores": [
+        0.8091546666326862,
+        0.8199970844919727,
+        0.8077628929555907,
+        0.8422499376300884,
+        0.781715595521467
+      ]
+    },
+    {
+      "C": 1.0,
+      "train_f1": 0.9514540672303097,
+      "cv_f1_mean": 0.8396024180611148,
+      "cv_f1_std": 0.027336220358491176,
+      "train_cv_gap": 0.11185164916919488,
+      "gap_percentage_points": 11.185164916919488,
+      "gap_pass": false,
+      "cv_f1_scores": [
+        0.8547006705545804,
+        0.8628137657044088,
+        0.8336068519866977,
+        0.8581698565218719,
+        0.7887209455380152
+      ]
+    },
+    {
+      "C": 1.5,
+      "train_f1": 0.9689662062770834,
+      "cv_f1_mean": 0.8485754234602109,
+      "cv_f1_std": 0.024566438299369726,
+      "train_cv_gap": 0.12039078281687254,
+      "gap_percentage_points": 12.039078281687255,
+      "gap_pass": false,
+      "cv_f1_scores": [
+        0.8658387679690742,
+        0.8720279604278591,
+        0.8401754272438501,
+        0.8604958242928881,
+        0.8043391373673829
+      ]
+    },
+    {
+      "C": 2.0,
+      "train_f1": 0.9751044574196048,
+      "cv_f1_mean": 0.8476199210767602,
+      "cv_f1_std": 0.02588286286476911,
+      "train_cv_gap": 0.12748453634284462,
+      "gap_percentage_points": 12.748453634284463,
+      "gap_pass": false,
+      "cv_f1_scores": [
+        0.8674603039336969,
+        0.8689991739823166,
+        0.8497275702149544,
+        0.8538474126151074,
+        0.7980651446377253
+      ]
+    }
+  ],
+  "runtime_seconds": 45.6092
+}

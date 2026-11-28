@@ -1,0 +1,17 @@
+{
+  "fingerprint": {
+    "input_sha256": "3a53e451922d6ef230636a05f0f95bda85ecb925c4f3b2ca428e0286a673760f",
+    "files_sha256": {
+      "shared\\preprocessing.py": "4d288737da4cd97b2c81b566e3ef599a814b2af6f4269d2e6a0d7a1e58a4617a",
+      "pipeline\\clean_data.py": "0c0d3a879404032c38f3f4e382e20b2ef5dc5bf3c200c31caa5d85016366d4f6",
+      "pipeline\\run_pipeline.py": "ef53c82a53173ad68bee5cb62b315f9b7dcc58ce4a238dc20ef07be6e539bad2",
+      "shared\\constants.py": "f8e456700099fd765c4638d467d9772a97c050e8b742739c99699cf6d3cb0f1e",
+      "shared\\stemmer.py": "fc1621b4b8528a2bd4fe74e76bd4cce01519aad59bb2764e16567c19abb6d4be",
+      "data\\slang_dict_v2.json": "43bf0a1d3dee474a69a3a4e0cc065cd7046231c65366a304c08b0812247e3224",
+      "data\\normalization_dict_v2.json": "75e4b5d3c669781cc724ed0f60bea635c8881925b29949518eca486ff83c3b1c"
+    }
+  },
+  "preprocessing_version": "skripsi-v2",
+  "input_rows": 3116,
+  "cleaned_rows": 2780
+}

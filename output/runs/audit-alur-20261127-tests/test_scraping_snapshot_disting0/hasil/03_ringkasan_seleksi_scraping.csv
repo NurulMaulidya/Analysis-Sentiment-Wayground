@@ -1,0 +1,4 @@
+﻿tahap,status,masuk,dikeluarkan,tersisa
+Filter periode,DROP_PERIOD,3,1,2
+Konten mentah kosong,DROP_EMPTY_CONTENT,2,0,2
+Duplikat konten,DROP_DUPLICATE_CONTENT,2,1,1

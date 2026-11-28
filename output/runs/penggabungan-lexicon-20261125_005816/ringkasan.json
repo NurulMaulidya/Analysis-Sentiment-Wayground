@@ -1,0 +1,370 @@
+{
+  "sumber": {
+    "dataset\\kamus_positive.tsv": "8fd4b48e30009aa7973378900f38c47067c3c619d9f61834a5e491efb5c805d9",
+    "dataset\\kamus_negative.tsv": "802c06d5b3e87a08057696d258a0e8be7a68f2d6fff1d20dbf702170fd9c7f2d",
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage2_preprocessed_new.csv": "c453d7326a7cc2a24f00e6e6e03b3253cd14d5f5ecbc5aa21d64d22421c941a3",
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage5_split\\development.csv": "3e318d4120d4c08f7d6002567e4a637d9174c5a971fd8d58144817f92d53a3fc",
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage5_split\\holdout.csv": "bf5b545c2d8764f4278f6c651d96f70bc1d5866c6094f7e76d05e4bda60ff600"
+  },
+  "kamus_awal": {
+    "lexicon_positive.tsv": "6a9cd454fe049082215906bebd11f680ae6bbb3e556af40ec014f4a15b5f8ff1",
+    "lexicon_negative.tsv": "56ab8abe7cc7f0155ac0442d94cc84f8938eabf40e1fc02be63868c95af4d4ea"
+  },
+  "kamus_gabungan": {
+    "lexicon_positive.tsv": "1e61193f2bf79d75bf7ce9452a68f469db79c52324c1fe7c84cffe2af92ef658",
+    "lexicon_negative.tsv": "54b468d749ade036785eea4d226af752a7c056f1d1161f88225e4f95b6b65b8b"
+  },
+  "ringkasan_sumber": {
+    "kamus_positive.tsv": {
+      "bobot_aktif_dipertahankan": 82,
+      "polaritas_tunggal_tidak_cukup_jelas": 273,
+      "ditambahkan": 11,
+      "hilang_pada_preprocessing": 4,
+      "belum_teramati_di_development": 31,
+      "konflik_polaritas_aktif": 1
+    },
+    "kamus_negative.tsv": {
+      "bobot_aktif_dipertahankan": 40,
+      "polaritas_tunggal_tidak_cukup_jelas": 136,
+      "ditambahkan": 13,
+      "hilang_pada_preprocessing": 2,
+      "belum_teramati_di_development": 23,
+      "konflik_polaritas_aktif": 1,
+      "ditambahkan_dengan_koreksi_polaritas": 1
+    }
+  },
+  "duplikat_mentah": 0,
+  "konflik_sumber_setelah_preprocessing": [],
+  "kolisi_normalisasi_sumber": {
+    "quizizz": 2,
+    "bug": 2,
+    "lag": 2
+  },
+  "entri_aktif_awal": {
+    "positif": 500,
+    "negatif": 500
+  },
+  "entri_gabungan": {
+    "positif": 515,
+    "negatif": 515
+  },
+  "tambahan": {
+    "semangat ajar": {
+      "bobot": 1.0,
+      "sumber": "semangat",
+      "ulasan_pengembangan": 9
+    },
+    "tambah semangat": {
+      "bobot": 1.0,
+      "sumber": "semangat",
+      "ulasan_pengembangan": 3
+    },
+    "buat semangat": {
+      "bobot": 1.0,
+      "sumber": "semangat",
+      "ulasan_pengembangan": 3
+    },
+    "wow": {
+      "bobot": 1.0,
+      "sumber": "wow",
+      "ulasan_pengembangan": 4
+    },
+    "top": {
+      "bobot": 1.0,
+      "sumber": "top",
+      "ulasan_pengembangan": 4
+    },
+    "like": {
+      "bobot": 1.0,
+      "sumber": "like",
+      "ulasan_pengembangan": 4
+    },
+    "tambah motivasi": {
+      "bobot": 1.0,
+      "sumber": "motivasi",
+      "ulasan_pengembangan": 1
+    },
+    "tingkat motivasi": {
+      "bobot": 1.0,
+      "sumber": "motivasi",
+      "ulasan_pengembangan": 1
+    },
+    "likee": {
+      "bobot": 1.0,
+      "sumber": "likee",
+      "ulasan_pengembangan": 1
+    },
+    "rekomend": {
+      "bobot": 1.0,
+      "sumber": "rekomend",
+      "ulasan_pengembangan": 1
+    },
+    "loveee": {
+      "bobot": 1.0,
+      "sumber": "loveee",
+      "ulasan_pengembangan": 1
+    },
+    "lov": {
+      "bobot": 1.0,
+      "sumber": "lov",
+      "ulasan_pengembangan": 2
+    },
+    "woww": {
+      "bobot": 1.0,
+      "sumber": "woww",
+      "ulasan_pengembangan": 1
+    },
+    "lebih pintarrr": {
+      "bobot": 1.0,
+      "sumber": "pintarrr",
+      "ulasan_pengembangan": 1
+    },
+    "masalah terus": {
+      "bobot": -1.0,
+      "sumber": "masalah",
+      "ulasan_pengembangan": 1
+    },
+    "malah hilang": {
+      "bobot": -1.0,
+      "sumber": "hilang",
+      "ulasan_pengembangan": 1
+    },
+    "suka hilang": {
+      "bobot": -1.0,
+      "sumber": "hilang",
+      "ulasan_pengembangan": 1
+    },
+    "berat banget aplikasi": {
+      "bobot": -1.0,
+      "sumber": "berat",
+      "ulasan_pengembangan": 1
+    },
+    "aneh": {
+      "bobot": -1.0,
+      "sumber": "aneh",
+      "ulasan_pengembangan": 3
+    },
+    "bodoh": {
+      "bobot": -1.0,
+      "sumber": "bodoh",
+      "ulasan_pengembangan": 1
+    },
+    "ilang": {
+      "bobot": -1.0,
+      "sumber": "ilang",
+      "ulasan_pengembangan": 1
+    },
+    "disalahin": {
+      "bobot": -1.0,
+      "sumber": "disalahin",
+      "ulasan_pengembangan": 2
+    },
+    "loading muter": {
+      "bobot": -1.0,
+      "sumber": "muter",
+      "ulasan_pengembangan": 1
+    },
+    "muter mulu": {
+      "bobot": -1.0,
+      "sumber": "muter",
+      "ulasan_pengembangan": 1
+    },
+    "butut": {
+      "bobot": -1.0,
+      "sumber": "butut",
+      "ulasan_pengembangan": 1
+    },
+    "patah patah": {
+      "bobot": -1.0,
+      "sumber": "patah",
+      "ulasan_pengembangan": 1
+    },
+    "asu": {
+      "bobot": -1.0,
+      "sumber": "asu",
+      "ulasan_pengembangan": 2
+    },
+    "jadi pandai": {
+      "bobot": 1.0,
+      "sumber": "pandai",
+      "ulasan_pengembangan": 1
+    },
+    "sebel": {
+      "bobot": -1.0,
+      "sumber": "sebel",
+      "ulasan_pengembangan": 2
+    },
+    "harus diperbaiki": {
+      "bobot": -1.0,
+      "sumber": "dibenerin",
+      "ulasan_pengembangan": 1
+    }
+  },
+  "ulasan": 2780,
+  "ulasan_label_awal_berubah": 22,
+  "distribusi_label_awal_gabungan": {
+    "Positif": 1800,
+    "Netral": 577,
+    "Negatif": 403
+  },
+  "evaluation": {
+    "development_nonpakar": 1986,
+    "development_pakar": 238,
+    "netral_pakar": 15,
+    "holdout_dipakai_untuk_seleksi": false,
+    "metrics": {
+      "aktif_sebelum": {
+        "akurasi_pakar": 0.8319327731092437,
+        "macro_f1_pakar": 0.6870791245791246,
+        "presisi_netral": 0.2413793103448276,
+        "recall_netral": 0.4666666666666667,
+        "f1_netral": 0.3181818181818182,
+        "label_berubah_total": 0,
+        "koreksi_pakar": 0,
+        "kesalahan_baru_pakar": 0,
+        "positif": 148,
+        "netral": 29,
+        "negatif": 61,
+        "laporan_kelas": {
+          "Positif": {
+            "precision": 0.8851351351351351,
+            "recall": 0.9357142857142857,
+            "f1-score": 0.9097222222222222,
+            "support": 140.0
+          },
+          "Netral": {
+            "precision": 0.2413793103448276,
+            "recall": 0.4666666666666667,
+            "f1-score": 0.3181818181818182,
+            "support": 15.0
+          },
+          "Negatif": {
+            "precision": 0.9836065573770492,
+            "recall": 0.7228915662650602,
+            "f1-score": 0.8333333333333334,
+            "support": 83.0
+          },
+          "accuracy": 0.8319327731092437,
+          "macro avg": {
+            "precision": 0.703373667619004,
+            "recall": 0.7084241728820042,
+            "f1-score": 0.6870791245791246,
+            "support": 238.0
+          },
+          "weighted avg": {
+            "precision": 0.8789031631780941,
+            "recall": 0.8319327731092437,
+            "f1-score": 0.8458004413886768,
+            "support": 238.0
+          }
+        },
+        "matriks_kebingungan": [
+          [
+            131,
+            9,
+            0
+          ],
+          [
+            7,
+            7,
+            1
+          ],
+          [
+            10,
+            13,
+            60
+          ]
+        ],
+        "ulasan_development_nonpakar_tercakup": 1565
+      },
+      "gabungan": {
+        "akurasi_pakar": 0.8487394957983193,
+        "macro_f1_pakar": 0.715999569316223,
+        "presisi_netral": 0.2857142857142857,
+        "recall_netral": 0.5333333333333333,
+        "f1_netral": 0.37209302325581395,
+        "label_berubah_total": 5,
+        "koreksi_pakar": 4,
+        "kesalahan_baru_pakar": 0,
+        "positif": 147,
+        "netral": 28,
+        "negatif": 63,
+        "laporan_kelas": {
+          "Positif": {
+            "precision": 0.891156462585034,
+            "recall": 0.9357142857142857,
+            "f1-score": 0.9128919860627178,
+            "support": 140.0
+          },
+          "Netral": {
+            "precision": 0.2857142857142857,
+            "recall": 0.5333333333333333,
+            "f1-score": 0.37209302325581395,
+            "support": 15.0
+          },
+          "Negatif": {
+            "precision": 1.0,
+            "recall": 0.7590361445783133,
+            "f1-score": 0.863013698630137,
+            "support": 83.0
+          },
+          "accuracy": 0.8487394957983193,
+          "macro avg": {
+            "precision": 0.7256235827664398,
+            "recall": 0.7426945878753108,
+            "f1-score": 0.715999569316223,
+            "support": 238.0
+          },
+          "weighted avg": {
+            "precision": 0.8909563825530211,
+            "recall": 0.8487394957983193,
+            "f1-score": 0.8614134890080635,
+            "support": 238.0
+          }
+        },
+        "matriks_kebingungan": [
+          [
+            131,
+            9,
+            0
+          ],
+          [
+            7,
+            8,
+            0
+          ],
+          [
+            9,
+            11,
+            63
+          ]
+        ],
+        "ulasan_development_nonpakar_tercakup": 1579
+      }
+    }
+  },
+  "penerapan": {
+    "signature": "84a264e9b62342b955a7222fa59d12542db81fb0a0b5ffa0dfc72ee90532b266",
+    "label_final_berubah": 16,
+    "distribusi_label_final": {
+      "Positif": 1793,
+      "Netral": 563,
+      "Negatif": 424
+    },
+    "pakar_terintegrasi": 289,
+    "stage4_baris_aspek": 1974,
+    "ukuran_split": {
+      "development": 2224,
+      "holdout": 556
+    },
+    "split_membership_preserved": true,
+    "svm_artifact_trained_on_previous_labels": true,
+    "artifact_sha256": {
+      "data\\pipeline_output\\stage3_labeled.csv": "cb01ea4cb1ac853659a44bbbb6abeffd2dc7f2cbcdddc1a3677e25e2f29a77f8",
+      "data\\pipeline_output\\stage3_final_labeled.csv": "8f5c91b16b22cde8f6f09b9bc7f6f723ec89cc9f99b1a35ae89c7a87a029f0b3",
+      "data\\pipeline_output\\stage4_aspects.csv": "6c358d7b2db6a9762efd1ed13335592324201fde8fd0a4492b0290666e9f3ced",
+      "data\\pipeline_output\\stage5_split\\development.csv": "aae226637e0379bd9a7391624431f2a8447c3990821dd7d6b7bce48022da8a30",
+      "data\\pipeline_output\\stage5_split\\holdout.csv": "032a79b2dd053a5d851a5a46f29bf5976673cc20350c7eed8166dc5d220ea0fa"
+    }
+  }
+}

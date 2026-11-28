@@ -1,0 +1,488 @@
+{
+  "experiment": "experiment_2_threshold",
+  "description": "Seleksi neutral threshold berdasarkan agreement dengan label validasi pakar.",
+  "methodology": {
+    "purpose": "Menguji kandidat threshold dan memilih threshold dengan Macro F1 tertinggi terhadap label pakar.",
+    "selection_method": "highest_expert_validation_macro_f1",
+    "primary_metric": "f1_macro",
+    "selection_not_based_on": [
+      "class_balance",
+      "SVM_performance"
+    ],
+    "tie_breaker": [
+      "accuracy",
+      "lower_threshold"
+    ],
+    "requires_relabeling_if_changed": true,
+    "requires_revalidation_if_changed": true
+  },
+  "dataset": {
+    "canonical_rows": 2780,
+    "total_valid_texts": 2780,
+    "expert_rows_after_label_validation": 300,
+    "expert_matched_unique_rows": 289,
+    "text_column": "processed_text"
+  },
+  "expert_validation": {
+    "file": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\dataset\\Hasil_Validasi_Pakar.tsv",
+    "n": 289,
+    "class_distribution": {
+      "Positif": {
+        "count": 164,
+        "percentage": 56.7474
+      },
+      "Netral": {
+        "count": 19,
+        "percentage": 6.5744
+      },
+      "Negatif": {
+        "count": 106,
+        "percentage": 36.6782
+      }
+    }
+  },
+  "configuration": {
+    "configured_threshold": 1.0,
+    "configured_threshold_is_baseline_only": true,
+    "final_config_dependency": false,
+    "source_of_truth": "experiment_result_until_final_config_is_locked",
+    "selected_threshold": 1.0,
+    "candidate_thresholds": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "sentiment_classes": [
+      "Positif",
+      "Netral",
+      "Negatif"
+    ]
+  },
+  "results": [
+    {
+      "threshold": 0.0,
+      "expert_validation": {
+        "n": 289,
+        "accuracy": 0.83737,
+        "precision_macro": 0.698501,
+        "recall_macro": 0.704931,
+        "f1_macro": 0.691116,
+        "confusion_matrix": [
+          [
+            154,
+            10,
+            0
+          ],
+          [
+            7,
+            8,
+            4
+          ],
+          [
+            13,
+            13,
+            80
+          ]
+        ]
+      },
+      "full_dataset_distribution": {
+        "Positif": {
+          "count": 1793,
+          "percentage": 64.4964
+        },
+        "Netral": {
+          "count": 587,
+          "percentage": 21.1151
+        },
+        "Negatif": {
+          "count": 400,
+          "percentage": 14.3885
+        }
+      },
+      "selected": false
+    },
+    {
+      "threshold": 0.1,
+      "expert_validation": {
+        "n": 289,
+        "accuracy": 0.83737,
+        "precision_macro": 0.698501,
+        "recall_macro": 0.704931,
+        "f1_macro": 0.691116,
+        "confusion_matrix": [
+          [
+            154,
+            10,
+            0
+          ],
+          [
+            7,
+            8,
+            4
+          ],
+          [
+            13,
+            13,
+            80
+          ]
+        ]
+      },
+      "full_dataset_distribution": {
+        "Positif": {
+          "count": 1793,
+          "percentage": 64.4964
+        },
+        "Netral": {
+          "count": 587,
+          "percentage": 21.1151
+        },
+        "Negatif": {
+          "count": 400,
+          "percentage": 14.3885
+        }
+      },
+      "selected": false
+    },
+    {
+      "threshold": 0.2,
+      "expert_validation": {
+        "n": 289,
+        "accuracy": 0.83737,
+        "precision_macro": 0.698501,
+        "recall_macro": 0.704931,
+        "f1_macro": 0.691116,
+        "confusion_matrix": [
+          [
+            154,
+            10,
+            0
+          ],
+          [
+            7,
+            8,
+            4
+          ],
+          [
+            13,
+            13,
+            80
+          ]
+        ]
+      },
+      "full_dataset_distribution": {
+        "Positif": {
+          "count": 1793,
+          "percentage": 64.4964
+        },
+        "Netral": {
+          "count": 587,
+          "percentage": 21.1151
+        },
+        "Negatif": {
+          "count": 400,
+          "percentage": 14.3885
+        }
+      },
+      "selected": false
+    },
+    {
+      "threshold": 0.3,
+      "expert_validation": {
+        "n": 289,
+        "accuracy": 0.83737,
+        "precision_macro": 0.698501,
+        "recall_macro": 0.704931,
+        "f1_macro": 0.691116,
+        "confusion_matrix": [
+          [
+            154,
+            10,
+            0
+          ],
+          [
+            7,
+            8,
+            4
+          ],
+          [
+            13,
+            13,
+            80
+          ]
+        ]
+      },
+      "full_dataset_distribution": {
+        "Positif": {
+          "count": 1793,
+          "percentage": 64.4964
+        },
+        "Netral": {
+          "count": 587,
+          "percentage": 21.1151
+        },
+        "Negatif": {
+          "count": 400,
+          "percentage": 14.3885
+        }
+      },
+      "selected": false
+    },
+    {
+      "threshold": 0.5,
+      "expert_validation": {
+        "n": 289,
+        "accuracy": 0.83391,
+        "precision_macro": 0.694802,
+        "recall_macro": 0.701787,
+        "f1_macro": 0.685873,
+        "confusion_matrix": [
+          [
+            154,
+            10,
+            0
+          ],
+          [
+            7,
+            8,
+            4
+          ],
+          [
+            12,
+            15,
+            79
+          ]
+        ]
+      },
+      "full_dataset_distribution": {
+        "Positif": {
+          "count": 1792,
+          "percentage": 64.4604
+        },
+        "Netral": {
+          "count": 592,
+          "percentage": 21.295
+        },
+        "Negatif": {
+          "count": 396,
+          "percentage": 14.2446
+        }
+      },
+      "selected": false
+    },
+    {
+      "threshold": 1.0,
+      "expert_validation": {
+        "n": 289,
+        "accuracy": 0.813149,
+        "precision_macro": 0.716728,
+        "recall_macro": 0.764924,
+        "f1_macro": 0.699563,
+        "confusion_matrix": [
+          [
+            145,
+            19,
+            0
+          ],
+          [
+            5,
+            13,
+            1
+          ],
+          [
+            8,
+            21,
+            77
+          ]
+        ]
+      },
+      "full_dataset_distribution": {
+        "Positif": {
+          "count": 1630,
+          "percentage": 58.6331
+        },
+        "Netral": {
+          "count": 775,
+          "percentage": 27.8777
+        },
+        "Negatif": {
+          "count": 375,
+          "percentage": 13.4892
+        }
+      },
+      "selected": true
+    },
+    {
+      "threshold": 1.5,
+      "expert_validation": {
+        "n": 289,
+        "accuracy": 0.802768,
+        "precision_macro": 0.717469,
+        "recall_macro": 0.773226,
+        "f1_macro": 0.695158,
+        "confusion_matrix": [
+          [
+            142,
+            22,
+            0
+          ],
+          [
+            4,
+            14,
+            1
+          ],
+          [
+            7,
+            23,
+            76
+          ]
+        ]
+      },
+      "full_dataset_distribution": {
+        "Positif": {
+          "count": 1593,
+          "percentage": 57.3022
+        },
+        "Netral": {
+          "count": 816,
+          "percentage": 29.3525
+        },
+        "Negatif": {
+          "count": 371,
+          "percentage": 13.3453
+        }
+      },
+      "selected": false
+    },
+    {
+      "threshold": 2.0,
+      "expert_validation": {
+        "n": 289,
+        "accuracy": 0.67128,
+        "precision_macro": 0.702828,
+        "recall_macro": 0.712555,
+        "f1_macro": 0.603583,
+        "confusion_matrix": [
+          [
+            115,
+            49,
+            0
+          ],
+          [
+            2,
+            16,
+            1
+          ],
+          [
+            1,
+            42,
+            63
+          ]
+        ]
+      },
+      "full_dataset_distribution": {
+        "Positif": {
+          "count": 798,
+          "percentage": 28.705
+        },
+        "Netral": {
+          "count": 1770,
+          "percentage": 63.6691
+        },
+        "Negatif": {
+          "count": 212,
+          "percentage": 7.6259
+        }
+      },
+      "selected": false
+    }
+  ],
+  "selected_result": {
+    "threshold": 1.0,
+    "expert_validation": {
+      "n": 289,
+      "accuracy": 0.813149,
+      "precision_macro": 0.716728,
+      "recall_macro": 0.764924,
+      "f1_macro": 0.699563,
+      "confusion_matrix": [
+        [
+          145,
+          19,
+          0
+        ],
+        [
+          5,
+          13,
+          1
+        ],
+        [
+          8,
+          21,
+          77
+        ]
+      ]
+    },
+    "full_dataset_distribution": {
+      "Positif": {
+        "count": 1630,
+        "percentage": 58.6331
+      },
+      "Netral": {
+        "count": 775,
+        "percentage": 27.8777
+      },
+      "Negatif": {
+        "count": 375,
+        "percentage": 13.4892
+      }
+    },
+    "selected": true
+  },
+  "configured_result": {
+    "threshold": 1.0,
+    "expert_validation": {
+      "n": 289,
+      "accuracy": 0.813149,
+      "precision_macro": 0.716728,
+      "recall_macro": 0.764924,
+      "f1_macro": 0.699563,
+      "confusion_matrix": [
+        [
+          145,
+          19,
+          0
+        ],
+        [
+          5,
+          13,
+          1
+        ],
+        [
+          8,
+          21,
+          77
+        ]
+      ]
+    },
+    "full_dataset_distribution": {
+      "Positif": {
+        "count": 1630,
+        "percentage": 58.6331
+      },
+      "Netral": {
+        "count": 775,
+        "percentage": 27.8777
+      },
+      "Negatif": {
+        "count": 375,
+        "percentage": 13.4892
+      }
+    },
+    "selected": true
+  }
+}

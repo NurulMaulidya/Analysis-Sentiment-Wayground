@@ -1,0 +1,513 @@
+{
+  "ulasan": 3116,
+  "token": 17804,
+  "token_cocok_lexicon": 7551,
+  "cakupan_token_persen": 42.41,
+  "kandidat": {
+    "bobot_saling_meniadakan": 66,
+    "tanpa_bobot": 471
+  },
+  "oov_terbanyak": [
+    [
+      "aplikasi",
+      708
+    ],
+    [
+      "ajar",
+      654
+    ],
+    [
+      "untuk",
+      433
+    ],
+    [
+      "banget",
+      392
+    ],
+    [
+      "bisa",
+      296
+    ],
+    [
+      "bantu",
+      294
+    ],
+    [
+      "soal",
+      285
+    ],
+    [
+      "jadi",
+      237
+    ],
+    [
+      "aku",
+      185
+    ],
+    [
+      "quizizz",
+      170
+    ],
+    [
+      "main",
+      135
+    ],
+    [
+      "ada",
+      131
+    ],
+    [
+      "latih",
+      107
+    ],
+    [
+      "ulang",
+      99
+    ],
+    [
+      "banyak",
+      96
+    ],
+    [
+      "kalau",
+      83
+    ],
+    [
+      "quiz",
+      83
+    ],
+    [
+      "jawab",
+      75
+    ],
+    [
+      "mau",
+      70
+    ],
+    [
+      "cocok",
+      66
+    ],
+    [
+      "kuis",
+      62
+    ],
+    [
+      "terus",
+      58
+    ],
+    [
+      "sering",
+      58
+    ],
+    [
+      "pintar",
+      49
+    ],
+    [
+      "pakai",
+      49
+    ]
+  ],
+  "contoh_per_tahap": [
+    {
+      "content": "Aplikasi ini BAGUS!!! Tapi gak bisa digunakan 🙂",
+      "1_cleaning": "Aplikasi ini BAGUS Tapi gak bisa digunakan",
+      "2_case_folding": "aplikasi ini bagus tapi gak bisa digunakan",
+      "3_tokenizing": [
+        "aplikasi",
+        "ini",
+        "bagus",
+        "tapi",
+        "gak",
+        "bisa",
+        "digunakan"
+      ],
+      "4_normalization": [
+        "aplikasi",
+        "ini",
+        "bagus",
+        "tapi",
+        "tidak",
+        "bisa",
+        "digunakan"
+      ],
+      "5_negation": [
+        "aplikasi",
+        "ini",
+        "bagus",
+        "tapi",
+        "tidak_bisa",
+        "digunakan"
+      ],
+      "6_stopwords": [
+        "aplikasi",
+        "bagus",
+        "tidak_bisa",
+        "digunakan"
+      ],
+      "7_stemming": [
+        "aplikasi",
+        "bagus",
+        "tidak_bisa",
+        "guna"
+      ],
+      "7_stemming_clauses": [
+        [
+          "aplikasi",
+          "bagus"
+        ],
+        [
+          "tidak_bisa",
+          "guna"
+        ]
+      ],
+      "processed_text": "aplikasi bagus tidak_bisa guna",
+      "label": "Positif",
+      "raw_score": 1.0,
+      "normalized_score": 0.25,
+      "threshold": 0.0,
+      "method": "two_lexicon_raw_threshold",
+      "token_count": 4
+    },
+    {
+      "content": "Aplikasi ini sangat bagus",
+      "1_cleaning": "Aplikasi ini sangat bagus",
+      "2_case_folding": "aplikasi ini sangat bagus",
+      "3_tokenizing": [
+        "aplikasi",
+        "ini",
+        "sangat",
+        "bagus"
+      ],
+      "4_normalization": [
+        "aplikasi",
+        "ini",
+        "sangat",
+        "bagus"
+      ],
+      "5_negation": [
+        "aplikasi",
+        "ini",
+        "sangat",
+        "bagus"
+      ],
+      "6_stopwords": [
+        "aplikasi",
+        "bagus"
+      ],
+      "7_stemming": [
+        "aplikasi",
+        "bagus"
+      ],
+      "7_stemming_clauses": [
+        [
+          "aplikasi",
+          "bagus"
+        ]
+      ],
+      "processed_text": "aplikasi bagus",
+      "label": "Positif",
+      "raw_score": 2.0,
+      "normalized_score": 1.0,
+      "threshold": 0.0,
+      "method": "two_lexicon_raw_threshold",
+      "token_count": 2
+    },
+    {
+      "content": "belum stabil",
+      "1_cleaning": "belum stabil",
+      "2_case_folding": "belum stabil",
+      "3_tokenizing": [
+        "belum",
+        "stabil"
+      ],
+      "4_normalization": [
+        "belum",
+        "stabil"
+      ],
+      "5_negation": [
+        "belum_stabil"
+      ],
+      "6_stopwords": [
+        "belum_stabil"
+      ],
+      "7_stemming": [
+        "belum_stabil"
+      ],
+      "7_stemming_clauses": [
+        [
+          "belum_stabil"
+        ]
+      ],
+      "processed_text": "belum_stabil",
+      "label": "Negatif",
+      "raw_score": -3.0,
+      "normalized_score": -3.0,
+      "threshold": 0.0,
+      "method": "two_lexicon_raw_threshold",
+      "token_count": 1
+    },
+    {
+      "content": "tidak terlalu bagus",
+      "1_cleaning": "tidak terlalu bagus",
+      "2_case_folding": "tidak terlalu bagus",
+      "3_tokenizing": [
+        "tidak",
+        "terlalu",
+        "bagus"
+      ],
+      "4_normalization": [
+        "tidak",
+        "terlalu",
+        "bagus"
+      ],
+      "5_negation": [
+        "tidak_terlalu_bagus"
+      ],
+      "6_stopwords": [
+        "tidak_terlalu_bagus"
+      ],
+      "7_stemming": [
+        "tidak_terlalu_bagus"
+      ],
+      "7_stemming_clauses": [
+        [
+          "tidak_terlalu_bagus"
+        ]
+      ],
+      "processed_text": "tidak_terlalu_bagus",
+      "label": "Negatif",
+      "raw_score": -2.0,
+      "normalized_score": -2.0,
+      "threshold": 0.0,
+      "method": "two_lexicon_raw_threshold",
+      "token_count": 1
+    },
+    {
+      "content": "gak bisa login",
+      "1_cleaning": "gak bisa login",
+      "2_case_folding": "gak bisa login",
+      "3_tokenizing": [
+        "gak",
+        "bisa",
+        "login"
+      ],
+      "4_normalization": [
+        "tidak",
+        "bisa",
+        "login"
+      ],
+      "5_negation": [
+        "tidak_bisa",
+        "login"
+      ],
+      "6_stopwords": [
+        "tidak_bisa",
+        "login"
+      ],
+      "7_stemming": [
+        "tidak_bisa",
+        "login"
+      ],
+      "7_stemming_clauses": [
+        [
+          "tidak_bisa",
+          "login"
+        ]
+      ],
+      "processed_text": "tidak_bisa login",
+      "label": "Negatif",
+      "raw_score": -3.0,
+      "normalized_score": -1.5,
+      "threshold": 0.0,
+      "method": "two_lexicon_raw_threshold",
+      "token_count": 2
+    },
+    {
+      "content": "tolong perbaiki iklannya",
+      "1_cleaning": "tolong perbaiki iklannya",
+      "2_case_folding": "tolong perbaiki iklannya",
+      "3_tokenizing": [
+        "tolong",
+        "perbaiki",
+        "iklannya"
+      ],
+      "4_normalization": [
+        "tolong",
+        "perbaiki",
+        "iklannya"
+      ],
+      "5_negation": [
+        "tolong",
+        "perbaiki",
+        "iklannya"
+      ],
+      "6_stopwords": [
+        "tolong",
+        "perbaiki",
+        "iklannya"
+      ],
+      "7_stemming": [
+        "tolong",
+        "perbaiki",
+        "iklan"
+      ],
+      "7_stemming_clauses": [
+        [
+          "tolong",
+          "perbaiki",
+          "iklan"
+        ]
+      ],
+      "processed_text": "tolong perbaiki iklan",
+      "label": "Negatif",
+      "raw_score": -4.0,
+      "normalized_score": -1.3333333333333333,
+      "threshold": 0.0,
+      "method": "two_lexicon_raw_threshold",
+      "token_count": 3
+    },
+    {
+      "content": "soalnya menarik, tapi aplikasinya sering crash",
+      "1_cleaning": "soalnya menarik tapi aplikasinya sering crash",
+      "2_case_folding": "soalnya menarik tapi aplikasinya sering crash",
+      "3_tokenizing": [
+        "soalnya",
+        "menarik",
+        "tapi",
+        "aplikasinya",
+        "sering",
+        "crash"
+      ],
+      "4_normalization": [
+        "soalnya",
+        "menarik",
+        "tapi",
+        "aplikasinya",
+        "sering",
+        "crash"
+      ],
+      "5_negation": [
+        "soalnya",
+        "menarik",
+        "tapi",
+        "aplikasinya",
+        "sering",
+        "crash"
+      ],
+      "6_stopwords": [
+        "soalnya",
+        "menarik",
+        "aplikasinya",
+        "sering",
+        "crash"
+      ],
+      "7_stemming": [
+        "soal",
+        "menarik",
+        "aplikasi",
+        "sering",
+        "crash"
+      ],
+      "7_stemming_clauses": [
+        [
+          "soal",
+          "menarik"
+        ],
+        [
+          "aplikasi",
+          "sering",
+          "crash"
+        ]
+      ],
+      "processed_text": "soal menarik aplikasi sering crash",
+      "label": "Netral",
+      "raw_score": 0.0,
+      "normalized_score": 0.0,
+      "threshold": 0.0,
+      "method": "two_lexicon_raw_threshold",
+      "token_count": 5
+    },
+    {
+      "content": "tidak. bagus",
+      "1_cleaning": "tidak bagus",
+      "2_case_folding": "tidak bagus",
+      "3_tokenizing": [
+        "tidak",
+        "bagus"
+      ],
+      "4_normalization": [
+        "tidak",
+        "bagus"
+      ],
+      "5_negation": [
+        "tidak",
+        "bagus"
+      ],
+      "6_stopwords": [
+        "tidak",
+        "bagus"
+      ],
+      "7_stemming": [
+        "tidak",
+        "bagus"
+      ],
+      "7_stemming_clauses": [
+        [
+          "tidak"
+        ],
+        [
+          "bagus"
+        ]
+      ],
+      "processed_text": "tidak bagus",
+      "label": "Positif",
+      "raw_score": 2.0,
+      "normalized_score": 1.0,
+      "threshold": 0.0,
+      "method": "two_lexicon_raw_threshold",
+      "token_count": 2
+    },
+    {
+      "content": "bukan cuma bagus",
+      "1_cleaning": "bukan cuma bagus",
+      "2_case_folding": "bukan cuma bagus",
+      "3_tokenizing": [
+        "bukan",
+        "cuma",
+        "bagus"
+      ],
+      "4_normalization": [
+        "bukan",
+        "cuma",
+        "bagus"
+      ],
+      "5_negation": [
+        "bukan_cuma",
+        "bagus"
+      ],
+      "6_stopwords": [
+        "bukan_cuma",
+        "bagus"
+      ],
+      "7_stemming": [
+        "bukan_cuma",
+        "bagus"
+      ],
+      "7_stemming_clauses": [
+        [
+          "bukan_cuma",
+          "bagus"
+        ]
+      ],
+      "processed_text": "bukan_cuma bagus",
+      "label": "Positif",
+      "raw_score": 2.0,
+      "normalized_score": 1.0,
+      "threshold": 0.0,
+      "method": "two_lexicon_raw_threshold",
+      "token_count": 2
+    }
+  ]
+}

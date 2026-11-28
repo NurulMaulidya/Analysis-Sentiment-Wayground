@@ -1,0 +1,2839 @@
+{
+  "experiment": "experiment_3_tfidf",
+  "version": "expanded_120_configs_vocab_tie_audit_v4",
+  "description": "Optimasi TF-IDF menggunakan Pipeline pada development set dengan Stratified 5-Fold Cross-Validation Macro F1. Holdout tidak digunakan untuk pemilihan konfigurasi. Search space terdiri dari 120 konfigurasi. Vocabulary aktual dihitung sebagai metadata audit untuk menjelaskan tie antar max_features.",
+  "methodology": {
+    "purpose": "Optimasi konfigurasi TF-IDF sebelum optimasi SVM pada Experiment 4.",
+    "dataset": {
+      "path": "data\\pipeline_output\\stage3_final_labeled.csv",
+      "filename": "stage3_final_labeled.csv",
+      "rows": 2780,
+      "text_column": "processed_text",
+      "label_column": "sentiment_label_final"
+    },
+    "split": {
+      "train_rows": 2224,
+      "test_rows": 556,
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "random_state": 42,
+      "stratify": true
+    },
+    "cross_validation": {
+      "method": "StratifiedKFold",
+      "folds": 5,
+      "shuffle": true,
+      "random_state": 42,
+      "scoring": "f1_macro"
+    },
+    "holdout_test_used_for_selection": false,
+    "pipeline_prevents_tfidf_leakage": true,
+    "vocabulary_size_note": "actual_vocabulary_size dihitung setelah CV pada seluruh development set dan tidak digunakan untuk pemilihan model."
+  },
+  "fixed_svm_baseline": {
+    "kernel": "linear",
+    "C": 10.0,
+    "class_weight": null
+  },
+  "configuration_source": {
+    "final_config_dependency": false,
+    "source_of_truth": "experiment_result_until_final_config_is_locked",
+    "dataset_metadata_is_baseline_only": true
+  },
+  "search_space": {
+    "max_features": [
+      1000,
+      2000,
+      3000,
+      5000,
+      8000
+    ],
+    "ngram_ranges": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "sublinear_tf": [
+      true,
+      false
+    ],
+    "min_df": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "max_df": 0.9,
+    "total_configurations": 120
+  },
+  "selection_rule": {
+    "primary": "Highest CV Macro F1",
+    "secondary": "Lowest CV standard deviation",
+    "tertiary": "Lowest max_features for exact CV metric tie, after checking actual vocabulary size",
+    "additional_tiebreakers": [
+      "Lowest max_features",
+      "Highest min_df",
+      "Simpler ngram range",
+      "sublinear_tf=False"
+    ]
+  },
+  "tie_analysis": {
+    "number_of_exact_best_configs": 1,
+    "best_configuration_selected_by_efficiency_tiebreak": false,
+    "max_features_tie_summary": [
+      {
+        "max_features": 2000,
+        "actual_vocabulary_size": 2000,
+        "cv_f1_mean": 0.8652257454127419,
+        "cv_f1_std": 0.01695398838271074,
+        "ngram_range": [
+          1,
+          3
+        ],
+        "min_df": 1,
+        "max_df": 0.9,
+        "sublinear_tf": true
+      }
+    ],
+    "vocabulary_audit_per_cv_fold": [
+      {
+        "max_features": 2000,
+        "fold_vocabulary_sizes": [
+          2000,
+          2000,
+          2000,
+          2000,
+          2000
+        ],
+        "mean_vocabulary_size": 2000.0,
+        "min_vocabulary_size": 2000,
+        "max_vocabulary_size": 2000,
+        "all_folds_same": true
+      }
+    ],
+    "interpretation": "max_features merupakan batas maksimum vocabulary. Jika actual_vocabulary_size sama pada beberapa max_features yang memiliki CV Macro F1 dan CV STD identik, maka nilai max_features yang lebih besar belum memberikan fitur tambahan pada konfigurasi tersebut."
+  },
+  "best": {
+    "max_features": 2000,
+    "ngram_range": [
+      1,
+      3
+    ],
+    "sublinear_tf": true,
+    "min_df": 1,
+    "max_df": 0.9,
+    "cv_f1_mean": 0.8652257454127419,
+    "cv_f1_std": 0.01695398838271074,
+    "cv_f1_scores": [
+      0.8619750445632799,
+      0.8939034086266431,
+      0.8464290390826337,
+      0.8726091423075001,
+      0.8512120924836529
+    ],
+    "runtime_seconds": 2.6067,
+    "actual_vocabulary_size": 2000,
+    "rank": 1,
+    "actual_vocabulary_size_on_full_development": 2000
+  },
+  "best_configuration": {
+    "max_features": 2000,
+    "ngram_range": [
+      1,
+      3
+    ],
+    "sublinear_tf": true,
+    "min_df": 1,
+    "max_df": 0.9,
+    "cv_f1_mean": 0.8652257454127419,
+    "cv_f1_std": 0.01695398838271074,
+    "cv_f1_scores": [
+      0.8619750445632799,
+      0.8939034086266431,
+      0.8464290390826337,
+      0.8726091423075001,
+      0.8512120924836529
+    ],
+    "runtime_seconds": 2.6067,
+    "actual_vocabulary_size": 2000,
+    "rank": 1,
+    "actual_vocabulary_size_on_full_development": 2000
+  },
+  "locked_tfidf": {
+    "max_features": 2000,
+    "ngram_range": [
+      1,
+      3
+    ],
+    "sublinear_tf": true,
+    "min_df": 1,
+    "max_df": 0.9,
+    "actual_vocabulary_size": 2000
+  },
+  "results": [
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8652257454127419,
+      "cv_f1_std": 0.01695398838271074,
+      "cv_f1_scores": [
+        0.8619750445632799,
+        0.8939034086266431,
+        0.8464290390826337,
+        0.8726091423075001,
+        0.8512120924836529
+      ],
+      "runtime_seconds": 2.6067,
+      "actual_vocabulary_size": 2000,
+      "rank": 1
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8636659074548418,
+      "cv_f1_std": 0.01260900017391202,
+      "cv_f1_scores": [
+        0.8596076181080233,
+        0.8858310096717773,
+        0.8514713871817822,
+        0.8684875832053253,
+        0.8529319391073011
+      ],
+      "runtime_seconds": 2.3737,
+      "actual_vocabulary_size": 2000,
+      "rank": 2
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8636659074548418,
+      "cv_f1_std": 0.01260900017391202,
+      "cv_f1_scores": [
+        0.8596076181080233,
+        0.8858310096717773,
+        0.8514713871817822,
+        0.8684875832053253,
+        0.8529319391073011
+      ],
+      "runtime_seconds": 1.9628,
+      "actual_vocabulary_size": 2346,
+      "rank": 3
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8636659074548418,
+      "cv_f1_std": 0.01260900017391202,
+      "cv_f1_scores": [
+        0.8596076181080233,
+        0.8858310096717773,
+        0.8514713871817822,
+        0.8684875832053253,
+        0.8529319391073011
+      ],
+      "runtime_seconds": 2.1841,
+      "actual_vocabulary_size": 2346,
+      "rank": 4
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8636659074548418,
+      "cv_f1_std": 0.01260900017391202,
+      "cv_f1_scores": [
+        0.8596076181080233,
+        0.8858310096717773,
+        0.8514713871817822,
+        0.8684875832053253,
+        0.8529319391073011
+      ],
+      "runtime_seconds": 2.3066,
+      "actual_vocabulary_size": 2346,
+      "rank": 5
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.863579549025496,
+      "cv_f1_std": 0.017181416409763218,
+      "cv_f1_scores": [
+        0.8738643067846609,
+        0.8874152848890127,
+        0.8469275405445619,
+        0.8684875832053253,
+        0.8412030297039194
+      ],
+      "runtime_seconds": 1.8374,
+      "actual_vocabulary_size": 1938,
+      "rank": 6
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.863579549025496,
+      "cv_f1_std": 0.017181416409763218,
+      "cv_f1_scores": [
+        0.8738643067846609,
+        0.8874152848890127,
+        0.8469275405445619,
+        0.8684875832053253,
+        0.8412030297039194
+      ],
+      "runtime_seconds": 1.7113,
+      "actual_vocabulary_size": 1938,
+      "rank": 7
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.863579549025496,
+      "cv_f1_std": 0.017181416409763218,
+      "cv_f1_scores": [
+        0.8738643067846609,
+        0.8874152848890127,
+        0.8469275405445619,
+        0.8684875832053253,
+        0.8412030297039194
+      ],
+      "runtime_seconds": 1.8548,
+      "actual_vocabulary_size": 1938,
+      "rank": 8
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.863579549025496,
+      "cv_f1_std": 0.017181416409763218,
+      "cv_f1_scores": [
+        0.8738643067846609,
+        0.8874152848890127,
+        0.8469275405445619,
+        0.8684875832053253,
+        0.8412030297039194
+      ],
+      "runtime_seconds": 2.0107,
+      "actual_vocabulary_size": 1938,
+      "rank": 9
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8624124664337026,
+      "cv_f1_std": 0.01382431216000411,
+      "cv_f1_scores": [
+        0.8613678731749511,
+        0.8846780947586672,
+        0.8488265631517414,
+        0.8696625169750334,
+        0.84752728410812
+      ],
+      "runtime_seconds": 2.287,
+      "actual_vocabulary_size": 2000,
+      "rank": 10
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8624124664337026,
+      "cv_f1_std": 0.01382431216000411,
+      "cv_f1_scores": [
+        0.8613678731749511,
+        0.8846780947586672,
+        0.8488265631517414,
+        0.8696625169750334,
+        0.84752728410812
+      ],
+      "runtime_seconds": 2.2702,
+      "actual_vocabulary_size": 2346,
+      "rank": 11
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8624124664337026,
+      "cv_f1_std": 0.01382431216000411,
+      "cv_f1_scores": [
+        0.8613678731749511,
+        0.8846780947586672,
+        0.8488265631517414,
+        0.8696625169750334,
+        0.84752728410812
+      ],
+      "runtime_seconds": 1.9051,
+      "actual_vocabulary_size": 2346,
+      "rank": 12
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8624124664337026,
+      "cv_f1_std": 0.01382431216000411,
+      "cv_f1_scores": [
+        0.8613678731749511,
+        0.8846780947586672,
+        0.8488265631517414,
+        0.8696625169750334,
+        0.84752728410812
+      ],
+      "runtime_seconds": 2.2655,
+      "actual_vocabulary_size": 2346,
+      "rank": 13
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8612106727150206,
+      "cv_f1_std": 0.012153932873735153,
+      "cv_f1_scores": [
+        0.8650792793740395,
+        0.8784417983322205,
+        0.8492790033161346,
+        0.8676339386483867,
+        0.845619343904322
+      ],
+      "runtime_seconds": 2.0497,
+      "actual_vocabulary_size": 1938,
+      "rank": 14
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8612106727150206,
+      "cv_f1_std": 0.012153932873735153,
+      "cv_f1_scores": [
+        0.8650792793740395,
+        0.8784417983322205,
+        0.8492790033161346,
+        0.8676339386483867,
+        0.845619343904322
+      ],
+      "runtime_seconds": 1.9161,
+      "actual_vocabulary_size": 1938,
+      "rank": 15
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8612106727150206,
+      "cv_f1_std": 0.012153932873735153,
+      "cv_f1_scores": [
+        0.8650792793740395,
+        0.8784417983322205,
+        0.8492790033161346,
+        0.8676339386483867,
+        0.845619343904322
+      ],
+      "runtime_seconds": 1.9254,
+      "actual_vocabulary_size": 1938,
+      "rank": 16
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8612106727150206,
+      "cv_f1_std": 0.012153932873735153,
+      "cv_f1_scores": [
+        0.8650792793740395,
+        0.8784417983322205,
+        0.8492790033161346,
+        0.8676339386483867,
+        0.845619343904322
+      ],
+      "runtime_seconds": 2.3252,
+      "actual_vocabulary_size": 1938,
+      "rank": 17
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8607494788522004,
+      "cv_f1_std": 0.016279062138615477,
+      "cv_f1_scores": [
+        0.8569989567101022,
+        0.8858611281534863,
+        0.8464290390826337,
+        0.8722377549963757,
+        0.8422205153184038
+      ],
+      "runtime_seconds": 2.2197,
+      "actual_vocabulary_size": 2000,
+      "rank": 18
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.860111104107995,
+      "cv_f1_std": 0.017551687004019365,
+      "cv_f1_scores": [
+        0.8600603803834866,
+        0.8847975431495394,
+        0.8436285169487613,
+        0.8737259688739701,
+        0.8383431111842166
+      ],
+      "runtime_seconds": 2.2838,
+      "actual_vocabulary_size": 3000,
+      "rank": 19
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8597234766159355,
+      "cv_f1_std": 0.01851150006799528,
+      "cv_f1_scores": [
+        0.8785576858346529,
+        0.864801632132706,
+        0.8331218174696436,
+        0.8786976254016506,
+        0.8434386222410241
+      ],
+      "runtime_seconds": 2.9957,
+      "actual_vocabulary_size": 5000,
+      "rank": 20
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8595265189774803,
+      "cv_f1_std": 0.013700346790880493,
+      "cv_f1_scores": [
+        0.8517516583747926,
+        0.8786919285090781,
+        0.8451097513597513,
+        0.8732526120426476,
+        0.8488266446011322
+      ],
+      "runtime_seconds": 3.5555,
+      "actual_vocabulary_size": 8000,
+      "rank": 21
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8590330695015946,
+      "cv_f1_std": 0.013667889873330242,
+      "cv_f1_scores": [
+        0.8586550439627086,
+        0.8840598939466698,
+        0.8518345855869357,
+        0.8575015308973667,
+        0.8431142931142931
+      ],
+      "runtime_seconds": 1.8801,
+      "actual_vocabulary_size": 2000,
+      "rank": 22
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8586966723593358,
+      "cv_f1_std": 0.013725872769414326,
+      "cv_f1_scores": [
+        0.8588517653259947,
+        0.8747361999374693,
+        0.8434509306901276,
+        0.8732526120426476,
+        0.8431918538004396
+      ],
+      "runtime_seconds": 3.5475,
+      "actual_vocabulary_size": 8000,
+      "rank": 23
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8578266018513224,
+      "cv_f1_std": 0.014026584058968453,
+      "cv_f1_scores": [
+        0.8661046406644998,
+        0.8788833556721863,
+        0.8413300726536855,
+        0.8590647057358639,
+        0.8437502345303763
+      ],
+      "runtime_seconds": 2.5229,
+      "actual_vocabulary_size": 5000,
+      "rank": 24
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8570007762206062,
+      "cv_f1_std": 0.014409244504298799,
+      "cv_f1_scores": [
+        0.8575989839954881,
+        0.8675033501120457,
+        0.8376161667280089,
+        0.8772267775826496,
+        0.8450586026848391
+      ],
+      "runtime_seconds": 2.6994,
+      "actual_vocabulary_size": 5000,
+      "rank": 25
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8561091338842992,
+      "cv_f1_std": 0.015112221731767269,
+      "cv_f1_scores": [
+        0.854316612817018,
+        0.8840598939466698,
+        0.8470394736842105,
+        0.8556013116754366,
+        0.8395283772981615
+      ],
+      "runtime_seconds": 2.0366,
+      "actual_vocabulary_size": 2000,
+      "rank": 26
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8560278129420272,
+      "cv_f1_std": 0.014927597784858767,
+      "cv_f1_scores": [
+        0.8534274455699391,
+        0.8790790220173674,
+        0.8447869425801161,
+        0.8656930195489728,
+        0.8371526349937403
+      ],
+      "runtime_seconds": 2.4146,
+      "actual_vocabulary_size": 3000,
+      "rank": 27
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8552691196917426,
+      "cv_f1_std": 0.01822492602086196,
+      "cv_f1_scores": [
+        0.8558416620550949,
+        0.8829687373597895,
+        0.8351754896257514,
+        0.8662786108364356,
+        0.836081098581642
+      ],
+      "runtime_seconds": 2.1845,
+      "actual_vocabulary_size": 3000,
+      "rank": 28
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8550312859844489,
+      "cv_f1_std": 0.014585849884095054,
+      "cv_f1_scores": [
+        0.8584473783053869,
+        0.8772942743530979,
+        0.8331486593777999,
+        0.8590647057358639,
+        0.8472014121500964
+      ],
+      "runtime_seconds": 2.6256,
+      "actual_vocabulary_size": 5000,
+      "rank": 29
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8524887420870682,
+      "cv_f1_std": 0.014014140019849939,
+      "cv_f1_scores": [
+        0.8413838812301165,
+        0.8799976042345156,
+        0.8446762199640098,
+        0.8467818129138994,
+        0.8496041920927994
+      ],
+      "runtime_seconds": 1.6753,
+      "actual_vocabulary_size": 1000,
+      "rank": 30
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.851181462606881,
+      "cv_f1_std": 0.015358421427765577,
+      "cv_f1_scores": [
+        0.8465643534994068,
+        0.8771461092974095,
+        0.8350706023968003,
+        0.8588260123497515,
+        0.8383002354910366
+      ],
+      "runtime_seconds": 1.8143,
+      "actual_vocabulary_size": 3000,
+      "rank": 31
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8492856044471189,
+      "cv_f1_std": 0.016419752626744017,
+      "cv_f1_scores": [
+        0.8277440876275829,
+        0.8782451430438245,
+        0.8481850152402255,
+        0.8426495842311619,
+        0.8496041920927994
+      ],
+      "runtime_seconds": 1.5452,
+      "actual_vocabulary_size": 1000,
+      "rank": 32
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8480888916646327,
+      "cv_f1_std": 0.02257159028964544,
+      "cv_f1_scores": [
+        0.8699220545062331,
+        0.8793151628610039,
+        0.8238940714115887,
+        0.8404992500777095,
+        0.8268139194666283
+      ],
+      "runtime_seconds": 1.0879,
+      "actual_vocabulary_size": 1000,
+      "rank": 33
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8470883589986894,
+      "cv_f1_std": 0.015755457531380464,
+      "cv_f1_scores": [
+        0.8369727931233762,
+        0.8765611781176771,
+        0.8478844155527638,
+        0.8427775005052555,
+        0.831245907694374
+      ],
+      "runtime_seconds": 1.5951,
+      "actual_vocabulary_size": 1000,
+      "rank": 34
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8470824866893455,
+      "cv_f1_std": 0.016065091627052306,
+      "cv_f1_scores": [
+        0.8373223503789969,
+        0.8791029704284442,
+        0.8413009725620738,
+        0.8382676023363568,
+        0.839418537740856
+      ],
+      "runtime_seconds": 1.7502,
+      "actual_vocabulary_size": 1000,
+      "rank": 35
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8466331231514745,
+      "cv_f1_std": 0.023011214711215703,
+      "cv_f1_scores": [
+        0.8718810874478398,
+        0.8724421833910885,
+        0.8168006304176517,
+        0.8467165274734779,
+        0.8253251870273147
+      ],
+      "runtime_seconds": 1.5421,
+      "actual_vocabulary_size": 1000,
+      "rank": 36
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8465679710419671,
+      "cv_f1_std": 0.013822943036974296,
+      "cv_f1_scores": [
+        0.8337521812071124,
+        0.8723712282840598,
+        0.8488011175552153,
+        0.8404569522822598,
+        0.8374583758811885
+      ],
+      "runtime_seconds": 1.7384,
+      "actual_vocabulary_size": 1000,
+      "rank": 37
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8465378847718975,
+      "cv_f1_std": 0.01247351860553548,
+      "cv_f1_scores": [
+        0.8355703268804873,
+        0.8664159852080618,
+        0.856065471767533,
+        0.8363807622934484,
+        0.838256877709957
+      ],
+      "runtime_seconds": 1.6093,
+      "actual_vocabulary_size": 1000,
+      "rank": 38
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8465378847718975,
+      "cv_f1_std": 0.01247351860553548,
+      "cv_f1_scores": [
+        0.8355703268804873,
+        0.8664159852080618,
+        0.856065471767533,
+        0.8363807622934484,
+        0.838256877709957
+      ],
+      "runtime_seconds": 2.4518,
+      "actual_vocabulary_size": 1194,
+      "rank": 39
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8465378847718975,
+      "cv_f1_std": 0.01247351860553548,
+      "cv_f1_scores": [
+        0.8355703268804873,
+        0.8664159852080618,
+        0.856065471767533,
+        0.8363807622934484,
+        0.838256877709957
+      ],
+      "runtime_seconds": 1.8023,
+      "actual_vocabulary_size": 1194,
+      "rank": 40
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8465378847718975,
+      "cv_f1_std": 0.01247351860553548,
+      "cv_f1_scores": [
+        0.8355703268804873,
+        0.8664159852080618,
+        0.856065471767533,
+        0.8363807622934484,
+        0.838256877709957
+      ],
+      "runtime_seconds": 1.7743,
+      "actual_vocabulary_size": 1194,
+      "rank": 41
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8465378847718975,
+      "cv_f1_std": 0.01247351860553548,
+      "cv_f1_scores": [
+        0.8355703268804873,
+        0.8664159852080618,
+        0.856065471767533,
+        0.8363807622934484,
+        0.838256877709957
+      ],
+      "runtime_seconds": 1.9512,
+      "actual_vocabulary_size": 1194,
+      "rank": 42
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8463769597492468,
+      "cv_f1_std": 0.012610736654961768,
+      "cv_f1_scores": [
+        0.8358313817330211,
+        0.8690180499457636,
+        0.8489270255533928,
+        0.8336887303712688,
+        0.844419611142787
+      ],
+      "runtime_seconds": 1.4968,
+      "actual_vocabulary_size": 1000,
+      "rank": 43
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8463769597492468,
+      "cv_f1_std": 0.012610736654961768,
+      "cv_f1_scores": [
+        0.8358313817330211,
+        0.8690180499457636,
+        0.8489270255533928,
+        0.8336887303712688,
+        0.844419611142787
+      ],
+      "runtime_seconds": 1.5113,
+      "actual_vocabulary_size": 1072,
+      "rank": 44
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8463769597492468,
+      "cv_f1_std": 0.012610736654961768,
+      "cv_f1_scores": [
+        0.8358313817330211,
+        0.8690180499457636,
+        0.8489270255533928,
+        0.8336887303712688,
+        0.844419611142787
+      ],
+      "runtime_seconds": 1.4319,
+      "actual_vocabulary_size": 1072,
+      "rank": 45
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8463769597492468,
+      "cv_f1_std": 0.012610736654961768,
+      "cv_f1_scores": [
+        0.8358313817330211,
+        0.8690180499457636,
+        0.8489270255533928,
+        0.8336887303712688,
+        0.844419611142787
+      ],
+      "runtime_seconds": 1.5394,
+      "actual_vocabulary_size": 1072,
+      "rank": 46
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8463769597492468,
+      "cv_f1_std": 0.012610736654961768,
+      "cv_f1_scores": [
+        0.8358313817330211,
+        0.8690180499457636,
+        0.8489270255533928,
+        0.8336887303712688,
+        0.844419611142787
+      ],
+      "runtime_seconds": 1.7493,
+      "actual_vocabulary_size": 1072,
+      "rank": 47
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8456685546655811,
+      "cv_f1_std": 0.01931665403518269,
+      "cv_f1_scores": [
+        0.852208603478223,
+        0.8796265976539406,
+        0.8346928794992176,
+        0.8384403638768356,
+        0.8233743288196887
+      ],
+      "runtime_seconds": 1.7711,
+      "actual_vocabulary_size": 2000,
+      "rank": 48
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8455512747981662,
+      "cv_f1_std": 0.014530034580857828,
+      "cv_f1_scores": [
+        0.842433991471499,
+        0.8728135373697287,
+        0.8443979338742938,
+        0.8297529449104144,
+        0.8383579663648945
+      ],
+      "runtime_seconds": 1.7024,
+      "actual_vocabulary_size": 1000,
+      "rank": 49
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8451477897807473,
+      "cv_f1_std": 0.012658841679811655,
+      "cv_f1_scores": [
+        0.8283321270065702,
+        0.866287840449579,
+        0.8470880412265848,
+        0.8371075337900722,
+        0.8469234064309304
+      ],
+      "runtime_seconds": 1.8365,
+      "actual_vocabulary_size": 1000,
+      "rank": 50
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8444570941801981,
+      "cv_f1_std": 0.01316287404806054,
+      "cv_f1_scores": [
+        0.8283321270065702,
+        0.866287840449579,
+        0.8470880412265848,
+        0.8336540557873263,
+        0.8469234064309304
+      ],
+      "runtime_seconds": 1.6379,
+      "actual_vocabulary_size": 1194,
+      "rank": 51
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8444570941801981,
+      "cv_f1_std": 0.01316287404806054,
+      "cv_f1_scores": [
+        0.8283321270065702,
+        0.866287840449579,
+        0.8470880412265848,
+        0.8336540557873263,
+        0.8469234064309304
+      ],
+      "runtime_seconds": 1.6263,
+      "actual_vocabulary_size": 1194,
+      "rank": 52
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8444570941801981,
+      "cv_f1_std": 0.01316287404806054,
+      "cv_f1_scores": [
+        0.8283321270065702,
+        0.866287840449579,
+        0.8470880412265848,
+        0.8336540557873263,
+        0.8469234064309304
+      ],
+      "runtime_seconds": 1.907,
+      "actual_vocabulary_size": 1194,
+      "rank": 53
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8444570941801981,
+      "cv_f1_std": 0.01316287404806054,
+      "cv_f1_scores": [
+        0.8283321270065702,
+        0.866287840449579,
+        0.8470880412265848,
+        0.8336540557873263,
+        0.8469234064309304
+      ],
+      "runtime_seconds": 1.8833,
+      "actual_vocabulary_size": 1194,
+      "rank": 54
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8443420595323342,
+      "cv_f1_std": 0.01014719494492632,
+      "cv_f1_scores": [
+        0.835184660033668,
+        0.8628817249065474,
+        0.8455183892912627,
+        0.8351817215260623,
+        0.8429438019041302
+      ],
+      "runtime_seconds": 1.8059,
+      "actual_vocabulary_size": 1000,
+      "rank": 55
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8443420595323342,
+      "cv_f1_std": 0.01014719494492632,
+      "cv_f1_scores": [
+        0.835184660033668,
+        0.8628817249065474,
+        0.8455183892912627,
+        0.8351817215260623,
+        0.8429438019041302
+      ],
+      "runtime_seconds": 1.795,
+      "actual_vocabulary_size": 1072,
+      "rank": 56
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8443420595323342,
+      "cv_f1_std": 0.01014719494492632,
+      "cv_f1_scores": [
+        0.835184660033668,
+        0.8628817249065474,
+        0.8455183892912627,
+        0.8351817215260623,
+        0.8429438019041302
+      ],
+      "runtime_seconds": 1.6588,
+      "actual_vocabulary_size": 1072,
+      "rank": 57
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8443420595323342,
+      "cv_f1_std": 0.01014719494492632,
+      "cv_f1_scores": [
+        0.835184660033668,
+        0.8628817249065474,
+        0.8455183892912627,
+        0.8351817215260623,
+        0.8429438019041302
+      ],
+      "runtime_seconds": 1.6695,
+      "actual_vocabulary_size": 1072,
+      "rank": 58
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8443420595323342,
+      "cv_f1_std": 0.01014719494492632,
+      "cv_f1_scores": [
+        0.835184660033668,
+        0.8628817249065474,
+        0.8455183892912627,
+        0.8351817215260623,
+        0.8429438019041302
+      ],
+      "runtime_seconds": 1.9581,
+      "actual_vocabulary_size": 1072,
+      "rank": 59
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.843525180577816,
+      "cv_f1_std": 0.01377539708008413,
+      "cv_f1_scores": [
+        0.8301819535029477,
+        0.8696299127797559,
+        0.8405511619739329,
+        0.834596165417922,
+        0.8426667092145218
+      ],
+      "runtime_seconds": 1.895,
+      "actual_vocabulary_size": 1000,
+      "rank": 60
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8427845347278463,
+      "cv_f1_std": 0.013365504030035842,
+      "cv_f1_scores": [
+        0.8258170181006556,
+        0.8654805037957211,
+        0.8444479894359254,
+        0.8336071292360071,
+        0.8445700330709228
+      ],
+      "runtime_seconds": 1.7983,
+      "actual_vocabulary_size": 1000,
+      "rank": 61
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8424825328982346,
+      "cv_f1_std": 0.022142035528286152,
+      "cv_f1_scores": [
+        0.8532311338677793,
+        0.8813910531372017,
+        0.8259350360536425,
+        0.8259226163506473,
+        0.8259328250819019
+      ],
+      "runtime_seconds": 1.7298,
+      "actual_vocabulary_size": 2398,
+      "rank": 62
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8424825328982346,
+      "cv_f1_std": 0.022142035528286152,
+      "cv_f1_scores": [
+        0.8532311338677793,
+        0.8813910531372017,
+        0.8259350360536425,
+        0.8259226163506473,
+        0.8259328250819019
+      ],
+      "runtime_seconds": 1.9902,
+      "actual_vocabulary_size": 2398,
+      "rank": 63
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8424825328982346,
+      "cv_f1_std": 0.022142035528286152,
+      "cv_f1_scores": [
+        0.8532311338677793,
+        0.8813910531372017,
+        0.8259350360536425,
+        0.8259226163506473,
+        0.8259328250819019
+      ],
+      "runtime_seconds": 1.5656,
+      "actual_vocabulary_size": 2398,
+      "rank": 64
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8406492613432196,
+      "cv_f1_std": 0.022448458358824315,
+      "cv_f1_scores": [
+        0.8529953539676761,
+        0.879219343935692,
+        0.820476780441023,
+        0.825468180206428,
+        0.8250866481652791
+      ],
+      "runtime_seconds": 1.8535,
+      "actual_vocabulary_size": 2398,
+      "rank": 65
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8406492613432196,
+      "cv_f1_std": 0.022448458358824315,
+      "cv_f1_scores": [
+        0.8529953539676761,
+        0.879219343935692,
+        0.820476780441023,
+        0.825468180206428,
+        0.8250866481652791
+      ],
+      "runtime_seconds": 1.6727,
+      "actual_vocabulary_size": 2398,
+      "rank": 66
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8406492613432196,
+      "cv_f1_std": 0.022448458358824315,
+      "cv_f1_scores": [
+        0.8529953539676761,
+        0.879219343935692,
+        0.820476780441023,
+        0.825468180206428,
+        0.8250866481652791
+      ],
+      "runtime_seconds": 1.5165,
+      "actual_vocabulary_size": 2398,
+      "rank": 67
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8396081212549287,
+      "cv_f1_std": 0.019936267259478287,
+      "cv_f1_scores": [
+        0.8435370438409953,
+        0.8750474643584564,
+        0.8208363149848728,
+        0.838010538301551,
+        0.820609244788768
+      ],
+      "runtime_seconds": 1.7054,
+      "actual_vocabulary_size": 2000,
+      "rank": 68
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8393550060685989,
+      "cv_f1_std": 0.009510223893116005,
+      "cv_f1_scores": [
+        0.8266634459262806,
+        0.8433395564871743,
+        0.8303902701701856,
+        0.8525930184280285,
+        0.8437887393313258
+      ],
+      "runtime_seconds": 3.675,
+      "actual_vocabulary_size": 8000,
+      "rank": 69
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8387628948015236,
+      "cv_f1_std": 0.01984515196506199,
+      "cv_f1_scores": [
+        0.8572279526614305,
+        0.8674549964390087,
+        0.8204969671161843,
+        0.829511481068189,
+        0.8191230767228052
+      ],
+      "runtime_seconds": 1.4993,
+      "actual_vocabulary_size": 846,
+      "rank": 70
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8387628948015236,
+      "cv_f1_std": 0.01984515196506199,
+      "cv_f1_scores": [
+        0.8572279526614305,
+        0.8674549964390087,
+        0.8204969671161843,
+        0.829511481068189,
+        0.8191230767228052
+      ],
+      "runtime_seconds": 1.9824,
+      "actual_vocabulary_size": 846,
+      "rank": 71
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8387628948015236,
+      "cv_f1_std": 0.01984515196506199,
+      "cv_f1_scores": [
+        0.8572279526614305,
+        0.8674549964390087,
+        0.8204969671161843,
+        0.829511481068189,
+        0.8191230767228052
+      ],
+      "runtime_seconds": 1.5005,
+      "actual_vocabulary_size": 846,
+      "rank": 72
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8387628948015236,
+      "cv_f1_std": 0.01984515196506199,
+      "cv_f1_scores": [
+        0.8572279526614305,
+        0.8674549964390087,
+        0.8204969671161843,
+        0.829511481068189,
+        0.8191230767228052
+      ],
+      "runtime_seconds": 1.2295,
+      "actual_vocabulary_size": 846,
+      "rank": 73
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8387628948015236,
+      "cv_f1_std": 0.01984515196506199,
+      "cv_f1_scores": [
+        0.8572279526614305,
+        0.8674549964390087,
+        0.8204969671161843,
+        0.829511481068189,
+        0.8191230767228052
+      ],
+      "runtime_seconds": 1.3604,
+      "actual_vocabulary_size": 846,
+      "rank": 74
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 1,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.837973089951675,
+      "cv_f1_std": 0.009884321729307479,
+      "cv_f1_scores": [
+        0.8319724312259326,
+        0.8505732203671892,
+        0.8222041881062411,
+        0.8413268707276863,
+        0.8437887393313258
+      ],
+      "runtime_seconds": 3.5742,
+      "actual_vocabulary_size": 8000,
+      "rank": 75
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8349075076437129,
+      "cv_f1_std": 0.01786497939144174,
+      "cv_f1_scores": [
+        0.8381119580995926,
+        0.8616344058063149,
+        0.8426266871668632,
+        0.8089119929502764,
+        0.8232524941955178
+      ],
+      "runtime_seconds": 1.4114,
+      "actual_vocabulary_size": 565,
+      "rank": 76
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8349075076437129,
+      "cv_f1_std": 0.01786497939144174,
+      "cv_f1_scores": [
+        0.8381119580995926,
+        0.8616344058063149,
+        0.8426266871668632,
+        0.8089119929502764,
+        0.8232524941955178
+      ],
+      "runtime_seconds": 2.0126,
+      "actual_vocabulary_size": 565,
+      "rank": 77
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8349075076437129,
+      "cv_f1_std": 0.01786497939144174,
+      "cv_f1_scores": [
+        0.8381119580995926,
+        0.8616344058063149,
+        0.8426266871668632,
+        0.8089119929502764,
+        0.8232524941955178
+      ],
+      "runtime_seconds": 1.5866,
+      "actual_vocabulary_size": 565,
+      "rank": 78
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8349075076437129,
+      "cv_f1_std": 0.01786497939144174,
+      "cv_f1_scores": [
+        0.8381119580995926,
+        0.8616344058063149,
+        0.8426266871668632,
+        0.8089119929502764,
+        0.8232524941955178
+      ],
+      "runtime_seconds": 1.393,
+      "actual_vocabulary_size": 565,
+      "rank": 79
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8349075076437129,
+      "cv_f1_std": 0.01786497939144174,
+      "cv_f1_scores": [
+        0.8381119580995926,
+        0.8616344058063149,
+        0.8426266871668632,
+        0.8089119929502764,
+        0.8232524941955178
+      ],
+      "runtime_seconds": 1.3646,
+      "actual_vocabulary_size": 565,
+      "rank": 80
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8348552720492164,
+      "cv_f1_std": 0.014469671285328174,
+      "cv_f1_scores": [
+        0.8379169401220846,
+        0.8547832720568759,
+        0.8426266871668632,
+        0.8121658000516282,
+        0.8267836608486302
+      ],
+      "runtime_seconds": 1.4121,
+      "actual_vocabulary_size": 565,
+      "rank": 81
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8348552720492164,
+      "cv_f1_std": 0.014469671285328174,
+      "cv_f1_scores": [
+        0.8379169401220846,
+        0.8547832720568759,
+        0.8426266871668632,
+        0.8121658000516282,
+        0.8267836608486302
+      ],
+      "runtime_seconds": 1.3122,
+      "actual_vocabulary_size": 565,
+      "rank": 82
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8348552720492164,
+      "cv_f1_std": 0.014469671285328174,
+      "cv_f1_scores": [
+        0.8379169401220846,
+        0.8547832720568759,
+        0.8426266871668632,
+        0.8121658000516282,
+        0.8267836608486302
+      ],
+      "runtime_seconds": 1.2309,
+      "actual_vocabulary_size": 565,
+      "rank": 83
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8348552720492164,
+      "cv_f1_std": 0.014469671285328174,
+      "cv_f1_scores": [
+        0.8379169401220846,
+        0.8547832720568759,
+        0.8426266871668632,
+        0.8121658000516282,
+        0.8267836608486302
+      ],
+      "runtime_seconds": 1.2115,
+      "actual_vocabulary_size": 565,
+      "rank": 84
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 3,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8348552720492164,
+      "cv_f1_std": 0.014469671285328174,
+      "cv_f1_scores": [
+        0.8379169401220846,
+        0.8547832720568759,
+        0.8426266871668632,
+        0.8121658000516282,
+        0.8267836608486302
+      ],
+      "runtime_seconds": 1.4032,
+      "actual_vocabulary_size": 565,
+      "rank": 85
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8346866126924641,
+      "cv_f1_std": 0.02179572583596641,
+      "cv_f1_scores": [
+        0.8576966849569624,
+        0.8640778978357232,
+        0.8215127465127464,
+        0.8194892270869357,
+        0.810656507069953
+      ],
+      "runtime_seconds": 1.4868,
+      "actual_vocabulary_size": 846,
+      "rank": 86
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8346866126924641,
+      "cv_f1_std": 0.02179572583596641,
+      "cv_f1_scores": [
+        0.8576966849569624,
+        0.8640778978357232,
+        0.8215127465127464,
+        0.8194892270869357,
+        0.810656507069953
+      ],
+      "runtime_seconds": 1.3895,
+      "actual_vocabulary_size": 846,
+      "rank": 87
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8346866126924641,
+      "cv_f1_std": 0.02179572583596641,
+      "cv_f1_scores": [
+        0.8576966849569624,
+        0.8640778978357232,
+        0.8215127465127464,
+        0.8194892270869357,
+        0.810656507069953
+      ],
+      "runtime_seconds": 1.3349,
+      "actual_vocabulary_size": 846,
+      "rank": 88
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8346866126924641,
+      "cv_f1_std": 0.02179572583596641,
+      "cv_f1_scores": [
+        0.8576966849569624,
+        0.8640778978357232,
+        0.8215127465127464,
+        0.8194892270869357,
+        0.810656507069953
+      ],
+      "runtime_seconds": 1.367,
+      "actual_vocabulary_size": 846,
+      "rank": 89
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 2,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8346866126924641,
+      "cv_f1_std": 0.02179572583596641,
+      "cv_f1_scores": [
+        0.8576966849569624,
+        0.8640778978357232,
+        0.8215127465127464,
+        0.8194892270869357,
+        0.810656507069953
+      ],
+      "runtime_seconds": 1.4081,
+      "actual_vocabulary_size": 846,
+      "rank": 90
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.818676393924668,
+      "cv_f1_std": 0.011998766756551567,
+      "cv_f1_scores": [
+        0.8337975944017657,
+        0.829354204866917,
+        0.8000514156765566,
+        0.8135790003513375,
+        0.816599754326763
+      ],
+      "runtime_seconds": 1.313,
+      "actual_vocabulary_size": 365,
+      "rank": 91
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.818676393924668,
+      "cv_f1_std": 0.011998766756551567,
+      "cv_f1_scores": [
+        0.8337975944017657,
+        0.829354204866917,
+        0.8000514156765566,
+        0.8135790003513375,
+        0.816599754326763
+      ],
+      "runtime_seconds": 1.3814,
+      "actual_vocabulary_size": 365,
+      "rank": 92
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.818676393924668,
+      "cv_f1_std": 0.011998766756551567,
+      "cv_f1_scores": [
+        0.8337975944017657,
+        0.829354204866917,
+        0.8000514156765566,
+        0.8135790003513375,
+        0.816599754326763
+      ],
+      "runtime_seconds": 1.3905,
+      "actual_vocabulary_size": 365,
+      "rank": 93
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.818676393924668,
+      "cv_f1_std": 0.011998766756551567,
+      "cv_f1_scores": [
+        0.8337975944017657,
+        0.829354204866917,
+        0.8000514156765566,
+        0.8135790003513375,
+        0.816599754326763
+      ],
+      "runtime_seconds": 1.4933,
+      "actual_vocabulary_size": 365,
+      "rank": 94
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.818676393924668,
+      "cv_f1_std": 0.011998766756551567,
+      "cv_f1_scores": [
+        0.8337975944017657,
+        0.829354204866917,
+        0.8000514156765566,
+        0.8135790003513375,
+        0.816599754326763
+      ],
+      "runtime_seconds": 1.1377,
+      "actual_vocabulary_size": 365,
+      "rank": 95
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.815898893753862,
+      "cv_f1_std": 0.01525564315566632,
+      "cv_f1_scores": [
+        0.8080321682734709,
+        0.843773279773592,
+        0.7990277503673004,
+        0.8185289756597142,
+        0.810132294695233
+      ],
+      "runtime_seconds": 1.4206,
+      "actual_vocabulary_size": 607,
+      "rank": 96
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.815898893753862,
+      "cv_f1_std": 0.01525564315566632,
+      "cv_f1_scores": [
+        0.8080321682734709,
+        0.843773279773592,
+        0.7990277503673004,
+        0.8185289756597142,
+        0.810132294695233
+      ],
+      "runtime_seconds": 1.5129,
+      "actual_vocabulary_size": 607,
+      "rank": 97
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.815898893753862,
+      "cv_f1_std": 0.01525564315566632,
+      "cv_f1_scores": [
+        0.8080321682734709,
+        0.843773279773592,
+        0.7990277503673004,
+        0.8185289756597142,
+        0.810132294695233
+      ],
+      "runtime_seconds": 1.2379,
+      "actual_vocabulary_size": 607,
+      "rank": 98
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.815898893753862,
+      "cv_f1_std": 0.01525564315566632,
+      "cv_f1_scores": [
+        0.8080321682734709,
+        0.843773279773592,
+        0.7990277503673004,
+        0.8185289756597142,
+        0.810132294695233
+      ],
+      "runtime_seconds": 1.4533,
+      "actual_vocabulary_size": 607,
+      "rank": 99
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.815898893753862,
+      "cv_f1_std": 0.01525564315566632,
+      "cv_f1_scores": [
+        0.8080321682734709,
+        0.843773279773592,
+        0.7990277503673004,
+        0.8185289756597142,
+        0.810132294695233
+      ],
+      "runtime_seconds": 1.5486,
+      "actual_vocabulary_size": 607,
+      "rank": 100
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8145639922360157,
+      "cv_f1_std": 0.014982538236104497,
+      "cv_f1_scores": [
+        0.8023192057909615,
+        0.8422003877361136,
+        0.8003224127589005,
+        0.812377574542622,
+        0.8156003803514807
+      ],
+      "runtime_seconds": 1.5136,
+      "actual_vocabulary_size": 653,
+      "rank": 101
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8145639922360157,
+      "cv_f1_std": 0.014982538236104497,
+      "cv_f1_scores": [
+        0.8023192057909615,
+        0.8422003877361136,
+        0.8003224127589005,
+        0.812377574542622,
+        0.8156003803514807
+      ],
+      "runtime_seconds": 1.7559,
+      "actual_vocabulary_size": 653,
+      "rank": 102
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8145639922360157,
+      "cv_f1_std": 0.014982538236104497,
+      "cv_f1_scores": [
+        0.8023192057909615,
+        0.8422003877361136,
+        0.8003224127589005,
+        0.812377574542622,
+        0.8156003803514807
+      ],
+      "runtime_seconds": 1.6382,
+      "actual_vocabulary_size": 653,
+      "rank": 103
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8145639922360157,
+      "cv_f1_std": 0.014982538236104497,
+      "cv_f1_scores": [
+        0.8023192057909615,
+        0.8422003877361136,
+        0.8003224127589005,
+        0.812377574542622,
+        0.8156003803514807
+      ],
+      "runtime_seconds": 1.7439,
+      "actual_vocabulary_size": 653,
+      "rank": 104
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": true,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8145639922360157,
+      "cv_f1_std": 0.014982538236104497,
+      "cv_f1_scores": [
+        0.8023192057909615,
+        0.8422003877361136,
+        0.8003224127589005,
+        0.812377574542622,
+        0.8156003803514807
+      ],
+      "runtime_seconds": 1.7057,
+      "actual_vocabulary_size": 653,
+      "rank": 105
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8115242539897813,
+      "cv_f1_std": 0.014499897833490594,
+      "cv_f1_scores": [
+        0.8288815833779862,
+        0.8233163559959781,
+        0.7977172470482407,
+        0.7915531190407581,
+        0.8161529644859439
+      ],
+      "runtime_seconds": 1.3366,
+      "actual_vocabulary_size": 365,
+      "rank": 106
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8115242539897813,
+      "cv_f1_std": 0.014499897833490594,
+      "cv_f1_scores": [
+        0.8288815833779862,
+        0.8233163559959781,
+        0.7977172470482407,
+        0.7915531190407581,
+        0.8161529644859439
+      ],
+      "runtime_seconds": 1.1387,
+      "actual_vocabulary_size": 365,
+      "rank": 107
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8115242539897813,
+      "cv_f1_std": 0.014499897833490594,
+      "cv_f1_scores": [
+        0.8288815833779862,
+        0.8233163559959781,
+        0.7977172470482407,
+        0.7915531190407581,
+        0.8161529644859439
+      ],
+      "runtime_seconds": 1.2469,
+      "actual_vocabulary_size": 365,
+      "rank": 108
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8115242539897813,
+      "cv_f1_std": 0.014499897833490594,
+      "cv_f1_scores": [
+        0.8288815833779862,
+        0.8233163559959781,
+        0.7977172470482407,
+        0.7915531190407581,
+        0.8161529644859439
+      ],
+      "runtime_seconds": 1.3467,
+      "actual_vocabulary_size": 365,
+      "rank": 109
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8115242539897813,
+      "cv_f1_std": 0.014499897833490594,
+      "cv_f1_scores": [
+        0.8288815833779862,
+        0.8233163559959781,
+        0.7977172470482407,
+        0.7915531190407581,
+        0.8161529644859439
+      ],
+      "runtime_seconds": 1.3968,
+      "actual_vocabulary_size": 365,
+      "rank": 110
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8113515102245061,
+      "cv_f1_std": 0.013114487116845699,
+      "cv_f1_scores": [
+        0.7956425992294215,
+        0.831600393154134,
+        0.7990508765367116,
+        0.8185289756597142,
+        0.8119347065425497
+      ],
+      "runtime_seconds": 1.7223,
+      "actual_vocabulary_size": 607,
+      "rank": 111
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8113515102245061,
+      "cv_f1_std": 0.013114487116845699,
+      "cv_f1_scores": [
+        0.7956425992294215,
+        0.831600393154134,
+        0.7990508765367116,
+        0.8185289756597142,
+        0.8119347065425497
+      ],
+      "runtime_seconds": 1.6802,
+      "actual_vocabulary_size": 607,
+      "rank": 112
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8113515102245061,
+      "cv_f1_std": 0.013114487116845699,
+      "cv_f1_scores": [
+        0.7956425992294215,
+        0.831600393154134,
+        0.7990508765367116,
+        0.8185289756597142,
+        0.8119347065425497
+      ],
+      "runtime_seconds": 1.4398,
+      "actual_vocabulary_size": 607,
+      "rank": 113
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8113515102245061,
+      "cv_f1_std": 0.013114487116845699,
+      "cv_f1_scores": [
+        0.7956425992294215,
+        0.831600393154134,
+        0.7990508765367116,
+        0.8185289756597142,
+        0.8119347065425497
+      ],
+      "runtime_seconds": 1.4115,
+      "actual_vocabulary_size": 607,
+      "rank": 114
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8113515102245061,
+      "cv_f1_std": 0.013114487116845699,
+      "cv_f1_scores": [
+        0.7956425992294215,
+        0.831600393154134,
+        0.7990508765367116,
+        0.8185289756597142,
+        0.8119347065425497
+      ],
+      "runtime_seconds": 1.6067,
+      "actual_vocabulary_size": 607,
+      "rank": 115
+    },
+    {
+      "max_features": 1000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8093531206299144,
+      "cv_f1_std": 0.012606082144618343,
+      "cv_f1_scores": [
+        0.7976099785927225,
+        0.831600393154134,
+        0.8047639032907297,
+        0.8142432751878029,
+        0.7985480529241823
+      ],
+      "runtime_seconds": 1.5308,
+      "actual_vocabulary_size": 653,
+      "rank": 116
+    },
+    {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8093531206299144,
+      "cv_f1_std": 0.012606082144618343,
+      "cv_f1_scores": [
+        0.7976099785927225,
+        0.831600393154134,
+        0.8047639032907297,
+        0.8142432751878029,
+        0.7985480529241823
+      ],
+      "runtime_seconds": 1.6592,
+      "actual_vocabulary_size": 653,
+      "rank": 117
+    },
+    {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8093531206299144,
+      "cv_f1_std": 0.012606082144618343,
+      "cv_f1_scores": [
+        0.7976099785927225,
+        0.831600393154134,
+        0.8047639032907297,
+        0.8142432751878029,
+        0.7985480529241823
+      ],
+      "runtime_seconds": 1.5406,
+      "actual_vocabulary_size": 653,
+      "rank": 118
+    },
+    {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8093531206299144,
+      "cv_f1_std": 0.012606082144618343,
+      "cv_f1_scores": [
+        0.7976099785927225,
+        0.831600393154134,
+        0.8047639032907297,
+        0.8142432751878029,
+        0.7985480529241823
+      ],
+      "runtime_seconds": 1.6365,
+      "actual_vocabulary_size": 653,
+      "rank": 119
+    },
+    {
+      "max_features": 8000,
+      "ngram_range": [
+        1,
+        3
+      ],
+      "sublinear_tf": false,
+      "min_df": 5,
+      "max_df": 0.9,
+      "cv_f1_mean": 0.8093531206299144,
+      "cv_f1_std": 0.012606082144618343,
+      "cv_f1_scores": [
+        0.7976099785927225,
+        0.831600393154134,
+        0.8047639032907297,
+        0.8142432751878029,
+        0.7985480529241823
+      ],
+      "runtime_seconds": 1.7031,
+      "actual_vocabulary_size": 653,
+      "rank": 120
+    }
+  ],
+  "runtime": {
+    "experiment_seconds": 214.6492,
+    "total_seconds": 224.2798
+  },
+  "input_identity": {
+    "dataset_sha256": "4eebb505d209d50ea1c3b670a41122996c9a0d8bbab511a28959c7cbdc774be7",
+    "labeling_signature": "35556cd8aa83a4c5672c24c09b9d243881fe3e56e5374592103beb8a729b1137",
+    "development_sha256": "3e318d4120d4c08f7d6002567e4a637d9174c5a971fd8d58144817f92d53a3fc",
+    "holdout_sha256": "bf5b545c2d8764f4278f6c651d96f70bc1d5866c6094f7e76d05e4bda60ff600",
+    "dataset_rows": 2780,
+    "development_rows": 2224,
+    "holdout_rows": 556,
+    "random_state": 42,
+    "cv_folds": 5
+  }
+}

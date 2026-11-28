@@ -1,0 +1,11 @@
+{
+  "stage": 8,
+  "dataset_sha256": "630cdfedd3445270977ff87e430a8c507537a22588f77fba2fb80f76d7c75353",
+  "aspects_sha256": "28d20832574fa2eb9cc7e4c0e63c8a24b0f6e17fa581da74b05c09f4e6744170",
+  "label_column": "aspect_sentiment_label",
+  "artifacts": [
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage4_aspects.csv",
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\28d20832574f\\aspect_sentiment_summary.json",
+    "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage8_aspect_analysis\\28d20832574f\\stage4_aspects_summary.xlsx"
+  ]
+}

@@ -1,0 +1,6080 @@
+{
+  "identity": {
+    "inputs_sha256": {
+      "Hasil_Validasi_Pakar.tsv": "1656a0fbfbaecf7f536b875c64107bd05acee5aebd5ff65143849e31467b8a59",
+      "experiment_inset_expert.py": "1015951c4b3481e994b6efc5550d2c72f2a1ccef59828d1be4d3ea15c42cbeab",
+      "inset_negative.tsv": "b8d4b231077967d07ae07014b9dcea255301c2b17a2452c215e3d810a4ba3be4",
+      "inset_positive.tsv": "4d0dc2a6b2fe88a438fe5a61663f45c5cf60ebaeb019d4ca4d31c3315121c2ae",
+      "lexicon.py": "3822d3b3d135814b252cd7f1c21fdffeeee3fe7e6795c33af48a8a06d40f88a7",
+      "normalization_dict_v2.json": "75e4b5d3c669781cc724ed0f60bea635c8881925b29949518eca486ff83c3b1c",
+      "preprocessing.py": "e2bac752906442603e8556360524c595e4e89b0b16cfbbd0b91898516889c7a5",
+      "slang_dict_v2.json": "43bf0a1d3dee474a69a3a4e0cc065cd7046231c65366a304c08b0812247e3224"
+    },
+    "preprocessing_version": "skripsi-v2",
+    "scikit_learn_version": "1.7.2",
+    "stage5": {
+      "cv_folds": 5,
+      "dataset_rows": 2780,
+      "dataset_sha256": "8f5c91b16b22cde8f6f09b9bc7f6f723ec89cc9f99b1a35ae89c7a87a029f0b3",
+      "development_rows": 2224,
+      "development_sha256": "aae226637e0379bd9a7391624431f2a8447c3990821dd7d6b7bce48022da8a30",
+      "holdout_rows": 556,
+      "holdout_sha256": "032a79b2dd053a5d851a5a46f29bf5976673cc20350c7eed8166dc5d220ea0fa",
+      "labeling_signature": "84a264e9b62342b955a7222fa59d12542db81fb0a0b5ffa0dfc72ee90532b266",
+      "random_state": 42
+    },
+    "tfidf_svm": {
+      "imbalance": {
+        "method": "none"
+      },
+      "multiclass": {
+        "strategy": "ovo"
+      },
+      "svm": {
+        "C": 1.5,
+        "class_weight": null,
+        "gamma": "scale",
+        "kernel": "linear"
+      },
+      "tfidf": {
+        "max_df": 0.9,
+        "max_features": 3000,
+        "min_df": 1,
+        "ngram_range": [
+          1,
+          1
+        ],
+        "sublinear_tf": true
+      }
+    },
+    "threshold_netral": 0.5
+  },
+  "inset_source": "https://github.com/fajri91/InSet",
+  "normalisasi_lexicon": {
+    "sumber": {
+      "inset_positive.tsv": {
+        "baris_sumber": 3609,
+        "duplikat_mentah": 2,
+        "kosong_atau_lintas_klausa": 28,
+        "frasa_hilang_konteks": 11
+      },
+      "inset_negative.tsv": {
+        "baris_sumber": 6609,
+        "duplikat_mentah": 3,
+        "kosong_atau_lintas_klausa": 44,
+        "frasa_hilang_konteks": 13
+      }
+    },
+    "konflik_mentah": [
+      "abis",
+      "absorpsi",
+      "absurd",
+      "abu",
+      "acuh tak acuh",
+      "ada",
+      "adek",
+      "adil",
+      "aduh",
+      "afeksi",
+      "afiliasi",
+      "aib",
+      "ajakan",
+      "ajal",
+      "ajar",
+      "aji",
+      "akar",
+      "akas",
+      "akibat",
+      "akidah",
+      "aktif",
+      "aku",
+      "akuan",
+      "alam",
+      "alamiah",
+      "alangkah",
+      "album",
+      "aliansi",
+      "amin",
+      "amor",
+      "ampas (kopi)",
+      "ampun",
+      "amuk",
+      "ana",
+      "andal",
+      "aneh",
+      "anekdot",
+      "anjir",
+      "antipati",
+      "antisipasi",
+      "antusias",
+      "anugerah",
+      "anut",
+      "apas",
+      "apatis",
+      "api",
+      "arah",
+      "artistik",
+      "asa",
+      "asasi",
+      "asih",
+      "asmara",
+      "asosiasi",
+      "asri",
+      "astaga",
+      "astagfirullah",
+      "asuh",
+      "atraktif",
+      "atur",
+      "awal",
+      "awas",
+      "ayun",
+      "ayunan",
+      "azimat",
+      "baca",
+      "bacot",
+      "bagi",
+      "baginda",
+      "bagus",
+      "bahagia",
+      "baik",
+      "baik-baik",
+      "bain",
+      "bajing",
+      "bakar",
+      "bakat",
+      "baku",
+      "balas",
+      "banding",
+      "bangan",
+      "bangkit",
+      "bangsawan",
+      "banjir",
+      "banting",
+      "bantu",
+      "banyak",
+      "baper",
+      "bara",
+      "bareng",
+      "batas (waktu)",
+      "batu",
+      "bau tanah",
+      "bawa",
+      "bayar",
+      "beber",
+      "becus",
+      "bedah",
+      "bedegap",
+      "bekas",
+      "belanja",
+      "belas",
+      "beli",
+      "belom",
+      "benak kepala",
+      "benar",
+      "benci",
+      "bener",
+      "bentang",
+      "berahi",
+      "berakar",
+      "beranda",
+      "berbahagia",
+      "berbakat",
+      "bercokol",
+      "berdansa",
+      "berdenyut",
+      "berdiam",
+      "berdoa",
+      "bergairah",
+      "bergas",
+      "bergelanggang",
+      "bergelora",
+      "bergema",
+      "bergetar",
+      "berharap",
+      "berhati-hati",
+      "beri",
+      "beribadat",
+      "beristirahat",
+      "berjatuhan",
+      "berjihad",
+      "berkeluarga",
+      "berkeras hati",
+      "berkobar-kobar",
+      "berkuat",
+      "berlabuh",
+      "berlebih",
+      "bermohon",
+      "bermukim",
+      "bermutu",
+      "bernas",
+      "bernyali",
+      "bernyali besar",
+      "beroperasi",
+      "berpacaran",
+      "berpasrah",
+      "berpengalaman",
+      "berpengaruh",
+      "berperang",
+      "berprasangka",
+      "berproses",
+      "bersanggama",
+      "bersangkut",
+      "bersedia",
+      "berselawat",
+      "bersemangat",
+      "bersemayam",
+      "bersembahyang",
+      "berserah",
+      "bersesal",
+      "bersikukuh",
+      "bersila",
+      "bersimpuh",
+      "bersitegang",
+      "bersiteguh",
+      "bersungguh-sungguh",
+      "bertahan",
+      "bertanding",
+      "bertanduk",
+      "bertanya-tanya",
+      "berteduh",
+      "bertelinga merah",
+      "bertingkat",
+      "bertukar akal",
+      "bertumpuk",
+      "bertunangan",
+      "bertunas",
+      "bertuntun",
+      "berumah tangga",
+      "berusaha",
+      "berzikir",
+      "besar",
+      "besar lengan",
+      "beterbangan",
+      "better",
+      "betul",
+      "biadab",
+      "biang keladi",
+      "biar",
+      "biarkan",
+      "biasa",
+      "bijak",
+      "bijaksana",
+      "bijih",
+      "bimbing",
+      "binasa",
+      "bisikan",
+      "bisu",
+      "bobot",
+      "bom",
+      "bombastis",
+      "bonus",
+      "bopong",
+      "borong",
+      "buah",
+      "buka",
+      "bunda",
+      "bunga",
+      "bungkam",
+      "bunyi",
+      "buru",
+      "buru-buru",
+      "cadang",
+      "cakap",
+      "cakep",
+      "candu",
+      "cantik",
+      "cantrik",
+      "capai",
+      "capek",
+      "caplok",
+      "cedayam",
+      "cegah",
+      "cegak",
+      "cekat",
+      "cekatan",
+      "cemerlang",
+      "cemplung",
+      "cendekia",
+      "cengang",
+      "cengkeram",
+      "centil",
+      "cepat",
+      "cercah",
+      "ceria",
+      "cerita",
+      "cerita anak",
+      "cinta",
+      "cinta kasih",
+      "cintrong",
+      "cium",
+      "coba",
+      "cocok",
+      "cokol",
+      "colok",
+      "comel",
+      "copot",
+      "coret",
+      "coretan",
+      "cuat",
+      "cuek",
+      "curhat",
+      "curiga",
+      "cute",
+      "cuti",
+      "daftar",
+      "dahsyat",
+      "dahulu",
+      "dalang",
+      "dangkal",
+      "dapat",
+      "darah",
+      "darat",
+      "darurat",
+      "daya pikir",
+      "daya upaya",
+      "debar",
+      "dedengkot",
+      "degub",
+      "dekat",
+      "demen",
+      "dendam berahi",
+      "denyut",
+      "deras",
+      "desak",
+      "dialog",
+      "diam",
+      "didik",
+      "diem",
+      "dingin",
+      "disayang",
+      "doa",
+      "doang",
+      "dobrak",
+      "doktrin",
+      "dominan",
+      "dongeng",
+      "drastis",
+      "dua",
+      "duga",
+      "duka",
+      "duli",
+      "duluan",
+      "dunia",
+      "eksplisit",
+      "ekspres",
+      "elegan",
+      "elu",
+      "emosi",
+      "empuk",
+      "enak",
+      "endus",
+      "energik",
+      "engah",
+      "enteng",
+      "erang",
+      "erti",
+      "esok",
+      "estetis",
+      "faedah",
+      "fasilitas",
+      "fiksi",
+      "filantropi",
+      "filsafat",
+      "final",
+      "firasat",
+      "fokus",
+      "fondasi",
+      "formal",
+      "forum",
+      "fulanah",
+      "gagah",
+      "gairah",
+      "gambar",
+      "gamblang",
+      "gampang",
+      "gangsar",
+      "ganjar",
+      "ganjaran",
+      "ganjil",
+      "ganteng",
+      "ganti",
+      "ganyang",
+      "gede",
+      "gegap",
+      "geger",
+      "gejolak",
+      "gelagat",
+      "gelanggang",
+      "gelebah",
+      "gelegak",
+      "gelesot",
+      "gelincir",
+      "gelora",
+      "gemar",
+      "gemas",
+      "gembira",
+      "geming",
+      "gempar",
+      "gempita",
+      "genah",
+      "genit",
+      "gentar",
+      "gentas",
+      "gepok",
+      "gesek",
+      "geser",
+      "getar",
+      "getaran",
+      "getol",
+      "gigil",
+      "gila",
+      "gila-gilaan",
+      "globe",
+      "goda",
+      "goreng",
+      "gores",
+      "gubris",
+      "gugah",
+      "gugur",
+      "guruh",
+      "gusar",
+      "habis",
+      "hadiah",
+      "hadir",
+      "hajat",
+      "handai",
+      "hangat",
+      "hantu",
+      "harap",
+      "harmonis",
+      "hasad",
+      "hasan",
+      "hati",
+      "hati-hati",
+      "hatiku",
+      "hayat",
+      "heboh",
+      "hemat",
+      "hendak",
+      "hendaknya",
+      "heran",
+      "hidup",
+      "hilang",
+      "himpit",
+      "hingar",
+      "hiruk",
+      "hiruk-pikuk",
+      "hoki",
+      "hubung",
+      "hujan",
+      "hukum",
+      "ibunda",
+      "idam",
+      "ijab",
+      "ikat",
+      "ikat janji",
+      "ikhtiar",
+      "iktikad",
+      "ikutan",
+      "imam",
+      "iman",
+      "imbalan",
+      "imbang",
+      "imut-imut",
+      "indah",
+      "indikasi",
+      "informasi",
+      "ingat",
+      "ingat-ingat",
+      "inisiator",
+      "inklusif",
+      "insaf",
+      "insentif",
+      "insiden",
+      "inteligen",
+      "intensif",
+      "interaksi",
+      "intrik",
+      "irit",
+      "isi",
+      "jadi",
+      "jaga",
+      "jaga-jaga",
+      "jalan bebas hambat",
+      "jalan bebas hambatan",
+      "jarak",
+      "jaringan",
+      "jatah",
+      "jatuh",
+      "jawab",
+      "jawaban",
+      "jeblos",
+      "jejal",
+      "jelas",
+      "jeli",
+      "jeraus",
+      "jodoh",
+      "jomblo",
+      "juang",
+      "jujur",
+      "jungkal",
+      "kabar",
+      "kabung",
+      "kaget",
+      "kagum",
+      "kaitan",
+      "kalap",
+      "kalem",
+      "kangen",
+      "kasih",
+      "kasih sayang",
+      "kasihan",
+      "kawal",
+      "kaya",
+      "kebangkitan",
+      "keberuntungan",
+      "kece",
+      "keduniaan",
+      "kehangatan",
+      "kehebohan",
+      "kejadian",
+      "kejut",
+      "kekaguman",
+      "kekeliruan",
+      "kekerabatan",
+      "keki",
+      "keliatan",
+      "kelih",
+      "keliru",
+      "keluarga",
+      "kemas",
+      "kembang-kempis",
+      "kemiripan",
+      "ken",
+      "kenal",
+      "kenan",
+      "kenang",
+      "kenang-kenangan",
+      "kencan",
+      "kencang",
+      "kentara",
+      "kepedulian",
+      "kepercayaan",
+      "kepleset",
+      "kepo",
+      "keprihatinan",
+      "kerabat",
+      "keras hati",
+      "keras tulang",
+      "kerasan",
+      "kerja keras",
+      "keroyok",
+      "kerubung",
+      "kesal",
+      "kesepakatan",
+      "kesima",
+      "ketaatan",
+      "ketajaman",
+      "khawatir",
+      "kilat",
+      "kira",
+      "kismat",
+      "kitab",
+      "kliyengan",
+      "komplot",
+      "komunikasi",
+      "komunitas",
+      "konco",
+      "koneksi",
+      "konspirasi",
+      "kontak",
+      "korek",
+      "kroni",
+      "kuat",
+      "kuat (dugaan)",
+      "kuat duga",
+      "kubra",
+      "kukuh",
+      "kuliah",
+      "kumbang",
+      "kunjung",
+      "lafal",
+      "lagak",
+      "lakon",
+      "lancar",
+      "langkah baik",
+      "lanjur",
+      "lanjut",
+      "larut",
+      "latih",
+      "lawan",
+      "lawas",
+      "layak",
+      "layan",
+      "lebai",
+      "lebar",
+      "lekas",
+      "lelah",
+      "lelang",
+      "lelap",
+      "leleh",
+      "lemah",
+      "lembek",
+      "lengkap",
+      "lepek",
+      "letih",
+      "lewat",
+      "liat",
+      "licin",
+      "lihai",
+      "lincah",
+      "lingsir",
+      "linu",
+      "lipur",
+      "lompong",
+      "lorot",
+      "lotre",
+      "love",
+      "luang",
+      "luar biasa",
+      "lucu",
+      "lugu",
+      "luluh",
+      "lumayan",
+      "lunas (kapal",
+      "luntur",
+      "lupa",
+      "luruh",
+      "lurus hati",
+      "maaf",
+      "mafhum",
+      "mahir",
+      "main",
+      "majenun",
+      "makan",
+      "maklum",
+      "maklumat",
+      "maksud",
+      "malu",
+      "mampir",
+      "mampu",
+      "manis",
+      "manja",
+      "manjur",
+      "mari",
+      "marilah",
+      "masak",
+      "masif",
+      "masygul",
+      "masyhur",
+      "mati",
+      "mau",
+      "meladeni",
+      "melancarkan",
+      "melanyak",
+      "melayani",
+      "melecehkan",
+      "melek",
+      "melendeh",
+      "melicinkan",
+      "melipur",
+      "melorot",
+      "memahirkan",
+      "memaklumi",
+      "memang",
+      "memanjatkan doa",
+      "memantai",
+      "memasuki",
+      "membalas",
+      "membantu",
+      "membara",
+      "membatu",
+      "membeli",
+      "memberi",
+      "membisu",
+      "membunyikan",
+      "memburu",
+      "memejahijaukan",
+      "memeluk",
+      "memesonakan",
+      "memikat",
+      "memindahkan",
+      "meminta (kpd tuhan)",
+      "memperhitungkan",
+      "memprediksi",
+      "memuaskan",
+      "memudahkan",
+      "memukau",
+      "memuluskan",
+      "memusingkan",
+      "menakjubkan",
+      "menaksir",
+      "menang",
+      "menanggapi",
+      "menangkap",
+      "menarik",
+      "menarik hati",
+      "mencebikkan",
+      "mencemaskan",
+      "mencengangkan",
+      "mencinta",
+      "mendahului",
+      "mendaifkan",
+      "mendalam",
+      "mendarat",
+      "mending",
+      "mendoa",
+      "menduga",
+      "menebak",
+      "menegur",
+      "menelaah",
+      "menenangkan",
+      "menerka",
+      "mengabaikan",
+      "mengacau",
+      "mengagumkan",
+      "mengalami",
+      "mengamuk",
+      "mengantisipasi",
+      "mengantongi",
+      "menganugerahi",
+      "mengasihi",
+      "mengawal",
+      "mengecilkan",
+      "mengentengkan",
+      "mengenyam",
+      "mengerikan",
+      "mengeroyok",
+      "mengerti",
+      "mengerubungi",
+      "mengesahkan",
+      "mengganggu",
+      "mengganjar",
+      "mengganjari",
+      "mengganyang",
+      "menggegerkan",
+      "menggelesot",
+      "menggelincir",
+      "menggemparkan",
+      "menggerecoki",
+      "menggores",
+      "menghadiahi",
+      "menghadiahkan",
+      "menghebohkan",
+      "mengherankan",
+      "menghinakan",
+      "menghirukkan",
+      "menghukum",
+      "mengimbangi",
+      "mengirat",
+      "mengotot",
+      "menguntungkan",
+      "mengusili",
+      "meni",
+      "menikah",
+      "menistakan",
+      "menjahili",
+      "menongkrong",
+      "menumbuk",
+      "menumpang tinggal",
+      "menung",
+      "menutup mulut",
+      "menyala",
+      "menyelami",
+      "menyembul",
+      "menyembur",
+      "menyenangkan",
+      "menyepelekan",
+      "menyerempakkan",
+      "menyesal",
+      "menyidangkan",
+      "menyingsing",
+      "menyinkronkan",
+      "menyuap",
+      "menyuarakan",
+      "menyukai",
+      "menyusahkan",
+      "merah",
+      "merah telinga",
+      "meramalkan",
+      "merasuk",
+      "merecoki",
+      "meredam",
+      "meremehkan",
+      "meributkan",
+      "meringankan",
+      "mikir",
+      "minta",
+      "mirip",
+      "mitra",
+      "modal",
+      "mohon",
+      "motivasi",
+      "mudah",
+      "mujarab",
+      "mukhlis",
+      "mulu",
+      "mulus",
+      "mumpung",
+      "muncul",
+      "mungil",
+      "murah",
+      "mustahil",
+      "musyawarah",
+      "mutu",
+      "natural",
+      "necis",
+      "nekat",
+      "neng",
+      "nestapa",
+      "ngaku",
+      "ngalah",
+      "ngasih",
+      "ngelupain",
+      "ngerasain",
+      "ngerti",
+      "nggak",
+      "nikah",
+      "nungguin",
+      "nyala",
+      "nyali",
+      "nyali besar",
+      "nyanyi",
+      "nyanyian",
+      "nyata",
+      "obsesi",
+      "omong kosong",
+      "otak",
+      "pacar",
+      "pacaran",
+      "pagi",
+      "pahala",
+      "panas",
+      "pancur",
+      "pandai",
+      "pantas",
+      "pantat",
+      "pantes",
+      "pasangan hidup",
+      "pasif",
+      "pasrah",
+      "pasuk",
+      "pati",
+      "patut",
+      "peduli",
+      "pelayan",
+      "pelit",
+      "pelita",
+      "pemberian",
+      "pemikiran",
+      "pemuda",
+      "pemudaan",
+      "penangguhan",
+      "penat",
+      "pencegah",
+      "pendahuluan",
+      "pendapatan",
+      "pendek",
+      "penerangan",
+      "pengakuan",
+      "pengaruh",
+      "pengasih",
+      "pengen",
+      "pengganti",
+      "penggentaran",
+      "penghayatan",
+      "penting",
+      "penunggu",
+      "penyatuan",
+      "perak",
+      "peranakan",
+      "perangsang",
+      "perbincangan",
+      "percaya diri",
+      "percuma",
+      "perebutan",
+      "perfek",
+      "pergi",
+      "peristiwa",
+      "perkembangan",
+      "perkomplotan",
+      "perlawanan",
+      "permenungan",
+      "permulaan",
+      "persangkutan",
+      "persediaan",
+      "persekongkolan",
+      "persembahan",
+      "pertiwi",
+      "peruntungan",
+      "pesan",
+      "pesat",
+      "pesona",
+      "pikir",
+      "pindah",
+      "pinggul",
+      "pinter",
+      "pokok",
+      "prajurit",
+      "prasangka",
+      "prediksi",
+      "preseden",
+      "prihatin",
+      "primitif",
+      "profit",
+      "prosa",
+      "pudar",
+      "pukau",
+      "pukul",
+      "pulas",
+      "purnama",
+      "putus",
+      "raba",
+      "rahasia",
+      "rahayu",
+      "rajin",
+      "ramah",
+      "ramai",
+      "rame",
+      "rancak",
+      "rangkap",
+      "rapat",
+      "rapi",
+      "rasio",
+      "rasuk",
+      "rata",
+      "rawat",
+      "reaksi",
+      "rebah",
+      "rebut",
+      "recok",
+      "redam",
+      "regenerasi",
+      "reka",
+      "rekam",
+      "rekan",
+      "rela",
+      "relasi",
+      "relevansi",
+      "remeh",
+      "rencana",
+      "renjana",
+      "resap",
+      "revolusioner",
+      "ria",
+      "ribut",
+      "ricuh",
+      "rida",
+      "rindu",
+      "ringan",
+      "ringan tangan",
+      "rintis",
+      "rintisan",
+      "rontok",
+      "rupawan",
+      "rusak",
+      "rusuh",
+      "rute",
+      "sadar",
+      "sahabat",
+      "sajak",
+      "saksama",
+      "salin",
+      "sampai",
+      "sangat",
+      "sangka",
+      "sangkut",
+      "sangkut-paut",
+      "sangsi",
+      "santun",
+      "santunan",
+      "saran",
+      "satir",
+      "satria",
+      "satu",
+      "sayang",
+      "sayangnya",
+      "sayid",
+      "sebab",
+      "sebanding",
+      "sebat",
+      "sebenernya",
+      "sedeng",
+      "sederhana",
+      "segera",
+      "sehat",
+      "sekam",
+      "selesai",
+      "selidik",
+      "semangat",
+      "sembul",
+      "sembur",
+      "semi",
+      "sempurna",
+      "senang",
+      "seneng",
+      "seni",
+      "senjang",
+      "sentuh",
+      "senyap",
+      "senyum",
+      "sepele",
+      "sepuh",
+      "serah",
+      "serapah",
+      "serasi",
+      "seringai",
+      "seru",
+      "seruh",
+      "sesal",
+      "sesalan",
+      "sesambat",
+      "setimpal",
+      "setuju",
+      "sewot",
+      "siapa",
+      "sibuk",
+      "sidang",
+      "sigap",
+      "signifikansi",
+      "sila",
+      "silang selisih",
+      "simak",
+      "simpanan",
+      "simpatik",
+      "simpuh",
+      "singgung",
+      "singkap",
+      "sir",
+      "sir-siran",
+      "sirap hati",
+      "sirna",
+      "sobat",
+      "sohor",
+      "sput",
+      "stagnan",
+      "statis",
+      "stop",
+      "suap",
+      "suara",
+      "suci",
+      "sudah",
+      "sudi",
+      "sugesti",
+      "suka",
+      "suka cita",
+      "sukar",
+      "sukarela",
+      "sumpah",
+      "sungguh",
+      "suntuk",
+      "sunyi",
+      "super",
+      "suplai",
+      "surat takdir",
+      "suratan takdir",
+      "susah hati",
+      "susuk",
+      "susut",
+      "taat",
+      "tabungan",
+      "tahan",
+      "tahu",
+      "tajam",
+      "tajam mata",
+      "tak segan",
+      "takjub",
+      "taksir",
+      "takut",
+      "tamat",
+      "tampak",
+      "tampil",
+      "tandang",
+      "tangguh",
+      "tangkas",
+      "tanya",
+      "taraf",
+      "tarekat",
+      "tarik hati",
+      "tata",
+      "taut",
+      "tayib",
+      "tayibah",
+      "tebak",
+      "tebal telinga",
+      "teduh",
+      "tegar",
+      "tegur",
+      "teguran",
+      "tekad",
+      "tekan",
+      "tekanan mental",
+      "telaah",
+      "teladan",
+      "tempo",
+      "tenang",
+      "tenggang",
+      "tengok",
+      "tentang",
+      "tentangan",
+      "terampil",
+      "terang",
+      "terang akal",
+      "teratur",
+      "terbakar",
+      "terbalik akal",
+      "terbanting",
+      "terbuka",
+      "tercemplung",
+      "tercengang",
+      "tergambar",
+      "tergeleng-geleng",
+      "tergelincir",
+      "terhalang",
+      "terjeblos",
+      "terjun",
+      "terjungkal",
+      "terka",
+      "terkapah-kapah",
+      "terkesima",
+      "terlanjur",
+      "terlewat",
+      "terluang",
+      "terlukis",
+      "termakan",
+      "terpana",
+      "terperengah",
+      "terpesona",
+      "terpukau",
+      "terpukul",
+      "tersengal-sengal",
+      "tersohor",
+      "tertata",
+      "tertib",
+      "tertulang",
+      "tetap hati",
+      "tewas",
+      "tiada",
+      "tidak segan",
+      "tidur",
+      "timbalan",
+      "timbun",
+      "tinggal",
+      "tinggi",
+      "tip",
+      "titi",
+      "titip api",
+      "tolong",
+      "trauma",
+      "tresna",
+      "tuah",
+      "tuju",
+      "tukar",
+      "tulang",
+      "tulus hati",
+      "tumandang",
+      "tumbang",
+      "tumpang tinggal",
+      "tumpu",
+      "tumpuan",
+      "tunas",
+      "tunduk",
+      "tunggu",
+      "tuntun",
+      "turun",
+      "turunan",
+      "tutup mulut",
+      "tutur",
+      "ugal-ugalan",
+      "ulung",
+      "umur",
+      "ungkap",
+      "untung",
+      "upah",
+      "upaya",
+      "usaha",
+      "usai",
+      "usikan",
+      "usul",
+      "varian",
+      "waduh",
+      "wafat",
+      "wah",
+      "wajar",
+      "waras",
+      "waris",
+      "waspada",
+      "welas",
+      "yaudah",
+      "yg dipertuan",
+      "zuhud"
+    ],
+    "konflik_normalisasi": {
+      "rekam": [
+        -3,
+        2
+      ],
+      "belas": [
+        -3,
+        2
+      ],
+      "welas": [
+        -3,
+        4
+      ],
+      "kabung": [
+        -5,
+        1
+      ],
+      "rahayu": [
+        -2,
+        4
+      ],
+      "maaf": [
+        -3,
+        2,
+        5
+      ],
+      "mohon": [
+        -2,
+        2,
+        3
+      ],
+      "awal": [
+        -3,
+        -2,
+        2
+      ],
+      "banyak": [
+        -3,
+        2,
+        3
+      ],
+      "lebar": [
+        -3,
+        3
+      ],
+      "bentang": [
+        -3,
+        1
+      ],
+      "hendak": [
+        -1,
+        1
+      ],
+      "tunggu": [
+        -3,
+        -2,
+        1,
+        2,
+        3
+      ],
+      "terang": [
+        -3,
+        2,
+        4
+      ],
+      "bantu": [
+        -4,
+        2,
+        3,
+        4
+      ],
+      "kembang": [
+        -4,
+        1,
+        2,
+        3
+      ],
+      "tidak_segan": [
+        -2,
+        -1,
+        2
+      ],
+      "asih": [
+        -4,
+        -2,
+        -1,
+        2,
+        3,
+        4
+      ],
+      "kasih sayang": [
+        -1,
+        5
+      ],
+      "kagum": [
+        -5,
+        -1,
+        3,
+        4
+      ],
+      "hangat": [
+        -4,
+        -3,
+        4
+      ],
+      "afeksi": [
+        -2,
+        2
+      ],
+      "renjana": [
+        -2,
+        2
+      ],
+      "amor": [
+        -4,
+        2
+      ],
+      "cinta kasih": [
+        -1,
+        5
+      ],
+      "tresna": [
+        -1,
+        2
+      ],
+      "filantropi": [
+        -1,
+        2
+      ],
+      "cintrong": [
+        -1,
+        2
+      ],
+      "makmur": [
+        -3,
+        4
+      ],
+      "suka cita": [
+        -1,
+        4
+      ],
+      "lotre": [
+        -5,
+        2
+      ],
+      "tidak": [
+        -5,
+        -3,
+        -2,
+        1
+      ],
+      "sadar": [
+        -3,
+        -1,
+        2,
+        3
+      ],
+      "gejolak": [
+        -3,
+        1
+      ],
+      "kejut": [
+        -3,
+        3
+      ],
+      "getar": [
+        -3,
+        1
+      ],
+      "labuh": [
+        -4,
+        3
+      ],
+      "daftar": [
+        -3,
+        1,
+        3
+      ],
+      "revolusioner": [
+        -1,
+        3
+      ],
+      "kenang kenang": [
+        -2,
+        3
+      ],
+      "sudi": [
+        -3,
+        2
+      ],
+      "akar": [
+        -3,
+        2,
+        5
+      ],
+      "makan": [
+        -4,
+        -2,
+        -1,
+        1,
+        3
+      ],
+      "masyhur": [
+        -5,
+        4
+      ],
+      "nyanyi": [
+        -2,
+        2,
+        3,
+        4
+      ],
+      "rintis": [
+        -2,
+        2
+      ],
+      "gelora": [
+        -4,
+        -2,
+        2
+      ],
+      "antusias": [
+        -3,
+        2
+      ],
+      "ringan tangan": [
+        -1,
+        4
+      ],
+      "bara": [
+        -4,
+        -3,
+        2
+      ],
+      "nyala": [
+        -4,
+        -2,
+        2
+      ],
+      "denyut": [
+        -3,
+        -2,
+        2
+      ],
+      "sungguh sungguh": [
+        -1,
+        2,
+        4
+      ],
+      "jalan bebas hambat": [
+        -1,
+        2
+      ],
+      "tarekat": [
+        -4,
+        2
+      ],
+      "bajing": [
+        -5,
+        1
+      ],
+      "bopong": [
+        -3,
+        1
+      ],
+      "debar": [
+        -4,
+        -3,
+        2
+      ],
+      "raba": [
+        -3,
+        1
+      ],
+      "degub": [
+        -3,
+        1
+      ],
+      "hayat": [
+        -2,
+        3
+      ],
+      "mitra": [
+        -4,
+        2
+      ],
+      "terima": [
+        -3,
+        2,
+        3
+      ],
+      "iktikad": [
+        -4,
+        2
+      ],
+      "iman": [
+        -3,
+        3
+      ],
+      "percaya": [
+        -3,
+        2,
+        3,
+        4
+      ],
+      "hajat": [
+        -5,
+        1,
+        2
+      ],
+      "senyum": [
+        -1,
+        2,
+        3,
+        4
+      ],
+      "menarik hati": [
+        -1,
+        3
+      ],
+      "cedayam": [
+        -2,
+        2
+      ],
+      "hasan": [
+        -4,
+        3
+      ],
+      "tumandang": [
+        -3,
+        1
+      ],
+      "ken": [
+        -2,
+        3
+      ],
+      "benar": [
+        -4,
+        -1,
+        2,
+        3,
+        4
+      ],
+      "mari": [
+        -1,
+        1
+      ],
+      "baik": [
+        -3,
+        -1,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "ulung": [
+        -4,
+        4
+      ],
+      "sila": [
+        -4,
+        -3,
+        1,
+        2
+      ],
+      "main": [
+        -3,
+        -2,
+        2
+      ],
+      "sesal": [
+        -5,
+        -4,
+        1
+      ],
+      "menang": [
+        -5,
+        3,
+        4
+      ],
+      "suara": [
+        -1,
+        2,
+        3
+      ],
+      "taksir": [
+        -1,
+        3,
+        5
+      ],
+      "tutur": [
+        -4,
+        -3,
+        3
+      ],
+      "kira": [
+        -3,
+        -2,
+        -1,
+        2,
+        3
+      ],
+      "antisipasi": [
+        -1,
+        3
+      ],
+      "asosiasi": [
+        -4,
+        3
+      ],
+      "borong": [
+        -1,
+        2
+      ],
+      "beli": [
+        -3,
+        2
+      ],
+      "minta": [
+        -3,
+        1,
+        2
+      ],
+      "lincah": [
+        -3,
+        4
+      ],
+      "buru buru": [
+        -3,
+        1
+      ],
+      "kencang": [
+        -3,
+        3
+      ],
+      "kilat": [
+        -2,
+        3
+      ],
+      "kunjung": [
+        -4,
+        -3,
+        3
+      ],
+      "dahulu": [
+        -1,
+        2,
+        3,
+        4
+      ],
+      "segera": [
+        -3,
+        3
+      ],
+      "lekas": [
+        -3,
+        2
+      ],
+      "akas": [
+        -2,
+        2
+      ],
+      "terampil": [
+        -3,
+        4
+      ],
+      "jeraus": [
+        -3,
+        2
+      ],
+      "pagi": [
+        -3,
+        1
+      ],
+      "pesat": [
+        -2,
+        3,
+        4
+      ],
+      "sebat": [
+        -3,
+        1,
+        4
+      ],
+      "kawal": [
+        -2,
+        1,
+        4
+      ],
+      "gugah": [
+        -1,
+        2
+      ],
+      "sir sir": [
+        -2,
+        2
+      ],
+      "kitab": [
+        -3,
+        2
+      ],
+      "aji": [
+        -3,
+        4
+      ],
+      "teladan": [
+        -3,
+        4
+      ],
+      "desak": [
+        -4,
+        1
+      ],
+      "telaah": [
+        -5,
+        -2,
+        2
+      ],
+      "mahir": [
+        -1,
+        4
+      ],
+      "takut": [
+        -4,
+        1
+      ],
+      "satu": [
+        -4,
+        -3,
+        -1,
+        3
+      ],
+      "pulas": [
+        -1,
+        3,
+        4
+      ],
+      "serempak": [
+        -3,
+        3
+      ],
+      "sinkron": [
+        -3,
+        1
+      ],
+      "tolong": [
+        -3,
+        -2,
+        3,
+        4
+      ],
+      "diam": [
+        -3,
+        1,
+        2,
+        4
+      ],
+      "jejal": [
+        -3,
+        1
+      ],
+      "perfek": [
+        -1,
+        4
+      ],
+      "tayib": [
+        -1,
+        2
+      ],
+      "memejahijaukan": [
+        -4,
+        1
+      ],
+      "tayibah": [
+        -1,
+        2
+      ],
+      "mungil": [
+        -4,
+        3
+      ],
+      "rancak": [
+        -4,
+        5
+      ],
+      "isi": [
+        -5,
+        2
+      ],
+      "necis": [
+        -1,
+        4
+      ],
+      "sidang": [
+        -3,
+        1
+      ],
+      "bagus": [
+        -4,
+        2
+      ],
+      "estetis": [
+        -1,
+        4
+      ],
+      "firasat": [
+        -4,
+        1
+      ],
+      "indikasi": [
+        -2,
+        2
+      ],
+      "sedia": [
+        -3,
+        1,
+        2,
+        3,
+        4
+      ],
+      "damping": [
+        -3,
+        1
+      ],
+      "jomblo": [
+        -3,
+        1
+      ],
+      "dekat": [
+        -4,
+        1
+      ],
+      "artistik": [
+        -2,
+        4
+      ],
+      "wah": [
+        -3,
+        3
+      ],
+      "imut imut": [
+        -1,
+        4
+      ],
+      "langkah baik": [
+        -1,
+        4
+      ],
+      "profit": [
+        -1,
+        4
+      ],
+      "waris": [
+        -2,
+        3
+      ],
+      "dominan": [
+        -2,
+        3
+      ],
+      "keras tulang": [
+        -2,
+        2
+      ],
+      "tangguh": [
+        -3,
+        -2,
+        3,
+        5
+      ],
+      "tapa": [
+        -3,
+        2
+      ],
+      "serta": [
+        -3,
+        2
+      ],
+      "balas": [
+        -3,
+        1,
+        2,
+        3,
+        4
+      ],
+      "pengaruh": [
+        -4,
+        -2,
+        3
+      ],
+      "besar lengan": [
+        -2,
+        3
+      ],
+      "bedegap": [
+        -2,
+        3
+      ],
+      "masif": [
+        -3,
+        2
+      ],
+      "hasad": [
+        -5,
+        2
+      ],
+      "keki": [
+        -4,
+        1
+      ],
+      "sangsi": [
+        -5,
+        1
+      ],
+      "prasangka": [
+        -3,
+        1
+      ],
+      "tuju": [
+        -4,
+        -3,
+        3,
+        4
+      ],
+      "kenan": [
+        -3,
+        2
+      ],
+      "sahabat": [
+        -4,
+        2,
+        3,
+        4
+      ],
+      "hujan": [
+        -2,
+        1
+      ],
+      "handai": [
+        -4,
+        3
+      ],
+      "kece": [
+        -3,
+        5
+      ],
+      "sobat": [
+        -4,
+        4
+      ],
+      "doa": [
+        -4,
+        -3,
+        4
+      ],
+      "pacar": [
+        -3,
+        2,
+        3
+      ],
+      "senjang": [
+        -4,
+        1
+      ],
+      "ana": [
+        -3,
+        2,
+        5
+      ],
+      "pemuda": [
+        -1,
+        2
+      ],
+      "masygul": [
+        -3,
+        -2,
+        3
+      ],
+      "gelebah": [
+        -2,
+        2
+      ],
+      "mending": [
+        -3,
+        2
+      ],
+      "regenerasi": [
+        -2,
+        4
+      ],
+      "sirap hati": [
+        -2,
+        1
+      ],
+      "kenyam": [
+        -3,
+        1
+      ],
+      "merah telinga": [
+        -3,
+        1
+      ],
+      "bakar": [
+        -5,
+        -4,
+        -3,
+        1
+      ],
+      "gairah": [
+        -3,
+        -2,
+        3
+      ],
+      "lengkap": [
+        -3,
+        1,
+        2,
+        3
+      ],
+      "sewot": [
+        -5,
+        1
+      ],
+      "gusar": [
+        -3,
+        1
+      ],
+      "hias": [
+        -4,
+        3
+      ],
+      "gemas": [
+        -5,
+        4
+      ],
+      "sayang": [
+        -3,
+        1,
+        3,
+        4
+      ],
+      "pasang hidup": [
+        -3,
+        4
+      ],
+      "bom": [
+        -1,
+        1
+      ],
+      "peduli": [
+        -2,
+        -1,
+        4
+      ],
+      "sepuh": [
+        -3,
+        1
+      ],
+      "jelas": [
+        -3,
+        1,
+        3
+      ],
+      "seruh": [
+        -2,
+        2
+      ],
+      "luk": [
+        -3,
+        3
+      ],
+      "prosa": [
+        -4,
+        2
+      ],
+      "cerita anak": [
+        -4,
+        2
+      ],
+      "bau tanah": [
+        -4,
+        1
+      ],
+      "gambar": [
+        -3,
+        2,
+        3
+      ],
+      "anekdot": [
+        -4,
+        2
+      ],
+      "amuk": [
+        -5,
+        -4,
+        1
+      ],
+      "lanjut": [
+        -5,
+        1,
+        2
+      ],
+      "neng": [
+        -1,
+        5
+      ],
+      "omong kosong": [
+        -4,
+        1
+      ],
+      "bombastis": [
+        -3,
+        2
+      ],
+      "fiksi": [
+        -2,
+        2
+      ],
+      "sirna": [
+        -5,
+        1
+      ],
+      "lawas": [
+        -4,
+        1
+      ],
+      "singgung": [
+        -5,
+        -3,
+        1
+      ],
+      "layan": [
+        -5,
+        -2,
+        2,
+        3,
+        4
+      ],
+      "resap": [
+        -3,
+        3
+      ],
+      "singsing": [
+        -3,
+        3
+      ],
+      "lelap": [
+        -5,
+        -3,
+        4
+      ],
+      "ringan": [
+        -1,
+        2
+      ],
+      "bangan": [
+        -3,
+        2
+      ],
+      "lipur": [
+        -3,
+        -2,
+        2,
+        4
+      ],
+      "sajak": [
+        -3,
+        2
+      ],
+      "tentang": [
+        -5,
+        -4,
+        -2,
+        1,
+        2
+      ],
+      "jawab": [
+        -5,
+        3
+      ],
+      "reaksi": [
+        -5,
+        2
+      ],
+      "kangen": [
+        -3,
+        3
+      ],
+      "lantik": [
+        -3,
+        3
+      ],
+      "akibat": [
+        -3,
+        1,
+        3
+      ],
+      "salin": [
+        -3,
+        3
+      ],
+      "tetap": [
+        -5,
+        3
+      ],
+      "bersikukuh": [
+        -4,
+        1
+      ],
+      "rusuh": [
+        -5,
+        -4,
+        1
+      ],
+      "kukuh": [
+        -4,
+        -3,
+        2
+      ],
+      "silang selisih": [
+        -4,
+        1
+      ],
+      "bersiteguh": [
+        -4,
+        1
+      ],
+      "cegah": [
+        -5,
+        -3,
+        -2,
+        2,
+        4
+      ],
+      "kuat": [
+        -4,
+        -3,
+        2,
+        3,
+        5
+      ],
+      "amin": [
+        -3,
+        3
+      ],
+      "geming": [
+        -4,
+        1,
+        2
+      ],
+      "abis": [
+        -2,
+        1
+      ],
+      "asmara": [
+        -4,
+        2
+      ],
+      "tahan": [
+        -5,
+        -4,
+        -2,
+        1,
+        3,
+        4
+      ],
+      "suka suka": [
+        -3,
+        3
+      ],
+      "mukhlis": [
+        -2,
+        3
+      ],
+      "senyap": [
+        -4,
+        1
+      ],
+      "pukul": [
+        -4,
+        -3,
+        1
+      ],
+      "mampir": [
+        -3,
+        2
+      ],
+      "pasif": [
+        -3,
+        1
+      ],
+      "batu": [
+        -2,
+        2
+      ],
+      "lurus hati": [
+        -1,
+        3
+      ],
+      "stagnan": [
+        -3,
+        1
+      ],
+      "bisu": [
+        -4,
+        -3,
+        1
+      ],
+      "cengkeram": [
+        -5,
+        -4,
+        1
+      ],
+      "bungkam": [
+        -4,
+        1
+      ],
+      "usik": [
+        -5,
+        1
+      ],
+      "tunduk": [
+        -5,
+        -4,
+        1,
+        3
+      ],
+      "zuhud": [
+        -1,
+        2
+      ],
+      "tulang": [
+        -5,
+        -4,
+        2
+      ],
+      "capai": [
+        -5,
+        3,
+        4
+      ],
+      "sukarela": [
+        -2,
+        4
+      ],
+      "saran": [
+        -3,
+        1,
+        2
+      ],
+      "pesan": [
+        -3,
+        2
+      ],
+      "cinta": [
+        -3,
+        -1,
+        3,
+        4,
+        5
+      ],
+      "tutup mulut": [
+        -3,
+        1
+      ],
+      "tidur": [
+        -4,
+        -3,
+        -2,
+        3
+      ],
+      "ibadat": [
+        -3,
+        4
+      ],
+      "minta kpd tuhan": [
+        -3,
+        3
+      ],
+      "sayid": [
+        -1,
+        3
+      ],
+      "harap": [
+        -3,
+        3,
+        4
+      ],
+      "sembahyang": [
+        -3,
+        4,
+        5
+      ],
+      "selawat": [
+        -3,
+        3
+      ],
+      "pasrah": [
+        -3,
+        -2,
+        3
+      ],
+      "buru": [
+        -5,
+        -4,
+        -3,
+        1,
+        3
+      ],
+      "semi": [
+        -2,
+        2,
+        3
+      ],
+      "panjat doa": [
+        -3,
+        4
+      ],
+      "zikir": [
+        -3,
+        4
+      ],
+      "kenal": [
+        -2,
+        1,
+        3,
+        5
+      ],
+      "bahagia": [
+        -1,
+        4
+      ],
+      "dengar": [
+        -3,
+        2,
+        3
+      ],
+      "tanding": [
+        -4,
+        2
+      ],
+      "usaha": [
+        -4,
+        -3,
+        1,
+        3
+      ],
+      "jihad": [
+        -3,
+        3
+      ],
+      "juang": [
+        -3,
+        3
+      ],
+      "sangkut": [
+        -4,
+        -3,
+        1,
+        2
+      ],
+      "colok": [
+        -3,
+        2
+      ],
+      "mikat": [
+        -4,
+        2
+      ],
+      "taut": [
+        -4,
+        2
+      ],
+      "bayar": [
+        -3,
+        1,
+        3
+      ],
+      "menarik": [
+        -4,
+        4
+      ],
+      "seru": [
+        -5,
+        3,
+        5
+      ],
+      "simak": [
+        -5,
+        3
+      ],
+      "muas": [
+        -5,
+        5
+      ],
+      "gelanggang": [
+        -3,
+        2
+      ],
+      "hati": [
+        -2,
+        2,
+        3
+      ],
+      "love": [
+        -3,
+        5
+      ],
+      "tebal telinga": [
+        -3,
+        1
+      ],
+      "cuek": [
+        -5,
+        1
+      ],
+      "diem": [
+        -3,
+        2
+      ],
+      "untung": [
+        -4,
+        -3,
+        -1,
+        3,
+        4
+      ],
+      "mulu": [
+        -1,
+        2
+      ],
+      "motivasi": [
+        -4,
+        -3,
+        3
+      ],
+      "apatis": [
+        -5,
+        1
+      ],
+      "faedah": [
+        -1,
+        4
+      ],
+      "purnama": [
+        -3,
+        2
+      ],
+      "inklusif": [
+        -2,
+        1
+      ],
+      "lancar": [
+        -2,
+        3,
+        4
+      ],
+      "bunda": [
+        -5,
+        3
+      ],
+      "waras": [
+        -3,
+        2
+      ],
+      "pintar": [
+        -1,
+        4,
+        5
+      ],
+      "lorot": [
+        -4,
+        1
+      ],
+      "jeblos": [
+        -4,
+        1
+      ],
+      "terjun": [
+        -5,
+        -3,
+        1
+      ],
+      "gelincir": [
+        -3,
+        1
+      ],
+      "lunas kapal": [
+        -3,
+        2
+      ],
+      "rebah": [
+        -3,
+        2
+      ],
+      "sederhana": [
+        -5,
+        3
+      ],
+      "tumpu": [
+        -3,
+        1,
+        2
+      ],
+      "himpit": [
+        -4,
+        1
+      ],
+      "turun": [
+        -5,
+        -3,
+        1,
+        2
+      ],
+      "mudah": [
+        -1,
+        1,
+        3,
+        4
+      ],
+      "tumbang": [
+        -5,
+        -3,
+        1
+      ],
+      "gamblang": [
+        -5,
+        3
+      ],
+      "jungkal": [
+        -5,
+        1
+      ],
+      "ngasih": [
+        -2,
+        3
+      ],
+      "sempurna": [
+        -3,
+        3
+      ],
+      "asasi": [
+        -3,
+        3
+      ],
+      "cemplung": [
+        -5,
+        -4,
+        1
+      ],
+      "banting": [
+        -4,
+        -3,
+        1
+      ],
+      "ikhtiar": [
+        -4,
+        3
+      ],
+      "belanja": [
+        -3,
+        2
+      ],
+      "lingsir": [
+        -5,
+        2
+      ],
+      "murah": [
+        -4,
+        -2,
+        3,
+        4
+      ],
+      "ibunda": [
+        -5,
+        3
+      ],
+      "luruh": [
+        -3,
+        -2,
+        2
+      ],
+      "fondasi": [
+        -3,
+        2
+      ],
+      "copot": [
+        -3,
+        1
+      ],
+      "jatuh": [
+        -4,
+        -3,
+        1
+      ],
+      "mulus": [
+        -5,
+        3,
+        4
+      ],
+      "rontok": [
+        -3,
+        1
+      ],
+      "uji": [
+        -5,
+        1
+      ],
+      "kantong": [
+        -5,
+        1
+      ],
+      "gugur": [
+        -3,
+        1
+      ],
+      "buah": [
+        -3,
+        2
+      ],
+      "rumah tangga": [
+        -4,
+        2
+      ],
+      "bakat": [
+        -1,
+        4
+      ],
+      "erti": [
+        -2,
+        -1,
+        1,
+        2,
+        3
+      ],
+      "tumpang tinggal": [
+        -4,
+        1
+      ],
+      "gelesot": [
+        -3,
+        1
+      ],
+      "kuliah": [
+        -4,
+        -2,
+        1
+      ],
+      "bunga": [
+        -3,
+        3
+      ],
+      "filsafat": [
+        -3,
+        3
+      ],
+      "tinggal": [
+        -4,
+        -3,
+        1,
+        4
+      ],
+      "wafat": [
+        -5,
+        1
+      ],
+      "tunang": [
+        -4,
+        3
+      ],
+      "kepo": [
+        -3,
+        2
+      ],
+      "tongkrong": [
+        -4,
+        -3,
+        1
+      ],
+      "tabung": [
+        -3,
+        3,
+        4
+      ],
+      "kuat duga": [
+        -2,
+        2
+      ],
+      "fokus": [
+        -2,
+        3
+      ],
+      "meni": [
+        -2,
+        4
+      ],
+      "tekad": [
+        -3,
+        4
+      ],
+      "mukim": [
+        -4,
+        2,
+        3
+      ],
+      "bawa": [
+        -3,
+        1,
+        3
+      ],
+      "tukar": [
+        -3,
+        1
+      ],
+      "lucu": [
+        -2,
+        3
+      ],
+      "dunia": [
+        -2,
+        1
+      ],
+      "kesah": [
+        -3,
+        2
+      ],
+      "mengirat": [
+        -5,
+        2
+      ],
+      "arah": [
+        -4,
+        -3,
+        1,
+        3
+      ],
+      "operasi": [
+        -4,
+        1
+      ],
+      "didik": [
+        -3,
+        3
+      ],
+      "dua": [
+        -3,
+        1
+      ],
+      "pergi": [
+        -3,
+        1
+      ],
+      "jodoh": [
+        -3,
+        3
+      ],
+      "koneksi": [
+        -4,
+        2,
+        3
+      ],
+      "lapor": [
+        -5,
+        2
+      ],
+      "hidup": [
+        -4,
+        2
+      ],
+      "lewat": [
+        -5,
+        -3,
+        1,
+        2,
+        3
+      ],
+      "obsesi": [
+        -2,
+        1
+      ],
+      "sepakat": [
+        -4,
+        3,
+        4
+      ],
+      "insentif": [
+        -3,
+        3
+      ],
+      "curhat": [
+        -3,
+        2
+      ],
+      "proses": [
+        -3,
+        1
+      ],
+      "varian": [
+        -2,
+        1
+      ],
+      "rawat": [
+        -3,
+        3
+      ],
+      "mikir": [
+        -3,
+        2
+      ],
+      "edar": [
+        -3,
+        2
+      ],
+      "rangkap": [
+        -3,
+        2
+      ],
+      "tengah": [
+        -5,
+        -3,
+        2
+      ],
+      "serasi": [
+        -4,
+        3,
+        4
+      ],
+      "maklumat": [
+        -3,
+        2
+      ],
+      "darurat": [
+        -4,
+        1
+      ],
+      "inisiator": [
+        -4,
+        3
+      ],
+      "luntur": [
+        -3,
+        1
+      ],
+      "bagi": [
+        -4,
+        2
+      ],
+      "kabar": [
+        -3,
+        2
+      ],
+      "baik baik": [
+        -1,
+        3
+      ],
+      "rasio": [
+        -4,
+        1
+      ],
+      "baper": [
+        -4,
+        1
+      ],
+      "intensif": [
+        -4,
+        2
+      ],
+      "sembul": [
+        -3,
+        1
+      ],
+      "hadir": [
+        -3,
+        2,
+        3
+      ],
+      "muncul": [
+        -3,
+        1,
+        3
+      ],
+      "ayun": [
+        -3,
+        1,
+        3
+      ],
+      "hati hati": [
+        -3,
+        -2,
+        2,
+        3
+      ],
+      "kembang kempis": [
+        -4,
+        3
+      ],
+      "kerubung": [
+        -4,
+        -3,
+        1
+      ],
+      "engah": [
+        -4,
+        -3,
+        1
+      ],
+      "irit": [
+        -2,
+        2
+      ],
+      "gema": [
+        -4,
+        1
+      ],
+      "selidik": [
+        -5,
+        -3,
+        2
+      ],
+      "timbun": [
+        -3,
+        1
+      ],
+      "pindah": [
+        -5,
+        -3,
+        1
+      ],
+      "hitung": [
+        -3,
+        1
+      ],
+      "lelang": [
+        -3,
+        1
+      ],
+      "cuat": [
+        -3,
+        2
+      ],
+      "kenang": [
+        -3,
+        -2,
+        3
+      ],
+      "heboh": [
+        -3,
+        1,
+        4
+      ],
+      "tampak": [
+        -4,
+        -3,
+        1
+      ],
+      "ngerasain": [
+        -2,
+        1
+      ],
+      "jaga": [
+        -3,
+        2,
+        3
+      ],
+      "gelegak": [
+        -3,
+        1
+      ],
+      "tinggi": [
+        -2,
+        3
+      ],
+      "keroyok": [
+        -4,
+        1
+      ],
+      "angsur": [
+        -3,
+        1
+      ],
+      "sebenernya": [
+        -1,
+        1
+      ],
+      "tambah": [
+        -5,
+        2,
+        3,
+        5
+      ],
+      "kait": [
+        -4,
+        -3,
+        1,
+        3
+      ],
+      "sembur": [
+        -4,
+        -3,
+        1
+      ],
+      "gesek": [
+        -4,
+        -3,
+        1
+      ],
+      "geser": [
+        -5,
+        -4,
+        1,
+        5
+      ],
+      "tetap hati": [
+        -1,
+        3
+      ],
+      "signifikansi": [
+        -4,
+        2
+      ],
+      "gentar": [
+        -4,
+        1
+      ],
+      "kerabat": [
+        -4,
+        -3,
+        3
+      ],
+      "afiliasi": [
+        -4,
+        2
+      ],
+      "komunitas": [
+        -3,
+        2
+      ],
+      "genah": [
+        -5,
+        2
+      ],
+      "nyali besar": [
+        -2,
+        -1,
+        3
+      ],
+      "goda": [
+        -3,
+        2
+      ],
+      "jaring": [
+        -4,
+        3
+      ],
+      "sentuh": [
+        -5,
+        -3,
+        -2,
+        1
+      ],
+      "ajar": [
+        -3,
+        1,
+        2,
+        3,
+        4
+      ],
+      "informasi": [
+        -3,
+        2
+      ],
+      "aib": [
+        -5,
+        1
+      ],
+      "biasa": [
+        -4,
+        2,
+        3
+      ],
+      "konfirmasi": [
+        -4,
+        3
+      ],
+      "wujud": [
+        -3,
+        2
+      ],
+      "latih": [
+        -2,
+        3,
+        4
+      ],
+      "nyali": [
+        -3,
+        -2,
+        4
+      ],
+      "kentara": [
+        -3,
+        1
+      ],
+      "percaya diri": [
+        -1,
+        4
+      ],
+      "anut": [
+        -3,
+        2,
+        4
+      ],
+      "pancur": [
+        -3,
+        1
+      ],
+      "interaksi": [
+        -2,
+        3
+      ],
+      "cakep": [
+        -1,
+        5
+      ],
+      "nekat": [
+        -4,
+        2
+      ],
+      "bentur": [
+        -4,
+        -3,
+        1
+      ],
+      "tampil": [
+        -3,
+        1
+      ],
+      "baku": [
+        -3,
+        1
+      ],
+      "kubra": [
+        -5,
+        -3,
+        2
+      ],
+      "satria": [
+        -1,
+        4
+      ],
+      "relevansi": [
+        -4,
+        2
+      ],
+      "lakon": [
+        -4,
+        1,
+        3
+      ],
+      "esok": [
+        -2,
+        1
+      ],
+      "kasih": [
+        -1,
+        2
+      ],
+      "ijab": [
+        -4,
+        2
+      ],
+      "sigap": [
+        -3,
+        4
+      ],
+      "bimbing": [
+        -3,
+        3
+      ],
+      "hadiah": [
+        -3,
+        3,
+        4
+      ],
+      "ikat janji": [
+        -4,
+        3
+      ],
+      "dapat": [
+        -4,
+        -3,
+        -2,
+        2,
+        3
+      ],
+      "cepat": [
+        -3,
+        3,
+        4
+      ],
+      "luang": [
+        -3,
+        2
+      ],
+      "lebih": [
+        -3,
+        1
+      ],
+      "tempo": [
+        -4,
+        1
+      ],
+      "anugerah": [
+        -3,
+        -1,
+        3
+      ],
+      "pikir": [
+        -3,
+        -2,
+        1
+      ],
+      "taraf": [
+        -2,
+        3
+      ],
+      "biar": [
+        -3,
+        1
+      ],
+      "tekan": [
+        -3,
+        1
+      ],
+      "lompong": [
+        -5,
+        1
+      ],
+      "azimat": [
+        -4,
+        1
+      ],
+      "semangat": [
+        -4,
+        -3,
+        -1,
+        4
+      ],
+      "laden": [
+        -5,
+        3
+      ],
+      "bincang": [
+        -3,
+        2
+      ],
+      "lam": [
+        -5,
+        3
+      ],
+      "forum": [
+        -3,
+        2
+      ],
+      "super": [
+        -2,
+        3
+      ],
+      "gores": [
+        -3,
+        1
+      ],
+      "kencan": [
+        -4,
+        3
+      ],
+      "aku": [
+        -3,
+        -1,
+        2
+      ],
+      "imbang": [
+        -5,
+        -3,
+        1,
+        2,
+        4
+      ],
+      "duluan": [
+        -2,
+        2
+      ],
+      "tiada": [
+        -5,
+        -3,
+        1
+      ],
+      "tandang": [
+        -4,
+        -2,
+        1
+      ],
+      "kontak": [
+        -4,
+        1,
+        2
+      ],
+      "tengok": [
+        -2,
+        2
+      ],
+      "dangkal": [
+        -4,
+        1
+      ],
+      "mirip": [
+        -2,
+        1,
+        2
+      ],
+      "titi": [
+        -4,
+        -3,
+        2
+      ],
+      "musyawarah": [
+        -3,
+        2
+      ],
+      "bernas": [
+        -3,
+        2
+      ],
+      "kerja": [
+        -4,
+        2,
+        3
+      ],
+      "lihat": [
+        -3,
+        3
+      ],
+      "tingkat": [
+        -4,
+        1
+      ],
+      "bobot": [
+        -5,
+        2
+      ],
+      "hubung": [
+        -3,
+        1
+      ],
+      "tanggap": [
+        -5,
+        3
+      ],
+      "kirim": [
+        -5,
+        1,
+        2
+      ],
+      "angkut": [
+        -5,
+        1
+      ],
+      "tara": [
+        -3,
+        2
+      ],
+      "layak": [
+        -5,
+        3
+      ],
+      "rute": [
+        -4,
+        2
+      ],
+      "erang": [
+        -4,
+        -3,
+        1
+      ],
+      "saksama": [
+        -5,
+        2
+      ],
+      "gelagat": [
+        -4,
+        1
+      ],
+      "maklum": [
+        -2,
+        3
+      ],
+      "bijak": [
+        -4,
+        3
+      ],
+      "beranda": [
+        -3,
+        1
+      ],
+      "menung": [
+        -3,
+        2
+      ],
+      "wajar": [
+        -5,
+        2,
+        3
+      ],
+      "tegar": [
+        -4,
+        2
+      ],
+      "bunyi": [
+        -1,
+        2
+      ],
+      "rapat": [
+        -3,
+        1
+      ],
+      "rata": [
+        -4,
+        1
+      ],
+      "alam": [
+        -1,
+        2,
+        4
+      ],
+      "rame": [
+        -2,
+        2
+      ],
+      "adil": [
+        -4,
+        -3,
+        4
+      ],
+      "fulanah": [
+        -3,
+        1
+      ],
+      "coret": [
+        -3,
+        -1,
+        2
+      ],
+      "sama": [
+        -3,
+        2,
+        3
+      ],
+      "guruh": [
+        -3,
+        2
+      ],
+      "lumayan": [
+        -2,
+        1
+      ],
+      "album": [
+        -2,
+        3
+      ],
+      "surat takdir": [
+        -3,
+        2
+      ],
+      "lagak": [
+        -2,
+        2,
+        4
+      ],
+      "indah": [
+        -2,
+        3,
+        5
+      ],
+      "tegur": [
+        -3,
+        2,
+        3
+      ],
+      "teguk": [
+        -3,
+        2
+      ],
+      "kalap": [
+        -3,
+        1
+      ],
+      "jatah": [
+        -1,
+        3
+      ],
+      "jujur": [
+        -1,
+        4
+      ],
+      "keras hati": [
+        -3,
+        1,
+        4
+      ],
+      "hoki": [
+        -3,
+        3
+      ],
+      "mantap": [
+        -3,
+        4,
+        5
+      ],
+      "sugesti": [
+        -3,
+        2
+      ],
+      "tuah": [
+        -3,
+        1
+      ],
+      "aktif": [
+        -3,
+        2
+      ],
+      "usul": [
+        -3,
+        2
+      ],
+      "tenggang": [
+        -4,
+        -3,
+        1,
+        3
+      ],
+      "banding": [
+        -3,
+        3
+      ],
+      "getol": [
+        -3,
+        2
+      ],
+      "gila gila": [
+        -4,
+        -3,
+        2,
+        3
+      ],
+      "lafal": [
+        -4,
+        2
+      ],
+      "serah": [
+        -4,
+        -3,
+        2
+      ],
+      "pantas": [
+        -5,
+        1,
+        2
+      ],
+      "daya upaya": [
+        -4,
+        3
+      ],
+      "timpal": [
+        -5,
+        2
+      ],
+      "buka": [
+        -3,
+        3,
+        5
+      ],
+      "tukar akal": [
+        -4,
+        1
+      ],
+      "mafhum": [
+        -1,
+        3
+      ],
+      "melek": [
+        -2,
+        2
+      ],
+      "siapa": [
+        -2,
+        1
+      ],
+      "nikmat": [
+        -3,
+        3,
+        4
+      ],
+      "dongeng": [
+        -1,
+        3
+      ],
+      "adek": [
+        -1,
+        1
+      ],
+      "akidah": [
+        -3,
+        3,
+        4
+      ],
+      "liat": [
+        -1,
+        2
+      ],
+      "tunjang": [
+        -4,
+        -3,
+        3
+      ],
+      "kerasan": [
+        -2,
+        2
+      ],
+      "taat": [
+        -1,
+        3
+      ],
+      "malu": [
+        -4,
+        -3,
+        2,
+        3
+      ],
+      "gempita": [
+        -5,
+        4
+      ],
+      "hingar": [
+        -5,
+        2
+      ],
+      "ikat": [
+        -5,
+        -3,
+        1,
+        3,
+        4
+      ],
+      "nyaman": [
+        -4,
+        4
+      ],
+      "gepok": [
+        -5,
+        2
+      ],
+      "relasi": [
+        -4,
+        3
+      ],
+      "peristiwa": [
+        -2,
+        2
+      ],
+      "gegap": [
+        -5,
+        2
+      ],
+      "cercah": [
+        -5,
+        2
+      ],
+      "lupa": [
+        -3,
+        1
+      ],
+      "insiden": [
+        -4,
+        1
+      ],
+      "ekspres": [
+        -3,
+        3
+      ],
+      "dahsyat": [
+        -5,
+        2
+      ],
+      "cute": [
+        -1,
+        5
+      ],
+      "pudar": [
+        -3,
+        2
+      ],
+      "kumbang": [
+        -4,
+        1
+      ],
+      "hiruk": [
+        -4,
+        1,
+        4
+      ],
+      "deras": [
+        -3,
+        2
+      ],
+      "cerita": [
+        -4,
+        2,
+        3
+      ],
+      "komunikasi": [
+        -4,
+        2
+      ],
+      "coba": [
+        -5,
+        -1,
+        2
+      ],
+      "keliru": [
+        -5,
+        1
+      ],
+      "demen": [
+        -3,
+        3
+      ],
+      "selesai": [
+        -4,
+        2
+      ],
+      "tewas": [
+        -5,
+        -3,
+        1
+      ],
+      "ngaku": [
+        -3,
+        2
+      ],
+      "tanggulang": [
+        -5,
+        2
+      ],
+      "anjir": [
+        -3,
+        1
+      ],
+      "rebut": [
+        -3,
+        1
+      ],
+      "kaya": [
+        -2,
+        2
+      ],
+      "ngalah": [
+        -3,
+        2
+      ],
+      "tulus hati": [
+        -1,
+        4
+      ],
+      "darat": [
+        -4,
+        -3,
+        1
+      ],
+      "dansa": [
+        -4,
+        3
+      ],
+      "prajurit": [
+        -5,
+        2
+      ],
+      "rindu": [
+        -3,
+        -2,
+        2
+      ],
+      "kalem": [
+        -2,
+        4
+      ],
+      "pantai": [
+        -4,
+        1
+      ],
+      "nungguin": [
+        -2,
+        1
+      ],
+      "leleh": [
+        -3,
+        1
+      ],
+      "ampun": [
+        -3,
+        -2,
+        1
+      ],
+      "amal": [
+        -4,
+        4
+      ],
+      "rida": [
+        -3,
+        2
+      ],
+      "umum": [
+        -3,
+        1,
+        3
+      ],
+      "tata": [
+        -4,
+        -3,
+        -2,
+        3
+      ],
+      "kliyengan": [
+        -4,
+        1
+      ],
+      "betul": [
+        -4,
+        2,
+        3
+      ],
+      "pasuk": [
+        -3,
+        2
+      ],
+      "prihatin": [
+        -3,
+        2
+      ],
+      "nestapa": [
+        -3,
+        1
+      ],
+      "khawatir": [
+        -5,
+        -4,
+        1
+      ],
+      "masak": [
+        -3,
+        -2,
+        2
+      ],
+      "pantes": [
+        -3,
+        1
+      ],
+      "rapi": [
+        -2,
+        3
+      ],
+      "goreng": [
+        -2,
+        1
+      ],
+      "ingat ingat": [
+        -3,
+        2,
+        4
+      ],
+      "modal": [
+        -3,
+        2
+      ],
+      "pelita": [
+        -2,
+        4
+      ],
+      "cegak": [
+        -4,
+        1
+      ],
+      "formal": [
+        -3,
+        2
+      ],
+      "pendek": [
+        -3,
+        -2,
+        1
+      ],
+      "ingat": [
+        -3,
+        2,
+        3
+      ],
+      "ganteng": [
+        -4,
+        4
+      ],
+      "jaga jaga": [
+        -3,
+        1
+      ],
+      "lihai": [
+        -4,
+        2
+      ],
+      "atur": [
+        -4,
+        4
+      ],
+      "aduh": [
+        -3,
+        1
+      ],
+      "bonus": [
+        -3,
+        4
+      ],
+      "keluarga": [
+        -4,
+        -3,
+        2,
+        4
+      ],
+      "upah": [
+        -3,
+        1
+      ],
+      "globe": [
+        -3,
+        1
+      ],
+      "insaf": [
+        -4,
+        2,
+        3
+      ],
+      "mumpung": [
+        -3,
+        2
+      ],
+      "better": [
+        -1,
+        2
+      ],
+      "jeli": [
+        -3,
+        4
+      ],
+      "hemat": [
+        -3,
+        4
+      ],
+      "lanjur": [
+        -3,
+        1
+      ],
+      "tajam mata": [
+        -1,
+        2
+      ],
+      "dalam": [
+        -3,
+        3,
+        4
+      ],
+      "pertiwi": [
+        -3,
+        3
+      ],
+      "imbal": [
+        -3,
+        1
+      ],
+      "simpatik": [
+        -4,
+        2
+      ],
+      "beri": [
+        -3,
+        -2,
+        2
+      ],
+      "ganyang": [
+        -4,
+        1
+      ],
+      "redam": [
+        -5,
+        -4,
+        1
+      ],
+      "waspada": [
+        -3,
+        3
+      ],
+      "suap": [
+        -3,
+        1,
+        4
+      ],
+      "aja": [
+        -3,
+        1
+      ],
+      "ramah": [
+        -3,
+        5
+      ],
+      "satir": [
+        -2,
+        1
+      ],
+      "rencana": [
+        -4,
+        2,
+        3
+      ],
+      "susut": [
+        -2,
+        1
+      ],
+      "dialog": [
+        -3,
+        1
+      ],
+      "jual": [
+        -5,
+        1
+      ],
+      "senang": [
+        -4,
+        -3,
+        4,
+        5
+      ],
+      "larut": [
+        -5,
+        1
+      ],
+      "duli": [
+        -3,
+        4
+      ],
+      "cocok": [
+        -3,
+        4
+      ],
+      "pahala": [
+        -1,
+        2
+      ],
+      "lawan": [
+        -5,
+        -4,
+        1
+      ],
+      "penting": [
+        -4,
+        3,
+        4,
+        5
+      ],
+      "anak pinak": [
+        -3,
+        2
+      ],
+      "kerja keras": [
+        -5,
+        3
+      ],
+      "natural": [
+        -3,
+        1
+      ],
+      "suplai": [
+        -3,
+        2
+      ],
+      "refleksi": [
+        -3,
+        3
+      ],
+      "cakap": [
+        -4,
+        2
+      ],
+      "mutu": [
+        -1,
+        3
+      ],
+      "bangkit": [
+        -5,
+        -4,
+        2
+      ],
+      "luar biasa": [
+        -4,
+        4
+      ],
+      "ramai": [
+        -5,
+        3
+      ],
+      "reka": [
+        -2,
+        1,
+        3
+      ],
+      "gede": [
+        -2,
+        2,
+        3
+      ],
+      "bijaksana": [
+        -4,
+        1
+      ],
+      "aliansi": [
+        -4,
+        1
+      ],
+      "cadang": [
+        -5,
+        2
+      ],
+      "bangsawan": [
+        -3,
+        2
+      ],
+      "nikah": [
+        -3,
+        2
+      ],
+      "becus": [
+        -4,
+        1
+      ],
+      "cengang": [
+        -3,
+        -2,
+        1,
+        4
+      ],
+      "fasilitas": [
+        -4,
+        2
+      ],
+      "imam": [
+        -3,
+        1
+      ],
+      "pesona": [
+        -1,
+        4,
+        5
+      ],
+      "mampu": [
+        -4,
+        2,
+        4
+      ],
+      "ngelupain": [
+        -4,
+        1
+      ],
+      "upaya": [
+        -4,
+        1,
+        3
+      ],
+      "harmonis": [
+        -1,
+        3
+      ],
+      "takjub": [
+        -1,
+        3,
+        4
+      ],
+      "terpana": [
+        -2,
+        1
+      ],
+      "sunyi": [
+        -3,
+        1
+      ],
+      "cendekia": [
+        -4,
+        3
+      ],
+      "pukau": [
+        -1,
+        2,
+        4
+      ],
+      "gembira": [
+        -3,
+        4,
+        5
+      ],
+      "tanya": [
+        -2,
+        2
+      ],
+      "pati": [
+        -5,
+        3
+      ],
+      "kesima": [
+        -1,
+        4
+      ],
+      "curiga": [
+        -4,
+        1
+      ],
+      "inteligen": [
+        -4,
+        1
+      ],
+      "rajin": [
+        -3,
+        4
+      ],
+      "empuk": [
+        -4,
+        3
+      ],
+      "cium": [
+        -3,
+        3
+      ],
+      "alamiah": [
+        -3,
+        2
+      ],
+      "suka": [
+        -1,
+        3,
+        4
+      ],
+      "tahu": [
+        -5,
+        -4,
+        4
+      ],
+      "pandai": [
+        -4,
+        4
+      ],
+      "sanggup": [
+        -5,
+        2
+      ],
+      "baginda": [
+        -3,
+        2
+      ],
+      "terang akal": [
+        -4,
+        3
+      ],
+      "seni": [
+        -4,
+        1
+      ],
+      "teduh": [
+        -2,
+        2,
+        3
+      ],
+      "cekat": [
+        -4,
+        -3,
+        2
+      ],
+      "perak": [
+        -4,
+        1
+      ],
+      "cantrik": [
+        -3,
+        3
+      ],
+      "tangkas": [
+        -4,
+        2,
+        4
+      ],
+      "antipati": [
+        -3,
+        2
+      ],
+      "rasuk": [
+        -5,
+        -3,
+        2
+      ],
+      "cantik": [
+        -4,
+        2,
+        3
+      ],
+      "sir": [
+        -2,
+        2
+      ],
+      "sungguh": [
+        -3,
+        -1,
+        4
+      ],
+      "gila": [
+        -5,
+        -4,
+        3
+      ],
+      "jadi": [
+        -2,
+        1,
+        3
+      ],
+      "tarik hati": [
+        -1,
+        3
+      ],
+      "renung": [
+        -3,
+        3
+      ],
+      "putus": [
+        -5,
+        3,
+        4
+      ],
+      "pasang": [
+        -3,
+        4
+      ],
+      "manis": [
+        -2,
+        5
+      ],
+      "tunas": [
+        -2,
+        3
+      ],
+      "geleng geleng": [
+        -3,
+        4
+      ],
+      "kobar kobar": [
+        -2,
+        4
+      ],
+      "bacot": [
+        -4,
+        3
+      ],
+      "usil": [
+        -3,
+        4
+      ],
+      "remeh": [
+        -5,
+        3,
+        4
+      ],
+      "banyol": [
+        -3,
+        3
+      ],
+      "tanda": [
+        -3,
+        -2,
+        4
+      ],
+      "tindak": [
+        -4,
+        3
+      ],
+      "ganti": [
+        -3,
+        3
+      ],
+      "lalu": [
+        -5,
+        -4,
+        3
+      ],
+      "padu": [
+        -3,
+        4
+      ],
+      "apas": [
+        -3,
+        5
+      ],
+      "sagang": [
+        -3,
+        4
+      ],
+      "nyata": [
+        -2,
+        4
+      ],
+      "balik akal": [
+        -4,
+        3
+      ],
+      "astagfirullah": [
+        -4,
+        3
+      ],
+      "geger": [
+        -3,
+        4
+      ],
+      "jernih": [
+        -3,
+        4
+      ],
+      "acuh tidak_acuh": [
+        -3,
+        4
+      ],
+      "kaji": [
+        -5,
+        4
+      ],
+      "butuh": [
+        -5,
+        4
+      ],
+      "tegap": [
+        -3,
+        3
+      ],
+      "rang": [
+        -3,
+        3
+      ],
+      "manja": [
+        -3,
+        5
+      ],
+      "izin": [
+        -4,
+        3
+      ],
+      "solek": [
+        -4,
+        3
+      ],
+      "giat": [
+        -4,
+        3,
+        4
+      ],
+      "serikat": [
+        -3,
+        3
+      ],
+      "huni": [
+        -3,
+        3
+      ],
+      "sohor": [
+        -1,
+        4,
+        5
+      ],
+      "rangsang": [
+        -4,
+        -3,
+        3
+      ],
+      "sekar": [
+        -4,
+        5
+      ],
+      "gempar": [
+        -4,
+        -2,
+        4
+      ],
+      "ramal": [
+        -2,
+        3
+      ],
+      "sekam": [
+        -3,
+        3
+      ],
+      "gantung": [
+        -3,
+        3,
+        4
+      ],
+      "taruh": [
+        -3,
+        3,
+        4
+      ],
+      "hukum": [
+        -3,
+        3,
+        4
+      ],
+      "umur": [
+        -2,
+        4
+      ],
+      "duga": [
+        -1,
+        3
+      ],
+      "tokok": [
+        -3,
+        3
+      ],
+      "lilit": [
+        -3,
+        3
+      ],
+      "rupawan": [
+        -1,
+        5
+      ],
+      "absorpsi": [
+        -3,
+        -1,
+        3
+      ],
+      "preseden": [
+        -2,
+        4
+      ],
+      "sanggama": [
+        -2,
+        5
+      ],
+      "eksplisit": [
+        -2,
+        3
+      ],
+      "simpan": [
+        -3,
+        3
+      ],
+      "interupsi": [
+        -5,
+        3
+      ],
+      "lanyak": [
+        -3,
+        4
+      ],
+      "bisik": [
+        -2,
+        4
+      ],
+      "tangkis": [
+        -3,
+        3
+      ],
+      "sengat": [
+        -4,
+        5
+      ],
+      "bain": [
+        -2,
+        3
+      ],
+      "cebik": [
+        -3,
+        4
+      ],
+      "capek": [
+        -4,
+        4
+      ],
+      "stop": [
+        -3,
+        3
+      ],
+      "habis": [
+        -4,
+        -3,
+        3
+      ],
+      "awas": [
+        -3,
+        -2,
+        4
+      ],
+      "sedeng": [
+        -2,
+        3
+      ],
+      "hina": [
+        -5,
+        4
+      ],
+      "gigil": [
+        -4,
+        3
+      ],
+      "bangun": [
+        -5,
+        -4,
+        3
+      ],
+      "lemah": [
+        -4,
+        -3,
+        5
+      ],
+      "susah hati": [
+        -5,
+        3
+      ],
+      "anak": [
+        -3,
+        3
+      ],
+      "sorong": [
+        -3,
+        4
+      ],
+      "tebar": [
+        -5,
+        -3,
+        3
+      ],
+      "istirahat": [
+        -2,
+        3
+      ],
+      "angkat": [
+        -5,
+        -3,
+        3
+      ],
+      "atas": [
+        -4,
+        3
+      ],
+      "suntuk": [
+        -4,
+        5
+      ],
+      "kunyah": [
+        -4,
+        3
+      ],
+      "cedera": [
+        -4,
+        5
+      ],
+      "imbas": [
+        -4,
+        3
+      ],
+      "bergas": [
+        -2,
+        5
+      ],
+      "endus": [
+        -3,
+        3
+      ],
+      "elu": [
+        -2,
+        3
+      ],
+      "otot": [
+        -4,
+        4
+      ],
+      "cengkau": [
+        -4,
+        3
+      ],
+      "tanya tanya": [
+        -3,
+        4
+      ],
+      "moral": [
+        -4,
+        4
+      ],
+      "sukat": [
+        -5,
+        3
+      ],
+      "iba": [
+        -5,
+        4
+      ],
+      "kicau": [
+        -4,
+        3
+      ],
+      "primitif": [
+        -4,
+        3
+      ],
+      "halang": [
+        -5,
+        -4,
+        -3,
+        3
+      ],
+      "duka": [
+        -5,
+        -4,
+        4
+      ],
+      "ampas kopi": [
+        -2,
+        3
+      ],
+      "gentas": [
+        -2,
+        3
+      ],
+      "rela": [
+        -3,
+        -2,
+        5
+      ],
+      "lebih lebih": [
+        -4,
+        4
+      ],
+      "komplot": [
+        -4,
+        4
+      ],
+      "nista": [
+        -5,
+        -4,
+        4
+      ],
+      "penat": [
+        -4,
+        -2,
+        4
+      ],
+      "aneh": [
+        -4,
+        4
+      ],
+      "ganjar": [
+        -5,
+        -3,
+        3,
+        5
+      ],
+      "manjur": [
+        -1,
+        4
+      ],
+      "tip": [
+        -3,
+        4
+      ],
+      "santun": [
+        -2,
+        3,
+        4
+      ],
+      "panas": [
+        -4,
+        -3,
+        4
+      ],
+      "kepleset": [
+        -4,
+        3
+      ],
+      "himpun": [
+        -4,
+        -3,
+        3
+      ],
+      "jahil": [
+        -4,
+        -3,
+        4
+      ],
+      "gamat": [
+        -5,
+        4
+      ],
+      "gerecok": [
+        -4,
+        4
+      ],
+      "lepas": [
+        -5,
+        -3,
+        -2,
+        3
+      ],
+      "rusak": [
+        -4,
+        3
+      ],
+      "simpuh": [
+        -3,
+        3
+      ],
+      "sambat": [
+        -3,
+        4,
+        5
+      ],
+      "hilang": [
+        -4,
+        -3,
+        3
+      ],
+      "bandung": [
+        -1,
+        3
+      ],
+      "gubris": [
+        -2,
+        3
+      ],
+      "bungkus": [
+        -3,
+        4
+      ],
+      "ikut": [
+        -3,
+        3,
+        4
+      ],
+      "kumpul": [
+        -3,
+        3
+      ],
+      "gampang": [
+        -3,
+        4
+      ],
+      "ganduh": [
+        -3,
+        3
+      ],
+      "jajah": [
+        -5,
+        3
+      ],
+      "mau": [
+        -3,
+        -1,
+        5
+      ],
+      "drastis": [
+        -4,
+        4
+      ],
+      "suci": [
+        -1,
+        4
+      ],
+      "ada": [
+        -3,
+        4
+      ],
+      "ribut": [
+        -5,
+        -4,
+        4
+      ],
+      "waduh": [
+        -3,
+        3
+      ],
+      "cuti": [
+        -2,
+        3
+      ],
+      "kasihan": [
+        -3,
+        4
+      ],
+      "alas": [
+        -4,
+        4
+      ],
+      "tenang": [
+        -4,
+        -1,
+        4,
+        5
+      ],
+      "trauma": [
+        -5,
+        4
+      ],
+      "biang keladi": [
+        -4,
+        3
+      ],
+      "libat": [
+        -3,
+        3
+      ],
+      "bukti": [
+        -4,
+        -3,
+        3
+      ],
+      "ajal": [
+        -4,
+        3
+      ],
+      "prediksi": [
+        -1,
+        3
+      ],
+      "recok": [
+        -4,
+        -3,
+        4
+      ],
+      "bisa": [
+        -5,
+        4
+      ],
+      "besar": [
+        -2,
+        4
+      ],
+      "sumpah": [
+        -5,
+        -3,
+        3
+      ],
+      "timbal": [
+        -3,
+        -2,
+        4
+      ],
+      "baca": [
+        -1,
+        3,
+        4
+      ],
+      "data": [
+        -3,
+        3
+      ],
+      "beber": [
+        -4,
+        -2,
+        3
+      ],
+      "lugu": [
+        -2,
+        4
+      ],
+      "tuntun": [
+        -3,
+        -2,
+        3
+      ],
+      "batas waktu": [
+        -3,
+        3
+      ],
+      "kesal": [
+        -5,
+        4
+      ],
+      "rahasia": [
+        -2,
+        3
+      ],
+      "tangkal": [
+        -4,
+        4
+      ],
+      "tekan mental": [
+        -4,
+        4
+      ],
+      "lebur": [
+        -5,
+        -3,
+        3
+      ],
+      "bekas": [
+        -3,
+        4
+      ],
+      "keri": [
+        -4,
+        4
+      ],
+      "kecam": [
+        -5,
+        3
+      ],
+      "rupa": [
+        -3,
+        3,
+        4
+      ],
+      "konspirasi": [
+        -4,
+        4
+      ],
+      "susuk": [
+        -4,
+        3
+      ],
+      "ungkap": [
+        -4,
+        -3,
+        3
+      ],
+      "lesap": [
+        -3,
+        3
+      ],
+      "heran": [
+        -3,
+        3,
+        4
+      ],
+      "jamin": [
+        -5,
+        5
+      ],
+      "statis": [
+        -3,
+        4
+      ],
+      "comel": [
+        -1,
+        4
+      ],
+      "licin": [
+        -2,
+        4
+      ],
+      "sinar": [
+        -3,
+        4
+      ],
+      "atraktif": [
+        -2,
+        4
+      ],
+      "genit": [
+        -3,
+        5
+      ],
+      "letih": [
+        -3,
+        4
+      ],
+      "kata": [
+        -4,
+        -1,
+        3
+      ],
+      "warna": [
+        -3,
+        4
+      ],
+      "kaget": [
+        -3,
+        3
+      ],
+      "titip api": [
+        -1,
+        3
+      ],
+      "tajam": [
+        -2,
+        3,
+        4
+      ],
+      "kecil": [
+        -3,
+        4
+      ],
+      "alami": [
+        -3,
+        3
+      ],
+      "serapah": [
+        -4,
+        4
+      ],
+      "serobot": [
+        -5,
+        -3,
+        3
+      ],
+      "rekan": [
+        -2,
+        4
+      ],
+      "kelih": [
+        -4,
+        -3,
+        4
+      ],
+      "akuan": [
+        -3,
+        3
+      ],
+      "pinggul": [
+        -3,
+        4
+      ],
+      "gali": [
+        -4,
+        -3,
+        4
+      ],
+      "pokok": [
+        -3,
+        -2,
+        3
+      ],
+      "tumpuk": [
+        -4,
+        -3,
+        4
+      ],
+      "pantat": [
+        -3,
+        3
+      ],
+      "gabung": [
+        -5,
+        -4,
+        -3,
+        3
+      ],
+      "kroni": [
+        -3,
+        4
+      ],
+      "sangka": [
+        -3,
+        3
+      ],
+      "derai": [
+        -3,
+        3
+      ],
+      "majenun": [
+        -2,
+        3
+      ],
+      "berahi": [
+        -5,
+        5
+      ],
+      "adab": [
+        -3,
+        3
+      ],
+      "setia": [
+        -4,
+        3
+      ],
+      "muka": [
+        -3,
+        5
+      ],
+      "gagah": [
+        -1,
+        4,
+        5
+      ],
+      "binasa": [
+        -5,
+        3
+      ],
+      "radikal": [
+        -4,
+        3
+      ],
+      "pelit": [
+        -5,
+        4
+      ],
+      "abu": [
+        -2,
+        3
+      ],
+      "semayam": [
+        -3,
+        4
+      ],
+      "idam": [
+        -2,
+        3
+      ],
+      "acau": [
+        -4,
+        4
+      ],
+      "asa": [
+        -2,
+        3
+      ],
+      "enak": [
+        -4,
+        4,
+        5
+      ],
+      "hormat": [
+        -3,
+        5
+      ],
+      "kena": [
+        -3,
+        4
+      ],
+      "golong": [
+        -3,
+        4
+      ],
+      "cukup": [
+        -5,
+        -3,
+        4
+      ],
+      "astaga": [
+        -4,
+        3
+      ],
+      "sangkut paut": [
+        -4,
+        3
+      ],
+      "pusing": [
+        -4,
+        4
+      ],
+      "cahaya": [
+        -3,
+        4
+      ],
+      "sepele": [
+        -4,
+        4
+      ],
+      "lendeh": [
+        -3,
+        3
+      ],
+      "asuh": [
+        -2,
+        3
+      ],
+      "pendam": [
+        -5,
+        4
+      ],
+      "tebak": [
+        -2,
+        3
+      ],
+      "dendam berahi": [
+        -4,
+        5
+      ],
+      "elegan": [
+        -1,
+        4
+      ],
+      "ganggu": [
+        -4,
+        4
+      ],
+      "isbat": [
+        -3,
+        3
+      ],
+      "sengal sengal": [
+        -4,
+        3
+      ],
+      "tumbuk": [
+        -4,
+        -3,
+        4
+      ],
+      "mesra": [
+        -3,
+        4
+      ],
+      "bersitegang": [
+        -4,
+        4
+      ],
+      "intrik": [
+        -3,
+        4
+      ],
+      "papar": [
+        -3,
+        3
+      ],
+      "ria": [
+        -4,
+        -3,
+        3,
+        4
+      ],
+      "lebai": [
+        -3,
+        4
+      ],
+      "seringai": [
+        -4,
+        4
+      ],
+      "batas": [
+        -3,
+        3
+      ],
+      "terka": [
+        -1,
+        3
+      ],
+      "rukun": [
+        -3,
+        3
+      ],
+      "sayap": [
+        -4,
+        4
+      ],
+      "jalan": [
+        -4,
+        3
+      ],
+      "dalang": [
+        -3,
+        3
+      ],
+      "sandar": [
+        -4,
+        3,
+        4
+      ],
+      "cokol": [
+        -4,
+        3,
+        4
+      ],
+      "biadab": [
+        -5,
+        3
+      ],
+      "debat": [
+        -5,
+        -3,
+        3
+      ],
+      "korek": [
+        -4,
+        4
+      ],
+      "ugal ugalan": [
+        -2,
+        3
+      ],
+      "centil": [
+        -3,
+        5
+      ],
+      "pilin": [
+        -5,
+        3
+      ],
+      "andal": [
+        -1,
+        5
+      ],
+      "benci": [
+        -5,
+        4
+      ],
+      "desa": [
+        -3,
+        4
+      ],
+      "runcing": [
+        -4,
+        4
+      ],
+      "peluk": [
+        -3,
+        -1,
+        4
+      ],
+      "liput": [
+        -3,
+        3
+      ],
+      "singkap": [
+        -4,
+        -3,
+        3
+      ],
+      "sangga": [
+        -3,
+        4
+      ],
+      "ricuh": [
+        -4,
+        3
+      ],
+      "lembek": [
+        -4,
+        5
+      ],
+      "sukar": [
+        -4,
+        4
+      ],
+      "pilih": [
+        -2,
+        5
+      ],
+      "energik": [
+        -1,
+        5
+      ],
+      "cemerlang": [
+        -1,
+        4
+      ],
+      "linu": [
+        -4,
+        4
+      ],
+      "kemas": [
+        -2,
+        3
+      ],
+      "dengung": [
+        -4,
+        -3,
+        3
+      ],
+      "alangkah": [
+        -2,
+        4
+      ],
+      "tolak": [
+        -4,
+        -3,
+        -2,
+        4
+      ],
+      "kismat": [
+        -2,
+        4
+      ],
+      "buka mata": [
+        -3,
+        4
+      ],
+      "akhlak": [
+        -4,
+        4
+      ],
+      "doktrin": [
+        -3,
+        3
+      ],
+      "sibuk": [
+        -3,
+        -2,
+        4
+      ],
+      "keluar": [
+        -3,
+        3
+      ],
+      "ragam": [
+        -4,
+        4
+      ],
+      "junjung": [
+        -2,
+        4
+      ],
+      "ucap": [
+        -2,
+        3
+      ],
+      "tunggak": [
+        -4,
+        3
+      ],
+      "daulat": [
+        -5,
+        -3,
+        4
+      ],
+      "mula": [
+        -4,
+        -3,
+        3
+      ],
+      "kucur": [
+        -3,
+        4
+      ],
+      "api": [
+        -4,
+        -2,
+        4
+      ],
+      "caplok": [
+        -3,
+        3
+      ],
+      "gangsar": [
+        -3,
+        4
+      ],
+      "dakwa": [
+        -4,
+        3
+      ],
+      "bakti": [
+        -3,
+        4
+      ],
+      "banjir": [
+        -4,
+        -3,
+        4
+      ],
+      "cerna": [
+        -5,
+        3
+      ],
+      "bareng": [
+        -3,
+        3
+      ],
+      "lontar": [
+        -3,
+        3
+      ],
+      "abai": [
+        -3,
+        -2,
+        4
+      ],
+      "darah": [
+        -1,
+        4
+      ],
+      "kias": [
+        -4,
+        4
+      ],
+      "perang": [
+        -4,
+        -3,
+        3
+      ],
+      "daya pikir": [
+        -2,
+        3
+      ],
+      "lintang": [
+        -4,
+        3
+      ],
+      "telinga merah": [
+        -3,
+        4
+      ],
+      "enteng": [
+        -2,
+        4
+      ],
+      "daya": [
+        -4,
+        3
+      ],
+      "takar": [
+        -5,
+        3
+      ],
+      "babar": [
+        -2,
+        -1,
+        3
+      ],
+      "sembah": [
+        -2,
+        4
+      ],
+      "cat": [
+        -3,
+        4
+      ],
+      "mati": [
+        -5,
+        4
+      ],
+      "pegang": [
+        -4,
+        -2,
+        4
+      ],
+      "final": [
+        -2,
+        3
+      ],
+      "tertib": [
+        -2,
+        3,
+        4
+      ],
+      "seloroh": [
+        -4,
+        3
+      ],
+      "dobrak": [
+        -4,
+        3
+      ],
+      "bidas": [
+        -5,
+        3
+      ],
+      "leceh": [
+        -5,
+        4
+      ],
+      "lolos": [
+        -4,
+        3
+      ],
+      "ceria": [
+        -1,
+        4
+      ],
+      "absurd": [
+        -2,
+        3
+      ],
+      "susah": [
+        -5,
+        -3,
+        4
+      ],
+      "bayan": [
+        -4,
+        3
+      ],
+      "dingin": [
+        -3,
+        -2,
+        4
+      ],
+      "paut": [
+        -4,
+        3
+      ],
+      "percuma": [
+        -4,
+        4
+      ],
+      "gemar": [
+        -1,
+        5
+      ],
+      "sput": [
+        -2,
+        4
+      ],
+      "tanduk": [
+        -2,
+        3
+      ],
+      "anjung": [
+        -3,
+        4
+      ],
+      "antara": [
+        -4,
+        -3,
+        4
+      ],
+      "seluk": [
+        -3,
+        3
+      ],
+      "hiruk pikuk": [
+        -3,
+        4
+      ],
+      "sehat": [
+        -1,
+        4
+      ],
+      "oles": [
+        -4,
+        4
+      ],
+      "kandung": [
+        -3,
+        5
+      ],
+      "memang": [
+        -3,
+        -2,
+        -1,
+        4
+      ],
+      "luluh": [
+        -3,
+        5
+      ],
+      "cemas": [
+        -4,
+        -3,
+        4
+      ],
+      "tegang": [
+        -4,
+        4
+      ],
+      "mustahil": [
+        -2,
+        3
+      ],
+      "tangkap": [
+        -3,
+        3
+      ],
+      "ambil": [
+        -5,
+        3
+      ],
+      "bedah": [
+        -3,
+        3
+      ],
+      "agam": [
+        -3,
+        5
+      ],
+      "emosi": [
+        -4,
+        3
+      ],
+      "benak kepala": [
+        -3,
+        3
+      ],
+      "jarak": [
+        -4,
+        -3,
+        3
+      ],
+      "hantu": [
+        -4,
+        3
+      ],
+      "nilai": [
+        -4,
+        5
+      ],
+      "otak": [
+        -3,
+        -2,
+        3
+      ],
+      "daif": [
+        -4,
+        -3,
+        4
+      ],
+      "candu": [
+        -3,
+        3
+      ],
+      "kapah kapah": [
+        -2,
+        3
+      ],
+      "apit": [
+        -4,
+        -3,
+        4
+      ],
+      "belenggu": [
+        -3,
+        3
+      ],
+      "ganjil": [
+        -4,
+        4
+      ],
+      "usai": [
+        -2,
+        3
+      ],
+      "merah": [
+        -3,
+        4
+      ],
+      "asri": [
+        -3,
+        4
+      ],
+      "sekongkol": [
+        -4,
+        -3,
+        4
+      ],
+      "maksud": [
+        -1,
+        3
+      ],
+      "mujarab": [
+        -1,
+        4
+      ],
+      "tamat": [
+        -4,
+        3
+      ],
+      "lepek": [
+        -4,
+        3
+      ],
+      "dedengkot": [
+        -2,
+        3
+      ],
+      "konco": [
+        -3,
+        4
+      ],
+      "lelah": [
+        -3,
+        4
+      ],
+      "bentrok": [
+        -5,
+        5
+      ],
+      "bijih": [
+        -3,
+        3
+      ],
+      "lari": [
+        -5,
+        -2,
+        3
+      ]
+    },
+    "kunci_dengan_bobot_sepolaritas_berbeda": 342,
+    "positif_digunakan": 1568,
+    "negatif_digunakan": 3927
+  },
+  "jumlah_per_peran": {
+    "latih_label_inset": 1986,
+    "holdout_tanpa_pakar": 505,
+    "pembanding_pakar_development": 238,
+    "uji_pakar_holdout": 51
+  },
+  "distribusi_label_inset": {
+    "negatif": 1048,
+    "netral": 877,
+    "positif": 855
+  },
+  "distribusi_latih_inset": {
+    "negatif": 708,
+    "netral": 683,
+    "positif": 595
+  },
+  "pencocokan_pakar": {
+    "stage3_rows": 2780,
+    "expert_meta": {
+      "expert_rows_raw": 300,
+      "expert_rows_valid": 300,
+      "expert_rows_invalid_or_blank": 0,
+      "invalid_label_count": 0,
+      "expert_review_id_available": false,
+      "expert_number_column": "No",
+      "expert_text_column": "Ulasan Asli",
+      "expert_label_column": "Label"
+    },
+    "stage3_review_id_available": true,
+    "stage3_review_id_column": "reviewId",
+    "stage3_text_column": "content",
+    "stage3_inset_column": "sentiment_label_inset",
+    "matching": {
+      "matched_review_id": 0,
+      "matched_content_unique": 289,
+      "unmatched": 11,
+      "ambiguous_content": 0,
+      "expert_duplicate_review_id": 0,
+      "label_same": 151,
+      "label_changed": 138
+    },
+    "final_label_counts": {
+      "Negatif": 978,
+      "Positif": 924,
+      "Netral": 878
+    },
+    "validation_status_counts": {
+      "Tidak tervalidasi": 2491,
+      "Tervalidasi pakar": 289
+    },
+    "methodological_note": "Jika form pakar tidak memiliki Review ID, pencocokan dilakukan dengan exact normalized Ulasan Asli. Tidak ada positional matching."
+  },
+  "cv_label_otomatis": {
+    "macro_f1_mean": 0.8524210720807037,
+    "fold_scores": [
+      0.8626289002881324,
+      0.8433063342850211,
+      0.8458307265966324,
+      0.82675453201769,
+      0.8835848672160425
+    ]
+  },
+  "label_pakar_dipakai_untuk_fit_atau_seleksi": false,
+  "riwayat_pakar": "Development pernah digunakan untuk audit kamus Wayground. Holdout pernah digunakan dalam evaluasi historis model lama.",
+  "artifact_sha256": {
+    "audit_pencocokan_pakar.csv": "ac1035e713e7662b82fc72daa86175b56139e857e88bd6a4cdfdafe75948c5fc",
+    "development_pakar_evaluasi.json": "44b07fe61ad10a10c1edfe53a957e580e1e2dbd1689159c87c2a21125ef4888d",
+    "development_pakar_prediksi.csv": "39babac0f10929d1d1640ede8fa1b1d4f3a962bd82bdcad6873597d3d2743df4",
+    "inset_negative_normalized.tsv": "ceb5069f43bb08cf713d75a70f4d1188474dceb5c60e7e4f300c44bf22bae825",
+    "inset_positive_normalized.tsv": "03d5a8a7475a18b3e613619e3f8a670dbd7d5b2595509b5dffd330166cb7ebad",
+    "inset_svm.joblib": "d1aa14424e19936f2200109e7abb7ba2aa503cb0f6f88e7e5d106ea9c1736c7e",
+    "label_inset_dan_pakar.csv": "475cfc22321bf381047d483e21fbb3345a1dafe2f77c32d1500247f891758995"
+  }
+}

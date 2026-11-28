@@ -1,0 +1,4 @@
+﻿source_row,reviewId,content,appVersion,processed_text,preprocessing_version,processed_clauses,status,reason,matched_source_row,matched_reviewId
+2,002,bagus,8.20,bagus,skripsi-v3,"[[""bagus""]]",DROP_DUPLICATE_PROCESSED_TEXT,Teks sama dengan baris sebelumnya setelah preprocessing,1,001
+3,003,123,8.20,,skripsi-v3,[],DROP_EMPTY_AFTER_PREPROCESSING,Teks hasil preprocessing kosong,,
+4,004,,8.20,,skripsi-v3,[],DROP_EMPTY_AFTER_PREPROCESSING,Teks hasil preprocessing kosong,,

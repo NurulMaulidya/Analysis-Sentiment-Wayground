@@ -1,0 +1,161 @@
+{
+  "status": "FINAL",
+  "created_at": "2026-10-16T16:34:29.589198",
+  "config_source": "shared.final_config.py",
+  "configuration": {
+    "dataset": {
+      "path": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+      "text_column": "processed_text",
+      "label_column": "sentiment_label_final"
+    },
+    "split": {
+      "train_size": 0.8,
+      "test_size": 0.2,
+      "random_state": 42,
+      "stratify": true,
+      "cv_folds": 5
+    },
+    "labeling": {
+      "method": "InSetLexicon",
+      "neutral_threshold": 0.0,
+      "classes": [
+        "Positif",
+        "Netral",
+        "Negatif"
+      ]
+    },
+    "model": {
+      "tfidf": {
+        "max_features": 3000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "sublinear_tf": true,
+        "min_df": 1,
+        "max_df": 0.9
+      },
+      "svm": {
+        "kernel": "linear",
+        "C": 10.0,
+        "gamma": "scale",
+        "class_weight": "none"
+      },
+      "multiclass": {
+        "strategy": "ovo"
+      },
+      "imbalance": {
+        "method": "none"
+      }
+    },
+    "evaluation": {
+      "average": "macro",
+      "selection_metric": "f1_macro",
+      "selection_rule": "CV Macro F1 descending, then lower CV standard deviation",
+      "holdout_test_used_for_selection": false
+    },
+    "artifacts": {
+      "best_config": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\best_config.json",
+      "experiment_results": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_results.json",
+      "model": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\svm_model_latest.joblib",
+      "vectorizer": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\vectorizer_latest.joblib"
+    }
+  },
+  "artifacts": {
+    "pipeline": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\final_pipeline.joblib",
+    "model": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\svm_model_latest.joblib",
+    "vectorizer": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\models\\vectorizer_latest.joblib"
+  },
+  "evaluation": {
+    "cross_validation": {
+      "accuracy_mean": 0.9034747255725708,
+      "accuracy_std": 0.01720078286065474,
+      "precision_macro_mean": 0.8440894339964432,
+      "precision_macro_std": 0.02258679641565525,
+      "recall_macro_mean": 0.8511679475495265,
+      "recall_macro_std": 0.023204660826261103,
+      "f1_macro_mean": 0.8462007311456677,
+      "f1_macro_std": 0.022820683074799935,
+      "fold_f1_macro": [
+        0.8432495141761125,
+        0.8898016882749706,
+        0.8374688858209337,
+        0.8228748438042501,
+        0.8376087236520714
+      ]
+    },
+    "holdout_test": {
+      "accuracy": 0.8964346349745331,
+      "precision_macro": 0.8289555972482802,
+      "recall_macro": 0.8299644277045406,
+      "f1_macro": 0.8285540861299362,
+      "classification_report": {
+        "Positif": {
+          "precision": 0.9560975609756097,
+          "recall": 0.9491525423728814,
+          "f1-score": 0.9526123936816525,
+          "support": 413.0
+        },
+        "Netral": {
+          "precision": 0.7307692307692307,
+          "recall": 0.8,
+          "f1-score": 0.7638190954773869,
+          "support": 95.0
+        },
+        "Negatif": {
+          "precision": 0.8,
+          "recall": 0.7407407407407407,
+          "f1-score": 0.7692307692307693,
+          "support": 81.0
+        },
+        "accuracy": 0.8964346349745331,
+        "macro avg": {
+          "precision": 0.8289555972482802,
+          "recall": 0.8299644277045406,
+          "f1-score": 0.8285540861299362,
+          "support": 589.0
+        },
+        "weighted avg": {
+          "precision": 0.8982875545093442,
+          "recall": 0.8964346349745331,
+          "f1-score": 0.8969429965510468,
+          "support": 589.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          392,
+          14,
+          7
+        ],
+        [
+          11,
+          76,
+          8
+        ],
+        [
+          7,
+          14,
+          60
+        ]
+      ],
+      "labels": [
+        "Positif",
+        "Netral",
+        "Negatif"
+      ]
+    }
+  },
+  "sanity_check": {
+    "sample_prediction": "Positif"
+  },
+  "research_rules": {
+    "configuration_locked": true,
+    "test_used_for_selection": false,
+    "tfidf_inside_cv": true,
+    "stratified_split": true,
+    "random_state": 42,
+    "multiclass": "OvO",
+    "imbalance": "class_weight=balanced"
+  }
+}

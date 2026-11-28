@@ -1,0 +1,296 @@
+{
+  "experiment": "experiment_6_ovo_ovr",
+  "version": "FINAL",
+  "timestamp": "2026-11-27T23:08:47",
+  "configuration_source": {
+    "final_config_dependency": false,
+    "tfidf_source": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_3_tfidf_results.json",
+    "svm_source": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_4_svm_results.json",
+    "imbalance_source": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_5_class_imbalance_results.json",
+    "final_config_is_locked_after_all_experiments": true
+  },
+  "dataset": {
+    "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+    "rows_total": 2772,
+    "rows_development_train": 2216,
+    "rows_holdout": 556,
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final",
+    "classes": [
+      "negatif",
+      "netral",
+      "positif"
+    ],
+    "class_distribution": {
+      "positif": 1801,
+      "netral": 543,
+      "negatif": 428
+    }
+  },
+  "methodology": {
+    "cv": "stratified_with_review_groups_when_needed",
+    "cv_folds": 5,
+    "random_state": 42,
+    "selection_metric": "mean_cv_f1_macro",
+    "selection_tiebreaker": "lower_cv_f1_macro_std",
+    "holdout_used_for_selection": false,
+    "tfidf_inside_cv_pipeline": true,
+    "imbalance_method": "random_over",
+    "scope": "Only One-vs-One vs One-vs-Rest",
+    "multiclass_base_estimator": "SVC",
+    "ovo_implementation": "OneVsOneClassifier(SVC)",
+    "ovr_implementation": "OneVsRestClassifier(SVC)"
+  },
+  "artifact_chain": {
+    "experiment_3_source": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_3_tfidf_results.json",
+    "experiment_4_source": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_4_svm_results.json",
+    "experiment_5_source": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261127_230207_498702\\artifacts\\experiment_5_class_imbalance_results.json",
+    "artifact_validation": "PASS",
+    "tfidf": {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 2.0,
+      "gamma": "scale"
+    },
+    "imbalance": {
+      "method": "random_over",
+      "cv_macro_f1_mean": 0.8551713136922853,
+      "cv_macro_f1_std": 0.012252573252595603
+    }
+  },
+  "strategies": [
+    {
+      "strategy": "ovo",
+      "cv_folds": 5,
+      "fold_results": [
+        {
+          "fold": 1,
+          "accuracy": 0.8896396396396397,
+          "precision_macro": 0.8476052285077263,
+          "recall_macro": 0.8560702287745016,
+          "f1_macro": 0.8515692376988343,
+          "f1_weighted": 0.8894932193766607
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.8939051918735892,
+          "precision_macro": 0.8483857460509977,
+          "recall_macro": 0.8446594780182936,
+          "f1_macro": 0.8464841108857337,
+          "f1_weighted": 0.893464255788717
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.8893905191873589,
+          "precision_macro": 0.8444116149768918,
+          "recall_macro": 0.8464803545939449,
+          "f1_macro": 0.8451762476245938,
+          "f1_weighted": 0.8886962882343337
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.8984198645598194,
+          "precision_macro": 0.8715644591169801,
+          "recall_macro": 0.8543169183382164,
+          "f1_macro": 0.8626034984222469,
+          "f1_weighted": 0.8977432852144461
+        },
+        {
+          "fold": 5,
+          "accuracy": 0.8939051918735892,
+          "precision_macro": 0.8692044755874543,
+          "recall_macro": 0.8637686875516492,
+          "f1_macro": 0.8656640691376035,
+          "f1_weighted": 0.8950726817586037
+        }
+      ],
+      "mean_accuracy": 0.8930520814267993,
+      "std_accuracy": 0.00371888718624362,
+      "mean_precision_macro": 0.85623430484801,
+      "mean_recall_macro": 0.8530591334553211,
+      "mean_f1_macro": 0.8542994327538025,
+      "std_f1_macro": 0.00935251563221567,
+      "mean_f1_weighted": 0.8928939460745522,
+      "oof_confusion_matrix": [
+        [
+          296,
+          31,
+          14
+        ],
+        [
+          35,
+          325,
+          74
+        ],
+        [
+          8,
+          75,
+          1358
+        ]
+      ],
+      "oof_classification_report": {
+        "negatif": {
+          "precision": 0.8731563421828908,
+          "recall": 0.8680351906158358,
+          "f1-score": 0.8705882352941177,
+          "support": 341.0
+        },
+        "netral": {
+          "precision": 0.7540603248259861,
+          "recall": 0.7488479262672811,
+          "f1-score": 0.7514450867052023,
+          "support": 434.0
+        },
+        "positif": {
+          "precision": 0.9391424619640387,
+          "recall": 0.9424011103400416,
+          "f1-score": 0.9407689643228264,
+          "support": 1441.0
+        },
+        "accuracy": 0.8930505415162455,
+        "macro avg": {
+          "precision": 0.8554530429909718,
+          "recall": 0.8530947424077194,
+          "f1-score": 0.8542674287740488,
+          "support": 2216.0
+        },
+        "weighted avg": {
+          "precision": 0.8927404247964907,
+          "recall": 0.8930505415162455,
+          "f1-score": 0.8928907190679353,
+          "support": 2216.0
+        }
+      }
+    },
+    {
+      "strategy": "ovr",
+      "cv_folds": 5,
+      "fold_results": [
+        {
+          "fold": 1,
+          "accuracy": 0.8896396396396397,
+          "precision_macro": 0.8495006867876898,
+          "recall_macro": 0.8560702287745016,
+          "f1_macro": 0.8524765407428894,
+          "f1_weighted": 0.889288635655993
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.8893905191873589,
+          "precision_macro": 0.8391194834681425,
+          "recall_macro": 0.8416820900726911,
+          "f1_macro": 0.8399518259311626,
+          "f1_weighted": 0.8886397365988365
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.891647855530474,
+          "precision_macro": 0.8530983107076553,
+          "recall_macro": 0.8513823153782587,
+          "f1_macro": 0.851781343245167,
+          "f1_weighted": 0.8904930305345944
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.8939051918735892,
+          "precision_macro": 0.877710843373494,
+          "recall_macro": 0.8418389865524754,
+          "f1_macro": 0.858360010670935,
+          "f1_weighted": 0.8925895414599249
+        },
+        {
+          "fold": 5,
+          "accuracy": 0.8984198645598194,
+          "precision_macro": 0.8679098679098679,
+          "recall_macro": 0.8687575125835775,
+          "f1_macro": 0.868132032941038,
+          "f1_weighted": 0.8989725632889963
+        }
+      ],
+      "mean_accuracy": 0.8926006141581763,
+      "std_accuracy": 0.0037264402274934795,
+      "mean_precision_macro": 0.8574678384493699,
+      "mean_recall_macro": 0.8519462266723009,
+      "mean_f1_macro": 0.8541403507062384,
+      "std_f1_macro": 0.010286157167107422,
+      "mean_f1_weighted": 0.891996701507669,
+      "oof_confusion_matrix": [
+        [
+          297,
+          27,
+          17
+        ],
+        [
+          34,
+          322,
+          78
+        ],
+        [
+          11,
+          71,
+          1359
+        ]
+      ],
+      "oof_classification_report": {
+        "negatif": {
+          "precision": 0.868421052631579,
+          "recall": 0.8709677419354839,
+          "f1-score": 0.8696925329428989,
+          "support": 341.0
+        },
+        "netral": {
+          "precision": 0.7666666666666667,
+          "recall": 0.7419354838709677,
+          "f1-score": 0.7540983606557377,
+          "support": 434.0
+        },
+        "positif": {
+          "precision": 0.9346629986244842,
+          "recall": 0.9430950728660652,
+          "f1-score": 0.938860103626943,
+          "support": 1441.0
+        },
+        "accuracy": 0.8925992779783394,
+        "macro avg": {
+          "precision": 0.85658357264091,
+          "recall": 0.8519994328908389,
+          "f1-score": 0.8542169990751932,
+          "support": 2216.0
+        },
+        "weighted avg": {
+          "precision": 0.8915678218856423,
+          "recall": 0.8925992779783394,
+          "f1-score": 0.8920312507150467,
+          "support": 2216.0
+        }
+      }
+    }
+  ],
+  "winner_by_cv_f1_macro": "ovo",
+  "locked_multiclass": {
+    "strategy": "ovo",
+    "mean_f1_macro": 0.8542994327538025,
+    "std_f1_macro": 0.00935251563221567
+  },
+  "holdout_note": "CV digunakan untuk memilih strategi multiclass. Holdout tetap tidak disentuh dan wajib digunakan satu kali pada evaluasi final setelah seluruh konfigurasi terkunci.",
+  "input_identity": {
+    "dataset_sha256": "630cdfedd3445270977ff87e430a8c507537a22588f77fba2fb80f76d7c75353",
+    "labeling_signature": "20d4408077b6af4d358868ff58072dca70370e44f168d1bae37a54c7449ed40e",
+    "development_sha256": "f387816105d317f355c7988e14ee9da7a2c383231529ad54600884c5bb161c3c",
+    "holdout_sha256": "ab23e2752938416825a2b12a8705d09e4e3358cf26b933173bfea6635dc66339",
+    "dataset_rows": 2772,
+    "development_rows": 2216,
+    "holdout_rows": 556,
+    "random_state": 42,
+    "cv_folds": 5
+  }
+}

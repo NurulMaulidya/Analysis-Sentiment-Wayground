@@ -1,0 +1,516 @@
+word	weight
+absurd	-1
+abysmal	-1
+acau	-1
+akses masalah	-1.5
+akses putus	-1.5
+akses terlalu lambat	-2
+akses tolak	-1.5
+akun blokir	-1.5
+akun hilang	-1.5
+akun kunci	-1.5
+akun masalah	-1.5
+akun nonaktif	-1.5
+amburadul	-1
+ampas	-2
+aneh	-1
+angkuh	-1
+annoying	-1
+aplikasi beku	-1.5
+aplikasi berat	-3
+aplikasi buat kesal	-1.5
+aplikasi error	-2
+aplikasi gagal buka	-2
+aplikasi gagal muat	-3
+aplikasi hang	-1.5
+aplikasi henti sendiri	-1.5
+aplikasi jelek	-3
+aplikasi lambat	-3
+aplikasi masalah	-1.5
+aplikasi mati	-1.5
+aplikasi mati sendiri	-1.5
+aplikasi nge bug	-2
+aplikasi putus koneksi	-1.5
+aplikasi rusak total	-2
+aplikasi sering error	-3
+aplikasi sering keluar	-1.5
+aplikasi terlalu berat	-1.5
+aplikasi tidak_kompatibel	-1.5
+aplikasi tidak_respons	-2
+aplikasi tidak_responsif	-1.5
+aplikasi tidak_stabil	-2
+asu	-1
+atrocious	-1
+awful	-2
+bad	-2
+bahasa bingung	-2
+bahasa sulit paham	-2
+banyak bug	-3
+banyak iklan	-3
+baterai cepat habis	-1.5
+bayar gagal	-2
+bayar tahan	-1.5
+bayar tolak	-1.5
+beli gagal	-2
+bengkalai	-1
+beranta	-1
+berat banget	-3
+berat banget aplikasi	-1
+berat ponsel	-1.5
+biaya terlalu mahal	-1.5
+bingung	-2
+bobrok	-1
+bodoh	-1
+bohong	-1
+boring	-2
+boros baterai	-1.5
+boros data	-1.5
+boros kuota	-1.5
+bosan	-2
+bosen	-2
+broken	-1
+buat bingung	-2
+buat capek	-1.5
+buat frustasi	-1.5
+buat jengkel	-2
+buat kesel	-2
+buat lambat	-2
+buat pusing	-2
+buat repot	-2
+buat rusak	-2
+buat sulit	-2
+bug	-2
+bug parah	-3
+bug terus	-3
+buggy	-1
+bugnya	-2
+buka lama	-3
+buka ulang gagal	-2
+buntu	-1
+burik	-2
+buruk	-2
+buruk kualitas	-2
+butut	-1
+cacat	-1
+capek	-1
+captcha ulang	-1.5
+cek terus gagal	-2
+cela	-1
+cemas	-1
+clunky	-1
+confounding	-1
+confusing	-1
+corrupt	-1
+corrupted	-1
+crappy	-1
+crash	-3
+curang	-1
+dangkal	-1
+data corrupt	-1.5
+data hapus	-1.5
+data hilang	-3
+data tidak_simpan	-1.5
+defective	-1
+degraded	-1
+delay	-2
+delayed	-1
+denda tidak_wajar	-1.5
+desain bingung	-2
+disalahin	-1
+disappoint	-1
+disappointing	-1
+disfungsi	-1
+disgusting	-1
+diskriminasi	-1
+dismal	-1
+disruptive	-1
+downgraded	-1
+download error	-2
+download gagal	-2
+dreadful	-1
+dysfunctional	-1
+egois	-1
+error	-2
+error mulu	-3
+error terus	-3
+excessive	-1
+exhausting	-1
+failed	-1
+failing	-1
+fatal	-1
+faulty	-1
+file corrupt	-1.5
+file hilang	-1.5
+file tidak_baca	-1.5
+file tidak_simpan	-1.5
+fitur hilang	-1.5
+fitur kunci	-1.5
+fitur tidak_dapat akses	-1.5
+fitur tidak_fungsi	-1.5
+flimsy	-1
+font terlalu kecil	-1.5
+force close	-3
+frozen	-1
+frustrasi	-1
+frustrating	-1
+gagal	-2
+gagal daftar	-2
+gagal login	-3
+gagal masuk	-3
+gagal muat	-3
+gaje	-2
+gajelas	-2
+gambar buram	-1.5
+gambar tidak_muncul	-2
+ganggu	-2
+ganggu akses	-2
+ganggu koneksi	-2
+ganggu sistem	-2
+ganggu teknis	-2
+ganggu ulang	-2
+gelisah	-1
+glitch	-1
+glitchy	-1
+halted	-1
+hambat	-1
+hancur	-1
+hang	-1
+harga terlalu mahal	-1.5
+harga tidak_masuk_akal	-1.5
+harmful	-1
+harus diperbaiki	-1
+hasil hilang	-1.5
+hasil tidak_akurat	-2
+hasil tidak_muncul	-2
+hasil tidak_simpan	-1.5
+hina	-1
+horrible	-1
+horrid	-1
+iklan ganggu	-3
+iklan lebih	-1.5
+iklan muncul terus	-1.5
+iklan terlalu banyak	-1.5
+iklan terus	-3
+iklan tidak_bisa tutup	-2
+ilang	-1
+ilegal	-1
+incompatible	-1
+inconsistent	-1
+inconvenient	-1
+inefficient	-1
+inkompatibel	-1
+input tidak_baca	-1.5
+invalid	-2
+irritating	-1
+jadul	-1
+jawab benar anggap salah	-3
+jawab hilang	-3
+jawab tidak_catat	-1.5
+jawab tidak_kirim	-1.5
+jawab tidak_simpan	-1.5
+jawab ubah sendiri	-1.5
+jebak	-1
+jebol	-1
+jelek	-2
+jelek banget	-3
+jemu	-1
+jengkel	-2
+jlek	-2
+jorok	-1
+kacau	-1
+kadaluarsa	-1
+kaku	-1
+kalut	-1
+kapok	-1
+kasar	-1
+kecewa	-2
+kecewa parah	-3
+keliru	-1
+keluar sendiri	-3
+keluar terus	-3
+keluar tiba tiba	-3
+kendala	-2
+kesal	-1
+kesel	-2
+kode kadaluarsa	-1.5
+kode masalah	-1.5
+kode tidak_baca	-1.5
+kode tidak_cocok	-2
+kode tidak_kirim	-1.5
+kode tidak_muncul	-2
+kode tidak_terima	-1.5
+kode tidak_valid	-1.5
+kode verifikasi salah	-1.5
+koneksi putus	-3
+konten buruk	-2
+konten keliru	-1.5
+konten tidak_akurat	-2
+konten tidak_relevan	-1.5
+konten tidak_sesuai	-2
+kualitas buruk	-2
+kuota boros	-3
+kurang_jelas	-1
+kurang_puas	-1
+lag	-2
+lag banget	-3
+lag kali	-2
+lag parah	-3
+lag terus	-2
+lagged	-1
+laggy	-1
+lalai	-1
+lamban sekali	-1.5
+lambat	-2
+lambat banget	-3
+layan buruk	-2
+layan kecewa	-2
+layar beku	-1.5
+layar blank	-1.5
+layar hitam terus	-1.5
+layar kosong terus	-1.5
+layar tidak_respons	-2
+lemott	-2
+licik	-1
+loading lama	-3
+loading lama banget	-3
+loading muter	-1
+loading terus	-3
+login error	-2
+login gagal terus	-2
+login kecewa	-2
+login masalah	-1.5
+login putus	-1.5
+lot	-2
+lousy	-1
+lumpuh	-1
+macet	-2
+macet terus	-2
+malah hilang	-1
+malfunction	-1
+malu	-1
+mandek	-1
+marah	-1
+masalah terus	-1
+materi beranta	-1.5
+materi bingung	-2
+materi keliru	-1.5
+materi tidak_lengkap	-2
+materi tidak_relevan	-1.5
+materi tidak_sedia	-1.5
+menu hilang	-1.5
+menu susah cari	-2
+menu tidak_fungsi	-1.5
+messy	-1
+miserable	-1
+misleading	-1
+mohon diperbaiki	-2.5
+muat lama	-3
+muter mulu	-1
+naas	-1
+ngaco	-1
+ngadat	-1
+nge lag	-2
+ngelegg parah	-3
+ngelek	-2
+ngelekan	-1
+ngerusak	-1
+ngeselin	-2
+nilai gagal rekam	-2
+nilai hapus	-1.5
+nilai hilang	-3
+nilai tidak_catat	-1.5
+nilai tidak_masuk	-3
+nilai tidak_sesuai	-2
+nilai tidak_simpan	-1.5
+nilai ubah sendiri	-1.5
+notifikasi ganggu	-2
+notifikasi terlalu sering	-1.5
+nyebelin	-1
+nyesel	-2
+nyusahin	-1
+offensive	-1
+overpriced	-1
+paksa	-1
+pandu bingung	-2
+panik	-1
+patah patah	-1
+pathetic	-1
+payah	-1
+performa buruk	-2
+performa tidak_stabil	-2
+perplexing	-1
+pesimis	-1
+poin hilang	-1.5
+poin tidak_masuk	-1.5
+poin tidak_simpan	-1.5
+poor	-1
+pop up ganggu	-2
+problem	-1
+problematic	-1
+problematik	-1
+proses henti	-1.5
+proses terlalu lama	-1.5
+pulih akun gagal	-2
+pusing	-2
+ragu	-1
+rancu	-1
+rejected	-1
+repot	-2
+resah	-1
+respons lambat	-2
+ribet	-2
+ridiculous	-1
+risi	-1
+rugi	-1
+rumit	-1
+rusak	-2
+ruwet	-1
+sakit hati	-2
+salah hitung nilai	-1.5
+sampah	-2
+sandi tidak_bisa direset	-2
+scam	-1
+sebal	-2
+sebel	-1
+sedih	-1
+sembrono	-1
+sendat	-1
+sering error	-3
+server down	-3
+server masalah	-1.5
+server putus	-1.5
+server sibuk terus	-1.5
+server tidak_respons	-2
+server tidak_stabil	-2
+sesal	-1
+sesat	-1
+sia sia	-1
+sial	-1
+sinkronisasi gagal	-2
+sinkronisasi lambat	-2
+sinkronisasi masalah	-1.5
+sistem henti	-1.5
+sistem masalah	-1.5
+sistem tidak_stabil	-2
+slow	-1
+sluggish	-1
+soal hapus	-1.5
+soal hilang	-1.5
+soal keliru	-1.5
+soal terlalu sulit	-2
+soal tidak_akurat	-2
+soal tidak_lengkap	-2
+soal tidak_muncul	-2
+soal tidak_simpan	-1.5
+spam	-1
+spamming	-1
+stalled	-1
+stuck	-2
+stuck terus	-2
+suara hilang	-1.5
+suara putus putus	-1.5
+suara tidak_jelas	-2
+substandard	-1
+suka hilang	-1
+sulit	-2
+sulit baca	-2
+sulit erti	-2
+sulit guna	-2
+sulit jawab	-2
+sulit login	-3
+sulit masuk	-3
+sulit navigasi	-2
+sulit paham	-2
+sulit unduh	-2
+suram	-1
+susah	-2
+susah login	-3
+susah masuk	-3
+susah pakai	-2
+tampil bingung	-2
+tampil buram	-1.5
+tampil kacau	-1.5
+tampil tidak_rapi	-1.5
+tanya tidak_jawab	-1.5
+tedious	-1
+telat	-1
+teledor	-1
+terrible	-2
+tidak_akurat	-2
+tidak_bagus	-2
+tidak_bisa	-2
+tidak_bisa akses	-3
+tidak_bisa baca soal	-2
+tidak_bisa buat soal	-2
+tidak_bisa buka	-3
+tidak_bisa daftar	-3
+tidak_bisa download	-3
+tidak_bisa guna	-3
+tidak_bisa hubung	-2
+tidak_bisa kirim	-3
+tidak_bisa login	-3
+tidak_bisa main	-3
+tidak_bisa masuk	-3
+tidak_bisa mulai	-2
+tidak_bisa simpan	-3
+tidak_bisa unduh	-3
+tidak_dapat buka	-1.5
+tidak_dapat ganti	-1.5
+tidak_dapat ganti nama	-1.5
+tidak_dapat masuk	-3
+tidak_guna	-2
+tidak_jelas	-2
+tidak_lancar	-2
+tidak_mau buka	-3
+tidak_muncul	-2
+tidak_puas	-2
+tidak_rekomendasi	-3
+tidak_respons	-2
+tidak_sesuai	-2
+tidak_stabil	-2
+tidak_suka	-2
+tipu	-1
+tipu bayar	-1.5
+tolol	-1
+tolong benerin	-2.5
+tolong diperbaiki	-2.5
+tolong perbaiki	-2.5
+trash	-1
+trauma	-1
+troublesome	-1
+tugas hilang	-1.5
+tugas tidak_baca	-1.5
+tugas tidak_catat	-1.5
+tugas tidak_simpan	-1.5
+tutorial bingung	-2
+ui beranta	-1.5
+uji putus	-1.5
+ukur terlalu besar	-1.5
+unacceptable	-1
+unaffordable	-1
+unclear	-1
+uncomfortable	-1
+unconvincing	-1
+unduh gagal	-2
+unfair	-1
+unfinished	-1
+unggah gagal	-2
+unhelpful	-1
+unreliable	-1
+unresponsive	-1
+unstable	-1
+unsuitable	-1
+unusable	-1
+usang	-1
+useless	-2
+vague	-1
+verifikasi gagal	-2
+video macet	-2
+video tidak_putar	-1.5
+waste	-1
+wasteful	-1
+weak	-1
+weird	-1
+wifi putus terus	-1.5
+worrisome	-1
+worthless	-1

@@ -1,0 +1,33 @@
+{
+  "created_at": "2026-11-27T22:51:33.953072+07:00",
+  "app": "Wayground (Quizizz)",
+  "package": "com.quizizz_mobile",
+  "locale": {
+    "lang": "id",
+    "country": "id"
+  },
+  "mode": "snapshot",
+  "source": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\runs\\audit-alur-20261127-tests\\test_scraping_snapshot_disting0\\input.csv",
+  "source_sha256": "730cf8e77cc9d9127372967c1a122b29ca2bbe8c9700c0a06736016f6468d48c",
+  "region_timezone": "Asia/Jakarta",
+  "period": {
+    "start": "2024-01-01",
+    "end_inclusive": "2026-06-30"
+  },
+  "coverage": {
+    "oldest": "2024-01-01 00:00:00",
+    "newest": "2026-07-01 00:00:00",
+    "start_date_reached": true,
+    "end_date_reached": true,
+    "pagination_complete": null
+  },
+  "counts": {
+    "collected": 3,
+    "language_snapshot": 3,
+    "in_period": 2,
+    "duplicate_content_removed": 1,
+    "empty_content_removed": 0,
+    "output": 1,
+    "surplus_rows_sharing_review_id": 0
+  }
+}

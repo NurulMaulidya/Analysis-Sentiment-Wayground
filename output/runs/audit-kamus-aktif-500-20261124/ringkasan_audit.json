@@ -1,0 +1,386 @@
+{
+  "preprocessing_version": "skripsi-v2",
+  "threshold": 0.5,
+  "urutan_kelas": [
+    "Positif",
+    "Netral",
+    "Negatif"
+  ],
+  "baris_dataset": 2780,
+  "baris_pengembangan": 2491,
+  "baris_pakar_cocok": 289,
+  "pencocokan_pakar": {
+    "matched_review_id": 0,
+    "matched_content_unique": 289,
+    "unmatched": 11,
+    "ambiguous_content": 0,
+    "expert_duplicate_review_id": 0,
+    "label_same": 241,
+    "label_changed": 48
+  },
+  "entri_sebelum": {
+    "positif": 121,
+    "negatif": 121
+  },
+  "entri_sesudah": {
+    "positif": 500,
+    "negatif": 500
+  },
+  "konflik_polaritas_kamus_aktif": 0,
+  "keputusan": {
+    "ditambahkan": 758,
+    "dipertahankan": 242
+  },
+  "entri_aktif_terlihat_di_pengembangan": 365,
+  "entri_aktif_dengan_ujicoba_preprocessing_saja": 635,
+  "metrik": {
+    "aktif_lama": {
+      "akurasi_pakar": 0.8339100346020761,
+      "macro_f1_pakar": 0.6864170083671972,
+      "presisi_netral": 0.25,
+      "recall_netral": 0.42105263157894735,
+      "f1_netral": 0.3137254901960784,
+      "label_berubah_total": 0,
+      "koreksi_pakar": 0,
+      "kesalahan_baru_pakar": 0,
+      "positif": 1762,
+      "netral": 629,
+      "negatif": 389,
+      "ulasan_dengan_bobot": 2197,
+      "token_berbobot": 4135
+    },
+    "aktif_kurasi": {
+      "akurasi_pakar": 0.8339100346020761,
+      "macro_f1_pakar": 0.685872577069412,
+      "presisi_netral": 0.24242424242424243,
+      "recall_netral": 0.42105263157894735,
+      "f1_netral": 0.3076923076923077,
+      "label_berubah_total": 43,
+      "koreksi_pakar": 0,
+      "kesalahan_baru_pakar": 0,
+      "positif": 1792,
+      "netral": 592,
+      "negatif": 396,
+      "ulasan_dengan_bobot": 2234,
+      "token_berbobot": 4744
+    }
+  },
+  "per_kelas": {
+    "aktif_lama": {
+      "laporan_kelas": {
+        "Positif": {
+          "precision": 0.8901734104046243,
+          "recall": 0.9390243902439024,
+          "f1-score": 0.913946587537092,
+          "support": 164.0
+        },
+        "Netral": {
+          "precision": 0.25,
+          "recall": 0.42105263157894735,
+          "f1-score": 0.3137254901960784,
+          "support": 19.0
+        },
+        "Negatif": {
+          "precision": 0.9404761904761905,
+          "recall": 0.7452830188679245,
+          "f1-score": 0.8315789473684211,
+          "support": 106.0
+        },
+        "accuracy": 0.8339100346020761,
+        "macro avg": {
+          "precision": 0.6935498669602715,
+          "recall": 0.7017866802302581,
+          "f1-score": 0.6864170083671972,
+          "support": 289.0
+        },
+        "weighted avg": {
+          "precision": 0.8665360397814346,
+          "recall": 0.8339100346020761,
+          "f1-score": 0.8442747165773745,
+          "support": 289.0
+        }
+      },
+      "matriks_kebingungan": [
+        [
+          154,
+          9,
+          1
+        ],
+        [
+          7,
+          8,
+          4
+        ],
+        [
+          12,
+          15,
+          79
+        ]
+      ]
+    },
+    "aktif_kurasi": {
+      "laporan_kelas": {
+        "Positif": {
+          "precision": 0.8901734104046243,
+          "recall": 0.9390243902439024,
+          "f1-score": 0.913946587537092,
+          "support": 164.0
+        },
+        "Netral": {
+          "precision": 0.24242424242424243,
+          "recall": 0.42105263157894735,
+          "f1-score": 0.3076923076923077,
+          "support": 19.0
+        },
+        "Negatif": {
+          "precision": 0.9518072289156626,
+          "recall": 0.7452830188679245,
+          "f1-score": 0.8359788359788359,
+          "support": 106.0
+        },
+        "accuracy": 0.8339100346020761,
+        "macro avg": {
+          "precision": 0.6948016272481764,
+          "recall": 0.7017866802302581,
+          "f1-score": 0.685872577069412,
+          "support": 289.0
+        },
+        "weighted avg": {
+          "precision": 0.8701940006141148,
+          "recall": 0.8339100346020761,
+          "f1-score": 0.8454918713356178,
+          "support": 289.0
+        }
+      },
+      "matriks_kebingungan": [
+        [
+          154,
+          10,
+          0
+        ],
+        [
+          7,
+          8,
+          4
+        ],
+        [
+          12,
+          15,
+          79
+        ]
+      ]
+    }
+  },
+  "contoh": [
+    {
+      "teks_asli": "aplikasi ini digunakan di kelas",
+      "processed_text": "aplikasi guna kelas",
+      "aktif_lama": {
+        "label": "Netral",
+        "raw_score": 0.0,
+        "normalized_score": 0.0,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 3
+      },
+      "aktif_kurasi": {
+        "label": "Netral",
+        "raw_score": 0.0,
+        "normalized_score": 0.0,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 3
+      }
+    },
+    {
+      "teks_asli": "siswa masuk dengan kode",
+      "processed_text": "siswa masuk kode",
+      "aktif_lama": {
+        "label": "Netral",
+        "raw_score": 0.0,
+        "normalized_score": 0.0,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 3
+      },
+      "aktif_kurasi": {
+        "label": "Netral",
+        "raw_score": 0.0,
+        "normalized_score": 0.0,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 3
+      }
+    },
+    {
+      "teks_asli": "tolong jawab",
+      "processed_text": "tolong jawab",
+      "aktif_lama": {
+        "label": "Netral",
+        "raw_score": 0.0,
+        "normalized_score": 0.0,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 2
+      },
+      "aktif_kurasi": {
+        "label": "Netral",
+        "raw_score": 0.0,
+        "normalized_score": 0.0,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 2
+      }
+    },
+    {
+      "teks_asli": "tidak terlalu bagus",
+      "processed_text": "tidak_terlalu_bagus",
+      "aktif_lama": {
+        "label": "Negatif",
+        "raw_score": -2.0,
+        "normalized_score": -2.0,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 1
+      },
+      "aktif_kurasi": {
+        "label": "Negatif",
+        "raw_score": -2.0,
+        "normalized_score": -2.0,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 1
+      }
+    },
+    {
+      "teks_asli": "gak bisa login",
+      "processed_text": "tidak_bisa login",
+      "aktif_lama": {
+        "label": "Negatif",
+        "raw_score": -3.0,
+        "normalized_score": -1.5,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 2
+      },
+      "aktif_kurasi": {
+        "label": "Negatif",
+        "raw_score": -3.0,
+        "normalized_score": -1.5,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 2
+      }
+    },
+    {
+      "teks_asli": "tolong perbaiki iklannya",
+      "processed_text": "tolong perbaiki iklan",
+      "aktif_lama": {
+        "label": "Negatif",
+        "raw_score": -2.5,
+        "normalized_score": -0.8333333333333334,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 3
+      },
+      "aktif_kurasi": {
+        "label": "Negatif",
+        "raw_score": -2.5,
+        "normalized_score": -0.8333333333333334,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 3
+      }
+    },
+    {
+      "teks_asli": "soalnya menarik, tapi aplikasinya sering crash",
+      "processed_text": "soal menarik aplikasi sering crash",
+      "aktif_lama": {
+        "label": "Netral",
+        "raw_score": 0.0,
+        "normalized_score": 0.0,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 5
+      },
+      "aktif_kurasi": {
+        "label": "Netral",
+        "raw_score": 0.0,
+        "normalized_score": 0.0,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 5
+      }
+    },
+    {
+      "teks_asli": "aplikasinya tidak ada iklan",
+      "processed_text": "aplikasi tidak_ada iklan",
+      "aktif_lama": {
+        "label": "Positif",
+        "raw_score": 2.0,
+        "normalized_score": 0.6666666666666666,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 3
+      },
+      "aktif_kurasi": {
+        "label": "Positif",
+        "raw_score": 2.0,
+        "normalized_score": 0.6666666666666666,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 3
+      }
+    },
+    {
+      "teks_asli": "seru parah",
+      "processed_text": "seru parah",
+      "aktif_lama": {
+        "label": "Positif",
+        "raw_score": 3.0,
+        "normalized_score": 1.5,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 2
+      },
+      "aktif_kurasi": {
+        "label": "Positif",
+        "raw_score": 3.0,
+        "normalized_score": 1.5,
+        "threshold": 0.5,
+        "method": "two_lexicon_raw_threshold",
+        "token_count": 2
+      }
+    }
+  ],
+  "checksum_input": {
+    "dataset": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage2_preprocessed_new.csv",
+      "sha256": "509ada8cb0e22da88418d23e15d1fa834b60c5baf1ed3ac85928797eb1871dc6"
+    },
+    "pakar": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\dataset\\Hasil_Validasi_Pakar.tsv",
+      "sha256": "1656a0fbfbaecf7f536b875c64107bd05acee5aebd5ff65143849e31467b8a59"
+    },
+    "keputusan_kurasi": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\runs\\audit-kamus-aktif-500-20261124\\kandidat\\kurasi.tsv",
+      "sha256": "98927f416b37aad350d13f4d9d77f7a055c4a07597c164ec6f7801d115ff1a91"
+    },
+    "lama_lexicon_positive.tsv": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\runs\\audit-kamus-aktif-500-20261124\\baseline\\lexicon_positive.tsv",
+      "sha256": "40eab0c7f694a7fe18ea638f93ab5e9676f2e5efc57ade0df54b66aa81e4dc19"
+    },
+    "lama_lexicon_negative.tsv": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\runs\\audit-kamus-aktif-500-20261124\\baseline\\lexicon_negative.tsv",
+      "sha256": "d5c6e04ae18df647cd55c83485859387a2c5d1ec4fb63143a4e703bbe45c3ada"
+    },
+    "kurasi_lexicon_positive.tsv": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\runs\\audit-kamus-aktif-500-20261124\\kandidat\\lexicon_positive.tsv",
+      "sha256": "6a9cd454fe049082215906bebd11f680ae6bbb3e556af40ec014f4a15b5f8ff1"
+    },
+    "kurasi_lexicon_negative.tsv": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\runs\\audit-kamus-aktif-500-20261124\\kandidat\\lexicon_negative.tsv",
+      "sha256": "56ab8abe7cc7f0155ac0442d94cc84f8938eabf40e1fc02be63868c95af4d4ea"
+    }
+  }
+}

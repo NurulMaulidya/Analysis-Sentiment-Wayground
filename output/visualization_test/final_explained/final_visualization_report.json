@@ -1,0 +1,119 @@
+{
+  "purpose": "Visualisasi eksploratif PCA, t-SNE, dan SVM linear biner pada dua komponen PCA.",
+  "dataset": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+  "canonical_rows": 2772,
+  "development_rows": 2216,
+  "holdout_rows_excluded": 556,
+  "holdout_used": false,
+  "input_identity": {
+    "dataset_sha256": "630cdfedd3445270977ff87e430a8c507537a22588f77fba2fb80f76d7c75353",
+    "labeling_signature": "20d4408077b6af4d358868ff58072dca70370e44f168d1bae37a54c7449ed40e",
+    "development_sha256": "f387816105d317f355c7988e14ee9da7a2c383231529ad54600884c5bb161c3c",
+    "holdout_sha256": "ab23e2752938416825a2b12a8705d09e4e3358cf26b933173bfea6635dc66339",
+    "dataset_rows": 2772,
+    "development_rows": 2216,
+    "holdout_rows": 556,
+    "random_state": 42,
+    "cv_folds": 5
+  },
+  "random_state": 42,
+  "tfidf_source": "models/final/final_pipeline.joblib",
+  "tfidf_features": 5000,
+  "final_model_configuration": {
+    "tfidf": {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 2.0,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "multiclass": {
+      "strategy": "ovo",
+      "implementation": "OneVsOneClassifier"
+    },
+    "imbalance": {
+      "method": "random_over"
+    }
+  },
+  "model_configuration_sha256": "c9d15971a9aa011bbbd6443cae5cb8aa6a4bdaa735055ea448dec61fe9c24870",
+  "pca_visualization": {
+    "samples": 1200,
+    "explained_variance_pc1": 1.6990148892646928,
+    "explained_variance_pc2": 1.2367829421794723,
+    "explained_variance_total": 2.935797831444165,
+    "class_counts": {
+      "negatif": 171,
+      "netral": 236,
+      "positif": 793
+    }
+  },
+  "pca_3d_visualization": {
+    "samples": 1200,
+    "explained_variance": [
+      1.6990148892646928,
+      1.2367829421794723,
+      1.1313660677152109
+    ],
+    "total_explained_variance": 4.067163899159376
+  },
+  "tsne": {
+    "samples": 600,
+    "perplexity": 30,
+    "pre_tsne_svd_components": 50,
+    "class_counts": {
+      "negatif": 96,
+      "netral": 117,
+      "positif": 387
+    }
+  },
+  "svm_2d_visualization": {
+    "purpose": "Ilustrasi hyperplane, margin, dan support vector di ruang PCA 2D.",
+    "classes": [
+      "negatif",
+      "positif"
+    ],
+    "kernel": "linear",
+    "C": 2.0,
+    "class_weight": "balanced",
+    "samples": 1782,
+    "negative_samples": 341,
+    "positive_samples": 1441,
+    "support_vectors": 1288,
+    "support_vector_ratio": 0.7227833894500562,
+    "pca_explained_variance": [
+      0.017202085354251235,
+      0.013319198706538943
+    ],
+    "diagnostic_score_scope": "development_in_sample",
+    "visible_decision_levels": [
+      0,
+      1,
+      -1
+    ],
+    "accuracy_diagnostic": 0.5723905723905723,
+    "balanced_accuracy_diagnostic": 0.7165722728392022,
+    "macro_f1_diagnostic": 0.5529070112013276,
+    "predicted_class_counts": {
+      "negatif": 1069,
+      "positif": 713
+    },
+    "w": [
+      11.003961029052569,
+      7.896730779710648
+    ],
+    "b": 0.12009859412741612,
+    "norm_w": 13.544205969200897,
+    "half_margin": 0.07383230897949787,
+    "margin_width": 0.14766461795899574
+  },
+  "methodological_note": "PCA dan t-SNE menggunakan TF-IDF terlatih pada sampel development. SVM 2D dilatih terpisah dengan bobot kelas seimbang. Sebanyak 556 ulasan holdout disisihkan dari visualisasi."
+}

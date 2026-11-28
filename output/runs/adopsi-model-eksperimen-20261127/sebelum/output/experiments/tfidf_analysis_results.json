@@ -1,0 +1,589 @@
+{
+  "status": "ok",
+  "dataset": {
+    "path": "data\\pipeline_output\\stage3_final_labeled.csv",
+    "sha256": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "preprocessing_version": "skripsi-v3",
+    "split_source": "Stage 5",
+    "development_sha256": "b5a3d53efbad5c4baa81401e6992bffa7a475b21356b7f864cb71cb20684fcee",
+    "holdout_sha256": "a51736b16cd60396e78274a386fd51036fdc78831bd201e97b4c0fa4c8e0b3c5",
+    "total_rows": 2772,
+    "development_rows": 2216,
+    "holdout_rows": 556
+  },
+  "tfidf_configuration": {
+    "max_features": 3000,
+    "ngram_range": [
+      1,
+      1
+    ],
+    "sublinear_tf": true,
+    "min_df": 1,
+    "max_df": 0.9
+  },
+  "configuration_source": "shared/final_config.py + output/experiments/best_config.json (sudah diverifikasi identik)",
+  "vectorizer": {
+    "fitted_on": "development Stage 5",
+    "source": "vectorizer dalam model final",
+    "holdout_used_for_tfidf": false,
+    "features": 2396,
+    "vocabulary_size": 2396,
+    "documents": 2216,
+    "non_zero_entries": 12785,
+    "sparsity": 0.997592
+  },
+  "class_distribution": {
+    "negatif": 338,
+    "netral": 438,
+    "positif": 1440
+  },
+  "top_global_features": [
+    {
+      "Peringkat": 1,
+      "Fitur": "bagus",
+      "Rata-rata TF-IDF": 0.058488,
+      "Document Frequency": 528
+    },
+    {
+      "Peringkat": 2,
+      "Fitur": "ajar",
+      "Rata-rata TF-IDF": 0.054975,
+      "Document Frequency": 470
+    },
+    {
+      "Peringkat": 3,
+      "Fitur": "aplikasi",
+      "Rata-rata TF-IDF": 0.047378,
+      "Document Frequency": 465
+    },
+    {
+      "Peringkat": 4,
+      "Fitur": "untuk",
+      "Rata-rata TF-IDF": 0.038507,
+      "Document Frequency": 314
+    },
+    {
+      "Peringkat": 5,
+      "Fitur": "bantu",
+      "Rata-rata TF-IDF": 0.034136,
+      "Document Frequency": 225
+    },
+    {
+      "Peringkat": 6,
+      "Fitur": "buat",
+      "Rata-rata TF-IDF": 0.034061,
+      "Document Frequency": 292
+    },
+    {
+      "Peringkat": 7,
+      "Fitur": "banget",
+      "Rata-rata TF-IDF": 0.033436,
+      "Document Frequency": 275
+    },
+    {
+      "Peringkat": 8,
+      "Fitur": "seru",
+      "Rata-rata TF-IDF": 0.032156,
+      "Document Frequency": 208
+    },
+    {
+      "Peringkat": 9,
+      "Fitur": "bisa",
+      "Rata-rata TF-IDF": 0.025573,
+      "Document Frequency": 215
+    },
+    {
+      "Peringkat": 10,
+      "Fitur": "anak",
+      "Rata-rata TF-IDF": 0.022508,
+      "Document Frequency": 114
+    },
+    {
+      "Peringkat": 11,
+      "Fitur": "soal",
+      "Rata-rata TF-IDF": 0.022071,
+      "Document Frequency": 192
+    },
+    {
+      "Peringkat": 12,
+      "Fitur": "jadi",
+      "Rata-rata TF-IDF": 0.019373,
+      "Document Frequency": 176
+    },
+    {
+      "Peringkat": 13,
+      "Fitur": "senang",
+      "Rata-rata TF-IDF": 0.018618,
+      "Document Frequency": 96
+    },
+    {
+      "Peringkat": 14,
+      "Fitur": "quizizz",
+      "Rata-rata TF-IDF": 0.016861,
+      "Document Frequency": 122
+    },
+    {
+      "Peringkat": 15,
+      "Fitur": "suka",
+      "Rata-rata TF-IDF": 0.016786,
+      "Document Frequency": 92
+    },
+    {
+      "Peringkat": 16,
+      "Fitur": "sekali",
+      "Rata-rata TF-IDF": 0.016411,
+      "Document Frequency": 88
+    },
+    {
+      "Peringkat": 17,
+      "Fitur": "aku",
+      "Rata-rata TF-IDF": 0.015297,
+      "Document Frequency": 115
+    },
+    {
+      "Peringkat": 18,
+      "Fitur": "keren",
+      "Rata-rata TF-IDF": 0.014444,
+      "Document Frequency": 71
+    },
+    {
+      "Peringkat": 19,
+      "Fitur": "main",
+      "Rata-rata TF-IDF": 0.014429,
+      "Document Frequency": 92
+    },
+    {
+      "Peringkat": 20,
+      "Fitur": "kasih",
+      "Rata-rata TF-IDF": 0.01414,
+      "Document Frequency": 110
+    },
+    {
+      "Peringkat": 21,
+      "Fitur": "mudah",
+      "Rata-rata TF-IDF": 0.014096,
+      "Document Frequency": 72
+    },
+    {
+      "Peringkat": 22,
+      "Fitur": "guru",
+      "Rata-rata TF-IDF": 0.013791,
+      "Document Frequency": 94
+    },
+    {
+      "Peringkat": 23,
+      "Fitur": "latih",
+      "Rata-rata TF-IDF": 0.013387,
+      "Document Frequency": 84
+    },
+    {
+      "Peringkat": 24,
+      "Fitur": "manfaat",
+      "Rata-rata TF-IDF": 0.012931,
+      "Document Frequency": 56
+    },
+    {
+      "Peringkat": 25,
+      "Fitur": "lebih",
+      "Rata-rata TF-IDF": 0.012839,
+      "Document Frequency": 87
+    },
+    {
+      "Peringkat": 26,
+      "Fitur": "menarik",
+      "Rata-rata TF-IDF": 0.012157,
+      "Document Frequency": 59
+    },
+    {
+      "Peringkat": 27,
+      "Fitur": "game",
+      "Rata-rata TF-IDF": 0.012063,
+      "Document Frequency": 68
+    },
+    {
+      "Peringkat": 28,
+      "Fitur": "tidak_bisa",
+      "Rata-rata TF-IDF": 0.011839,
+      "Document Frequency": 92
+    },
+    {
+      "Peringkat": 29,
+      "Fitur": "terima",
+      "Rata-rata TF-IDF": 0.011643,
+      "Document Frequency": 84
+    },
+    {
+      "Peringkat": 30,
+      "Fitur": "banyak",
+      "Rata-rata TF-IDF": 0.011453,
+      "Document Frequency": 88
+    }
+  ],
+  "top_terms_per_class": [
+    {
+      "Kelas": "negatif",
+      "Peringkat": 1,
+      "Fitur": "tidak_bisa",
+      "Rata-rata TF-IDF": 0.073215
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 2,
+      "Fitur": "aplikasi",
+      "Rata-rata TF-IDF": 0.062179
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 3,
+      "Fitur": "bug",
+      "Rata-rata TF-IDF": 0.048235
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 4,
+      "Fitur": "lag",
+      "Rata-rata TF-IDF": 0.038739
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 5,
+      "Fitur": "jelek",
+      "Rata-rata TF-IDF": 0.037605
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 6,
+      "Fitur": "lemot",
+      "Rata-rata TF-IDF": 0.032575
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 7,
+      "Fitur": "error",
+      "Rata-rata TF-IDF": 0.030589
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 8,
+      "Fitur": "soal",
+      "Rata-rata TF-IDF": 0.029482
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 9,
+      "Fitur": "sering",
+      "Rata-rata TF-IDF": 0.028243
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 10,
+      "Fitur": "masuk",
+      "Rata-rata TF-IDF": 0.027968
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 11,
+      "Fitur": "tolong",
+      "Rata-rata TF-IDF": 0.026767
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 12,
+      "Fitur": "banget",
+      "Rata-rata TF-IDF": 0.023916
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 13,
+      "Fitur": "terus",
+      "Rata-rata TF-IDF": 0.02389
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 14,
+      "Fitur": "buat",
+      "Rata-rata TF-IDF": 0.023834
+    },
+    {
+      "Kelas": "negatif",
+      "Peringkat": 15,
+      "Fitur": "diperbaiki",
+      "Rata-rata TF-IDF": 0.022148
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 1,
+      "Fitur": "bisa",
+      "Rata-rata TF-IDF": 0.034532
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 2,
+      "Fitur": "ajar",
+      "Rata-rata TF-IDF": 0.025321
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 3,
+      "Fitur": "buat",
+      "Rata-rata TF-IDF": 0.023225
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 4,
+      "Fitur": "aplikasi",
+      "Rata-rata TF-IDF": 0.021754
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 5,
+      "Fitur": "untuk",
+      "Rata-rata TF-IDF": 0.015037
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 6,
+      "Fitur": "soal",
+      "Rata-rata TF-IDF": 0.013794
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 7,
+      "Fitur": "jadi",
+      "Rata-rata TF-IDF": 0.013665
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 8,
+      "Fitur": "oke",
+      "Rata-rata TF-IDF": 0.011866
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 9,
+      "Fitur": "banyak",
+      "Rata-rata TF-IDF": 0.010879
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 10,
+      "Fitur": "aja",
+      "Rata-rata TF-IDF": 0.010594
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 11,
+      "Fitur": "jawab",
+      "Rata-rata TF-IDF": 0.010107
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 12,
+      "Fitur": "ulang",
+      "Rata-rata TF-IDF": 0.010044
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 13,
+      "Fitur": "banget",
+      "Rata-rata TF-IDF": 0.009925
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 14,
+      "Fitur": "aku",
+      "Rata-rata TF-IDF": 0.009882
+    },
+    {
+      "Kelas": "netral",
+      "Peringkat": 15,
+      "Fitur": "main",
+      "Rata-rata TF-IDF": 0.009768
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 1,
+      "Fitur": "bagus",
+      "Rata-rata TF-IDF": 0.085523
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 2,
+      "Fitur": "ajar",
+      "Rata-rata TF-IDF": 0.07515
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 3,
+      "Fitur": "untuk",
+      "Rata-rata TF-IDF": 0.053412
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 4,
+      "Fitur": "bantu",
+      "Rata-rata TF-IDF": 0.051886
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 5,
+      "Fitur": "aplikasi",
+      "Rata-rata TF-IDF": 0.051698
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 6,
+      "Fitur": "seru",
+      "Rata-rata TF-IDF": 0.04848
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 7,
+      "Fitur": "banget",
+      "Rata-rata TF-IDF": 0.042822
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 8,
+      "Fitur": "buat",
+      "Rata-rata TF-IDF": 0.039758
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 9,
+      "Fitur": "anak",
+      "Rata-rata TF-IDF": 0.031167
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 10,
+      "Fitur": "senang",
+      "Rata-rata TF-IDF": 0.028652
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 11,
+      "Fitur": "bisa",
+      "Rata-rata TF-IDF": 0.026619
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 12,
+      "Fitur": "suka",
+      "Rata-rata TF-IDF": 0.024402
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 13,
+      "Fitur": "sekali",
+      "Rata-rata TF-IDF": 0.022964
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 14,
+      "Fitur": "soal",
+      "Rata-rata TF-IDF": 0.02285
+    },
+    {
+      "Kelas": "positif",
+      "Peringkat": 15,
+      "Fitur": "keren",
+      "Rata-rata TF-IDF": 0.022227
+    }
+  ],
+  "svm_feature_importance": [
+    {
+      "Peringkat": 1,
+      "Fitur": "bagus",
+      "Importance Global": 0.10551,
+      "Importance Std": 0.004541,
+      "Baseline Macro F1": 0.988115,
+      "Metode": "Permutation Importance - Development"
+    },
+    {
+      "Peringkat": 2,
+      "Fitur": "seru",
+      "Importance Global": 0.042852,
+      "Importance Std": 0.001238,
+      "Baseline Macro F1": 0.988115,
+      "Metode": "Permutation Importance - Development"
+    },
+    {
+      "Peringkat": 3,
+      "Fitur": "bantu",
+      "Importance Global": 0.035734,
+      "Importance Std": 0.001765,
+      "Baseline Macro F1": 0.988115,
+      "Metode": "Permutation Importance - Development"
+    },
+    {
+      "Peringkat": 4,
+      "Fitur": "tidak_bisa",
+      "Importance Global": 0.032895,
+      "Importance Std": 0.002854,
+      "Baseline Macro F1": 0.988115,
+      "Metode": "Permutation Importance - Development"
+    },
+    {
+      "Peringkat": 5,
+      "Fitur": "suka",
+      "Importance Global": 0.015638,
+      "Importance Std": 5.9e-05,
+      "Baseline Macro F1": 0.988115,
+      "Metode": "Permutation Importance - Development"
+    },
+    {
+      "Peringkat": 6,
+      "Fitur": "senang",
+      "Importance Global": 0.014972,
+      "Importance Std": 0.001822,
+      "Baseline Macro F1": 0.988115,
+      "Metode": "Permutation Importance - Development"
+    },
+    {
+      "Peringkat": 7,
+      "Fitur": "keren",
+      "Importance Global": 0.014706,
+      "Importance Std": 0.002112,
+      "Baseline Macro F1": 0.988115,
+      "Metode": "Permutation Importance - Development"
+    },
+    {
+      "Peringkat": 8,
+      "Fitur": "lemot",
+      "Importance Global": 0.012504,
+      "Importance Std": 0.000959,
+      "Baseline Macro F1": 0.988115,
+      "Metode": "Permutation Importance - Development"
+    },
+    {
+      "Peringkat": 9,
+      "Fitur": "jelek",
+      "Importance Global": 0.011095,
+      "Importance Std": 0.002447,
+      "Baseline Macro F1": 0.988115,
+      "Metode": "Permutation Importance - Development"
+    },
+    {
+      "Peringkat": 10,
+      "Fitur": "menarik",
+      "Importance Global": 0.009368,
+      "Importance Std": 0.000634,
+      "Baseline Macro F1": 0.988115,
+      "Metode": "Permutation Importance - Development"
+    }
+  ],
+  "svm_feature_importance_per_class": [],
+  "svm_model_path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib",
+  "svm_training_identity": {
+    "dataset_sha256": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "development_sha256": "b5a3d53efbad5c4baa81401e6992bffa7a475b21356b7f864cb71cb20684fcee",
+    "holdout_sha256": "a51736b16cd60396e78274a386fd51036fdc78831bd201e97b4c0fa4c8e0b3c5",
+    "config_sha256": "046430281edccb3e11c6efc8488c85cbeebe8af6815128bede61aadd0854c4c2"
+  },
+  "svm_importance_method": "Permutation Importance - Development",
+  "outputs": {
+    "excel": "data\\04_tfidf_analysis.xlsx",
+    "json": "output\\experiments\\tfidf_analysis_results.json"
+  }
+}

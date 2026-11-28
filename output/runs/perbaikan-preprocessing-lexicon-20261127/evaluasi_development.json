@@ -1,0 +1,174 @@
+{
+  "purpose": "Diagnostik bertahap pada ulasan pakar development yang sama. Bobot dan perubahan berasal dari audit development.",
+  "holdout_used": false,
+  "expert_rows": 243,
+  "threshold": 0.5,
+  "labels": [
+    "Negatif",
+    "Netral",
+    "Positif"
+  ],
+  "expert_distribution": {
+    "Positif": 142,
+    "Negatif": 86,
+    "Netral": 15
+  },
+  "results": [
+    {
+      "variant": "Baseline v2",
+      "accuracy": 0.8436213991769548,
+      "macro_f1": 0.7093095336930954,
+      "neutral_f1": 0.36363636363636365,
+      "no_weighted_match": 18,
+      "corrections": 0,
+      "new_errors": 0,
+      "confusion_matrix": [
+        [
+          64,
+          12,
+          10
+        ],
+        [
+          0,
+          8,
+          7
+        ],
+        [
+          0,
+          9,
+          133
+        ]
+      ]
+    },
+    {
+      "variant": "Normalisasi",
+      "accuracy": 0.8806584362139918,
+      "macro_f1": 0.7545024420024419,
+      "neutral_f1": 0.42857142857142855,
+      "no_weighted_match": 17,
+      "corrections": 9,
+      "new_errors": 0,
+      "confusion_matrix": [
+        [
+          70,
+          11,
+          5
+        ],
+        [
+          0,
+          9,
+          6
+        ],
+        [
+          0,
+          7,
+          135
+        ]
+      ]
+    },
+    {
+      "variant": "Normalisasi + stemming",
+      "accuracy": 0.8724279835390947,
+      "macro_f1": 0.7499921083023925,
+      "neutral_f1": 0.43902439024390244,
+      "no_weighted_match": 18,
+      "corrections": 8,
+      "new_errors": 1,
+      "confusion_matrix": [
+        [
+          68,
+          10,
+          8
+        ],
+        [
+          0,
+          9,
+          6
+        ],
+        [
+          0,
+          7,
+          135
+        ]
+      ]
+    },
+    {
+      "variant": "Normalisasi + stemming + negasi",
+      "accuracy": 0.8765432098765432,
+      "macro_f1": 0.7534604845492282,
+      "neutral_f1": 0.43902439024390244,
+      "no_weighted_match": 18,
+      "corrections": 9,
+      "new_errors": 1,
+      "confusion_matrix": [
+        [
+          69,
+          10,
+          7
+        ],
+        [
+          0,
+          9,
+          6
+        ],
+        [
+          0,
+          7,
+          135
+        ]
+      ]
+    },
+    {
+      "variant": "v3 + lexicon",
+      "accuracy": 0.9053497942386831,
+      "macro_f1": 0.7802645715820574,
+      "neutral_f1": 0.47058823529411764,
+      "no_weighted_match": 10,
+      "corrections": 16,
+      "new_errors": 1,
+      "confusion_matrix": [
+        [
+          74,
+          7,
+          5
+        ],
+        [
+          0,
+          8,
+          7
+        ],
+        [
+          0,
+          4,
+          138
+        ]
+      ],
+      "new_lexicon_matches_among_expert_development": {
+        "berguna untuk ajar": 3,
+        "berguna": 2,
+        "berguna banget": 1,
+        "tidak_tersimpan": 1,
+        "aplikasi tidak_mau mulai": 1,
+        "tolong min perbaikan": 1,
+        "tidak_dapat_hubung": 1,
+        "lemot": 8,
+        "murka": 1,
+        "aplikasi berguna": 1,
+        "gagal hubung": 1,
+        "tidak_ada internet": 1,
+        "rekomendasi download": 1
+      }
+    }
+  ],
+  "source_sha256": {
+    "output/runs/perbaikan-preprocessing-lexicon-20261127/sebelum/data/pipeline_output/stage3_labeled.csv": "cb01ea4cb1ac853659a44bbbb6abeffd2dc7f2cbcdddc1a3677e25e2f29a77f8",
+    "output/runs/perbaikan-preprocessing-lexicon-20261127/sebelum/data/pipeline_output/stage5_split/development.csv": "40f7e58cb8d02a89d78ca44b54191f94dd52b3ceb421953e73ed00240bd15465",
+    "output/runs/perbaikan-preprocessing-lexicon-20261127/sebelum/output/audit/expert_label_integration.csv": "fd62f8bde4459e74df9da2f471f94bfb5d676947becb3a60f7b9c1d951d8cd13",
+    "D:/ACER/Library/Documents/Analysis Sentiment Wayground/data/slang_dict_v2.json": "43bf0a1d3dee474a69a3a4e0cc065cd7046231c65366a304c08b0812247e3224",
+    "D:/ACER/Library/Documents/Analysis Sentiment Wayground/data/normalization_dict_v2.json": "75e4b5d3c669781cc724ed0f60bea635c8881925b29949518eca486ff83c3b1c",
+    "D:/ACER/Library/Documents/Analysis Sentiment Wayground/data/normalization_dict_v3.json": "dd876d6ab73411cd97b6aece8008363803ff386e2aaba28b641569f72fd6cb5d",
+    "shared/preprocessing.py": "e17ce93470895e962abcb2872d81a859bb5ade1630ebdf6e0e0b5c21ae5079ab",
+    "data/lexicon/lexicon_positive.tsv": "74a98e5fcdbed848009add820fe0df67624c39745e189c4c40452310a486ecf8",
+    "data/lexicon/lexicon_negative.tsv": "f6f09885989afd6a6b2317d25fa1b913bc3064df0240bb036d4a43d21e580cc0"
+  }
+}

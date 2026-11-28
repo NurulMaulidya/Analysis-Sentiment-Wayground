@@ -1,0 +1,2 @@
+﻿source_row,reviewId,content,appVersion,processed_text,preprocessing_version,processed_clauses,1_cleaning,2_case_folding,3_tokenizing,4_normalization,5_negation,6_stopwords,7_stemming,tahap_pertama_kosong,status
+3,003,123,8.20,,skripsi-v3,[],,,,,,,,1_cleaning,CANDIDATE_EMPTY_AFTER_PREPROCESSING

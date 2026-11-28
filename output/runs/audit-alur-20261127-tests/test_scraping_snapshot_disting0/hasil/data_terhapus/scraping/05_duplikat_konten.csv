@@ -1,0 +1,2 @@
+﻿source_row,reviewId,at,rating,content,appVersion,status,reason,matched_reviewId,matched_source_row
+2,b,2026-06-30,5,bagus,8.20,DROP_DUPLICATE_CONTENT,Teks mentah sama setelah normalisasi,a,1

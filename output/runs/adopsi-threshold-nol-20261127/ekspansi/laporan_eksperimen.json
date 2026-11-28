@@ -1,0 +1,431 @@
+{
+  "preprocessing_version": "skripsi-v3",
+  "threshold": 0.0,
+  "urutan_kelas": [
+    "Positif",
+    "Netral",
+    "Negatif"
+  ],
+  "jumlah_ulasan": 2772,
+  "periode_ulasan": [
+    "2024-01-01",
+    "2026-06-29"
+  ],
+  "jumlah_ulasan_pakar_cocok": 294,
+  "jumlah_ulasan_pengembangan": 2478,
+  "jumlah_ulasan_terkait_pakar_dikecualikan": 0,
+  "minimum_ulasan_oov": 5,
+  "sumber_inset": "https://github.com/fajri91/InSet",
+  "filter_inset_domain": false,
+  "prioritas_ekspansi_gabungan": "InSet untuk istilah yang muncul di kedua daftar kandidat.",
+  "istilah_dikecualikan_dari_inset": [
+    "banget",
+    "begini",
+    "begitu",
+    "belum",
+    "bukan",
+    "cukup",
+    "jangan",
+    "kata",
+    "kurang",
+    "lama",
+    "muat",
+    "pernah",
+    "sangat",
+    "sering",
+    "soal",
+    "soal jawab",
+    "soalnya",
+    "tak",
+    "tarik",
+    "terlalu",
+    "tiada",
+    "tidak"
+  ],
+  "inset_audit": {
+    "baris_sumber": 10218,
+    "kata_mentah_berulang": 5,
+    "sudah_ada_di_baseline": 399,
+    "kata_kontekstual_dikecualikan": 44,
+    "kosong_atau_lintas_klausa": 72,
+    "konflik_polaritas_normalisasi": 1035,
+    "kunci_dengan_beberapa_bobot": 1356
+  },
+  "entri_inset_aktif": 303,
+  "entri_oov_aktif": 1,
+  "entri_kedua_sumber": 0,
+  "konflik_kedua_sumber": [],
+  "pencocokan_pakar": {
+    "stage3_rows": 2772,
+    "expert_meta": {
+      "expert_rows_raw": 300,
+      "expert_rows_valid": 300,
+      "expert_rows_invalid_or_blank": 0,
+      "invalid_label_count": 0,
+      "expert_review_id_available": false,
+      "expert_number_column": "No",
+      "expert_text_column": "Ulasan Asli",
+      "expert_label_column": "Label"
+    },
+    "stage3_review_id_available": true,
+    "stage3_review_id_column": "reviewId",
+    "stage3_text_column": "content",
+    "stage3_inset_column": "sentiment_label",
+    "matched_expert_count": 294,
+    "matching": {
+      "matched_review_id": 0,
+      "matched_content_unique": 289,
+      "matched_verified_link": 5,
+      "excluded_scraping": 0,
+      "unmatched": 6,
+      "ambiguous_content": 0,
+      "expert_duplicate_review_id": 0,
+      "label_same": 266,
+      "label_changed": 28
+    },
+    "scraping_exclusions": {},
+    "language_review_counts": {},
+    "final_label_counts": {
+      "Positif": 1801,
+      "Netral": 543,
+      "Negatif": 428
+    },
+    "validation_status_counts": {
+      "Tidak tervalidasi": 2478,
+      "Tervalidasi pakar": 294
+    },
+    "methodological_note": "Pencocokan memakai Review ID, teks yang sama setelah normalisasi, atau padanan terverifikasi. Status eksklusi berasal dari audit scraping yang cocok dengan kohort Stage 3."
+  },
+  "berkas_input": {
+    "dataset": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage2_preprocessed_new.csv",
+      "sha256": "eb2cab6f33ad6e4da47252b3130304da2a060081656dbac310905b327b70be4d"
+    },
+    "pakar": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\dataset\\Hasil_Validasi_Pakar.tsv",
+      "sha256": "e836780f419418ad0ea3253efe5be176a08d19680b8d4a469737b194e0a81613"
+    },
+    "baseline_positif": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\lexicon\\lexicon_positive.tsv",
+      "sha256": "74a98e5fcdbed848009add820fe0df67624c39745e189c4c40452310a486ecf8"
+    },
+    "baseline_negatif": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\lexicon\\lexicon_negative.tsv",
+      "sha256": "f6f09885989afd6a6b2317d25fa1b913bc3064df0240bb036d4a43d21e580cc0"
+    },
+    "inset_positif": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\lexicon\\inset_original\\inset_positive.tsv",
+      "sha256": "4d0dc2a6b2fe88a438fe5a61663f45c5cf60ebaeb019d4ca4d31c3315121c2ae"
+    },
+    "inset_negatif": {
+      "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\lexicon\\inset_original\\inset_negative.tsv",
+      "sha256": "b8d4b231077967d07ae07014b9dcea255301c2b17a2452c215e3d810a4ba3be4"
+    }
+  },
+  "ringkasan": [
+    {
+      "mode": "baseline",
+      "entri_tambahan": 0,
+      "akurasi_pakar": 0.9047619047619048,
+      "macro_f1_pakar": 0.7768650537529256,
+      "presisi_netral": 0.42857142857142855,
+      "recall_netral": 0.5,
+      "f1_netral": 0.46153846153846156,
+      "label_berubah_total": 0,
+      "koreksi_pakar": 0,
+      "kesalahan_baru_pakar": 0,
+      "positif": 1809,
+      "netral": 546,
+      "negatif": 417
+    },
+    {
+      "mode": "inset",
+      "entri_tambahan": 303,
+      "akurasi_pakar": 0.6938775510204082,
+      "macro_f1_pakar": 0.5420451230984747,
+      "presisi_netral": 0.1875,
+      "recall_netral": 0.16666666666666666,
+      "f1_netral": 0.17647058823529413,
+      "label_berubah_total": 659,
+      "koreksi_pakar": 11,
+      "kesalahan_baru_pakar": 73,
+      "positif": 1586,
+      "netral": 371,
+      "negatif": 815
+    },
+    {
+      "mode": "oov",
+      "entri_tambahan": 1,
+      "akurasi_pakar": 0.9013605442176871,
+      "macro_f1_pakar": 0.7719842180571493,
+      "presisi_netral": 0.4090909090909091,
+      "recall_netral": 0.5,
+      "f1_netral": 0.45,
+      "label_berubah_total": 5,
+      "koreksi_pakar": 0,
+      "kesalahan_baru_pakar": 1,
+      "positif": 1804,
+      "netral": 548,
+      "negatif": 420
+    },
+    {
+      "mode": "inset_oov",
+      "entri_tambahan": 304,
+      "akurasi_pakar": 0.6904761904761905,
+      "macro_f1_pakar": 0.5389367519442412,
+      "presisi_netral": 0.17647058823529413,
+      "recall_netral": 0.16666666666666666,
+      "f1_netral": 0.17142857142857143,
+      "label_berubah_total": 660,
+      "koreksi_pakar": 11,
+      "kesalahan_baru_pakar": 74,
+      "positif": 1585,
+      "netral": 371,
+      "negatif": 816
+    }
+  ],
+  "ringkasan_hasil": {
+    "kriteria_peringkat": "macro_f1_pakar",
+    "mode_macro_f1_tertinggi": [
+      "baseline"
+    ],
+    "jumlah_pakar_per_kelas": {
+      "Positif": 167,
+      "Netral": 18,
+      "Negatif": 109
+    },
+    "perubahan_terhadap_baseline_pp": {
+      "baseline": {
+        "akurasi_pakar": 0.0,
+        "macro_f1_pakar": 0.0,
+        "f1_netral": 0.0
+      },
+      "inset": {
+        "akurasi_pakar": -21.08843537414966,
+        "macro_f1_pakar": -23.481993065445085,
+        "f1_netral": -28.50678733031674
+      },
+      "oov": {
+        "akurasi_pakar": -0.3401360544217691,
+        "macro_f1_pakar": -0.4880835695776242,
+        "f1_netral": -1.1538461538461553
+      },
+      "inset_oov": {
+        "akurasi_pakar": -21.42857142857143,
+        "macro_f1_pakar": -23.792830180868442,
+        "f1_netral": -29.010989010989015
+      }
+    },
+    "mode_ekspor": null
+  },
+  "evaluasi_per_mode": {
+    "baseline": {
+      "laporan_kelas": {
+        "Positif": {
+          "precision": 0.92,
+          "recall": 0.9640718562874252,
+          "f1-score": 0.9415204678362573,
+          "support": 167.0
+        },
+        "Netral": {
+          "precision": 0.42857142857142855,
+          "recall": 0.5,
+          "f1-score": 0.46153846153846156,
+          "support": 18.0
+        },
+        "Negatif": {
+          "precision": 0.9795918367346939,
+          "recall": 0.8807339449541285,
+          "f1-score": 0.927536231884058,
+          "support": 109.0
+        },
+        "accuracy": 0.9047619047619048,
+        "macro avg": {
+          "precision": 0.7760544217687074,
+          "recall": 0.7816019337471846,
+          "f1-score": 0.7768650537529256,
+          "support": 294.0
+        },
+        "weighted avg": {
+          "precision": 0.9120061085658753,
+          "recall": 0.9047619047619048,
+          "f1-score": 0.9069491826928898,
+          "support": 294.0
+        }
+      },
+      "matriks_kebingungan": [
+        [
+          161,
+          5,
+          1
+        ],
+        [
+          8,
+          9,
+          1
+        ],
+        [
+          6,
+          7,
+          96
+        ]
+      ]
+    },
+    "inset": {
+      "laporan_kelas": {
+        "Positif": {
+          "precision": 0.8449612403100775,
+          "recall": 0.6526946107784432,
+          "f1-score": 0.7364864864864865,
+          "support": 167.0
+        },
+        "Netral": {
+          "precision": 0.1875,
+          "recall": 0.16666666666666666,
+          "f1-score": 0.17647058823529413,
+          "support": 18.0
+        },
+        "Negatif": {
+          "precision": 0.6174496644295302,
+          "recall": 0.8440366972477065,
+          "f1-score": 0.7131782945736435,
+          "support": 109.0
+        },
+        "accuracy": 0.6938775510204082,
+        "macro avg": {
+          "precision": 0.5499703015798693,
+          "recall": 0.5544659915642721,
+          "f1-score": 0.5420451230984747,
+          "support": 294.0
+        },
+        "weighted avg": {
+          "precision": 0.7203589814782372,
+          "recall": 0.6938775510204082,
+          "f1-score": 0.6935583263265499,
+          "support": 294.0
+        }
+      },
+      "matriks_kebingungan": [
+        [
+          109,
+          10,
+          48
+        ],
+        [
+          6,
+          3,
+          9
+        ],
+        [
+          14,
+          3,
+          92
+        ]
+      ]
+    },
+    "oov": {
+      "laporan_kelas": {
+        "Positif": {
+          "precision": 0.9195402298850575,
+          "recall": 0.9580838323353293,
+          "f1-score": 0.9384164222873901,
+          "support": 167.0
+        },
+        "Netral": {
+          "precision": 0.4090909090909091,
+          "recall": 0.5,
+          "f1-score": 0.45,
+          "support": 18.0
+        },
+        "Negatif": {
+          "precision": 0.9795918367346939,
+          "recall": 0.8807339449541285,
+          "f1-score": 0.927536231884058,
+          "support": 109.0
+        },
+        "accuracy": 0.9013605442176871,
+        "macro avg": {
+          "precision": 0.7694076585702202,
+          "recall": 0.7796059257631526,
+          "f1-score": 0.7719842180571493,
+          "support": 294.0
+        },
+        "weighted avg": {
+          "precision": 0.9105522617636823,
+          "recall": 0.9013605442176871,
+          "f1-score": 0.9044795639365866,
+          "support": 294.0
+        }
+      },
+      "matriks_kebingungan": [
+        [
+          160,
+          6,
+          1
+        ],
+        [
+          8,
+          9,
+          1
+        ],
+        [
+          6,
+          7,
+          96
+        ]
+      ]
+    },
+    "inset_oov": {
+      "laporan_kelas": {
+        "Positif": {
+          "precision": 0.84375,
+          "recall": 0.6467065868263473,
+          "f1-score": 0.7322033898305085,
+          "support": 167.0
+        },
+        "Netral": {
+          "precision": 0.17647058823529413,
+          "recall": 0.16666666666666666,
+          "f1-score": 0.17142857142857143,
+          "support": 18.0
+        },
+        "Negatif": {
+          "precision": 0.6174496644295302,
+          "recall": 0.8440366972477065,
+          "f1-score": 0.7131782945736435,
+          "support": 109.0
+        },
+        "accuracy": 0.6904761904761905,
+        "macro avg": {
+          "precision": 0.5458900842216081,
+          "recall": 0.5524699835802401,
+          "f1-score": 0.5389367519442412,
+          "support": 294.0
+        },
+        "weighted avg": {
+          "precision": 0.71899569391515,
+          "recall": 0.6904761904761905,
+          "f1-score": 0.6908167159725725,
+          "support": 294.0
+        }
+      },
+      "matriks_kebingungan": [
+        [
+          108,
+          11,
+          48
+        ],
+        [
+          6,
+          3,
+          9
+        ],
+        [
+          14,
+          3,
+          92
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "stage": 5,
+  "method": "stratified train_test_split",
+  "random_state": 42,
+  "test_size": 0.2,
+  "total_rows": 3060,
+  "development_rows": 2448,
+  "holdout_rows": 612,
+  "holdout_used_for_selection": false,
+  "label_distribution_total": {
+    "Positif": 1787,
+    "Negatif": 705,
+    "Netral": 568
+  },
+  "label_distribution_development": {
+    "Positif": 1430,
+    "Negatif": 564,
+    "Netral": 454
+  },
+  "label_distribution_holdout": {
+    "Positif": 357,
+    "Negatif": 141,
+    "Netral": 114
+  }
+}

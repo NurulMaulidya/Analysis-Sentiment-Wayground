@@ -1,0 +1,6 @@
+{
+  "dataset_sha256": "8f5c91b16b22cde8f6f09b9bc7f6f723ec89cc9f99b1a35ae89c7a87a029f0b3",
+  "aspect_detection_sha256": "ce4f2a32c43241a0f9caea2430d284e4426e99dfe065104e56875a12995970b6",
+  "aspect_scoring_sha256": "0c17bca0248d9bda46e5947ede2faf8f69875dcf993bccbe0ac3b01fb965c8a9",
+  "aspects_sha256": "6c358d7b2db6a9762efd1ed13335592324201fde8fd0a4492b0290666e9f3ced"
+}

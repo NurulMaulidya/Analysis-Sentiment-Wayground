@@ -1,0 +1,82 @@
+{
+  "Kemudahan Akses": {
+    "status": "complete",
+    "label_column": "sentiment_label_final",
+    "samples": 820,
+    "unique_reviews": 820,
+    "distribution": {
+      "Positif": {
+        "count": 436,
+        "percentage": 53.17
+      },
+      "Netral": {
+        "count": 77,
+        "percentage": 9.39
+      },
+      "Negatif": {
+        "count": 307,
+        "percentage": 37.44
+      }
+    }
+  },
+  "Gamifikasi": {
+    "status": "complete",
+    "label_column": "sentiment_label_final",
+    "samples": 567,
+    "unique_reviews": 567,
+    "distribution": {
+      "Positif": {
+        "count": 455,
+        "percentage": 80.25
+      },
+      "Netral": {
+        "count": 37,
+        "percentage": 6.53
+      },
+      "Negatif": {
+        "count": 75,
+        "percentage": 13.23
+      }
+    }
+  },
+  "Materi/Konten": {
+    "status": "complete",
+    "label_column": "sentiment_label_final",
+    "samples": 1065,
+    "unique_reviews": 1065,
+    "distribution": {
+      "Positif": {
+        "count": 744,
+        "percentage": 69.86
+      },
+      "Netral": {
+        "count": 98,
+        "percentage": 9.2
+      },
+      "Negatif": {
+        "count": 223,
+        "percentage": 20.94
+      }
+    }
+  },
+  "Performa Teknis": {
+    "status": "complete",
+    "label_column": "sentiment_label_final",
+    "samples": 195,
+    "unique_reviews": 195,
+    "distribution": {
+      "Positif": {
+        "count": 29,
+        "percentage": 14.87
+      },
+      "Netral": {
+        "count": 10,
+        "percentage": 5.13
+      },
+      "Negatif": {
+        "count": 156,
+        "percentage": 80.0
+      }
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "identity": {
+    "inputs_sha256": {
+      "Hasil_Validasi_Pakar.tsv": "e836780f419418ad0ea3253efe5be176a08d19680b8d4a469737b194e0a81613",
+      "experiment_inset_expert.py": "a1e6d60b6df9b7f98bb0bed107be17f88cddbd6f2edac9868b263003299c85d3",
+      "inset_negative.tsv": "b8d4b231077967d07ae07014b9dcea255301c2b17a2452c215e3d810a4ba3be4",
+      "inset_positive.tsv": "4d0dc2a6b2fe88a438fe5a61663f45c5cf60ebaeb019d4ca4d31c3315121c2ae",
+      "lexicon.py": "6265b3928ac4039b0a9c97fa26123285ac6fa77fe9dc94e01d30e86e396fac46",
+      "normalization_dict_v2.json": "75e4b5d3c669781cc724ed0f60bea635c8881925b29949518eca486ff83c3b1c",
+      "normalization_dict_v3.json": "dd876d6ab73411cd97b6aece8008363803ff386e2aaba28b641569f72fd6cb5d",
+      "preprocessing.py": "e17ce93470895e962abcb2872d81a859bb5ade1630ebdf6e0e0b5c21ae5079ab",
+      "slang_dict_v2.json": "43bf0a1d3dee474a69a3a4e0cc065cd7046231c65366a304c08b0812247e3224"
+    },
+    "preprocessing_version": "skripsi-v3",
+    "scikit_learn_version": "1.7.2",
+    "stage5": {
+      "cv_folds": 5,
+      "dataset_rows": 2772,
+      "dataset_sha256": "630cdfedd3445270977ff87e430a8c507537a22588f77fba2fb80f76d7c75353",
+      "development_rows": 2216,
+      "development_sha256": "f387816105d317f355c7988e14ee9da7a2c383231529ad54600884c5bb161c3c",
+      "holdout_rows": 556,
+      "holdout_sha256": "ab23e2752938416825a2b12a8705d09e4e3358cf26b933173bfea6635dc66339",
+      "labeling_signature": "20d4408077b6af4d358868ff58072dca70370e44f168d1bae37a54c7449ed40e",
+      "random_state": 42
+    },
+    "tfidf_svm": {
+      "imbalance": {
+        "method": "random_over"
+      },
+      "multiclass": {
+        "strategy": "ovo"
+      },
+      "svm": {
+        "C": 2.0,
+        "class_weight": null,
+        "gamma": "scale",
+        "kernel": "linear"
+      },
+      "tfidf": {
+        "max_df": 0.9,
+        "max_features": 5000,
+        "min_df": 1,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "sublinear_tf": true
+      }
+    },
+    "threshold_netral": 0.0
+  },
+  "model_sha256": "ac0199970dcbccec3f18e156d1178fbf213e7125b1465f63525430d6e34411c2",
+  "prediksi_sha256": "05b9b900f2d02438fb1840ac59687c024e6c725b502ac4caeadc0dbb5b057f0d",
+  "ulasan": 243,
+  "dukungan_pakar": {
+    "positif": 142,
+    "negatif": 86,
+    "netral": 15
+  },
+  "matriks_baris": [
+    "negatif",
+    "netral",
+    "positif"
+  ],
+  "matriks_kolom": [
+    "negatif",
+    "netral",
+    "positif",
+    "tanpa_prediksi"
+  ],
+  "svm_tanpa_prediksi": 0,
+  "svm_tanpa_prediksi_dihitung_sebagai_kesalahan": true,
+  "inset": {
+    "accuracy": 0.5349794238683128,
+    "f1_macro": 0.4173811650774539,
+    "precision_macro": 0.4485270901609589,
+    "recall_macro": 0.44732685518797544,
+    "per_class": {
+      "negatif": {
+        "precision": 0.4557823129251701,
+        "recall": 0.7790697674418605,
+        "f1-score": 0.575107296137339,
+        "support": 86.0
+      },
+      "netral": {
+        "precision": 0.11764705882352941,
+        "recall": 0.13333333333333333,
+        "f1-score": 0.125,
+        "support": 15.0
+      },
+      "positif": {
+        "precision": 0.7721518987341772,
+        "recall": 0.4295774647887324,
+        "f1-score": 0.5520361990950227,
+        "support": 142.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        67,
+        6,
+        13,
+        0
+      ],
+      [
+        8,
+        2,
+        5,
+        0
+      ],
+      [
+        72,
+        9,
+        61,
+        0
+      ]
+    ]
+  },
+  "tfidf_svm": {
+    "accuracy": 0.5432098765432098,
+    "f1_macro": 0.42620920006764756,
+    "precision_macro": 0.4646464646464647,
+    "recall_macro": 0.45813589547621647,
+    "per_class": {
+      "negatif": {
+        "precision": 0.461038961038961,
+        "recall": 0.8255813953488372,
+        "f1-score": 0.5916666666666667,
+        "support": 86.0
+      },
+      "netral": {
+        "precision": 0.16666666666666666,
+        "recall": 0.13333333333333333,
+        "f1-score": 0.14814814814814814,
+        "support": 15.0
+      },
+      "positif": {
+        "precision": 0.7662337662337663,
+        "recall": 0.4154929577464789,
+        "f1-score": 0.5388127853881278,
+        "support": 142.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        71,
+        1,
+        14,
+        0
+      ],
+      [
+        9,
+        2,
+        4,
+        0
+      ],
+      [
+        74,
+        9,
+        59,
+        0
+      ]
+    ]
+  }
+}

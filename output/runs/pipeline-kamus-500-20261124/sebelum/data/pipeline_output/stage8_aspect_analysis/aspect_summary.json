@@ -1,0 +1,22 @@
+{
+  "Kemudahan Akses": {
+    "Positif": 878,
+    "Netral": 124,
+    "Negatif": 262
+  },
+  "Gamifikasi": {
+    "Positif": 581,
+    "Netral": 41,
+    "Negatif": 50
+  },
+  "Materi/Konten": {
+    "Positif": 1063,
+    "Netral": 81,
+    "Negatif": 141
+  },
+  "Performa Teknis": {
+    "Positif": 95,
+    "Netral": 26,
+    "Negatif": 219
+  }
+}

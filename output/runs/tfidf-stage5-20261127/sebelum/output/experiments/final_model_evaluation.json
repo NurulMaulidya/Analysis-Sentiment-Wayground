@@ -1,0 +1,153 @@
+{
+  "status": "final",
+  "identity": {
+    "dataset_sha256": "4eebb505d209d50ea1c3b670a41122996c9a0d8bbab511a28959c7cbdc774be7",
+    "config_sha256": "046430281edccb3e11c6efc8488c85cbeebe8af6815128bede61aadd0854c4c2",
+    "development_sha256": "3e318d4120d4c08f7d6002567e4a637d9174c5a971fd8d58144817f92d53a3fc",
+    "holdout_sha256": "bf5b545c2d8764f4278f6c651d96f70bc1d5866c6094f7e76d05e4bda60ff600"
+  },
+  "model_version": "20261124_185559",
+  "evaluation_timestamp": "2026-11-24T18:55:59.548541+07:00",
+  "methodology": {
+    "selection_metric": "f1_macro",
+    "holdout_used_for_selection": false,
+    "holdout_evaluated_once": true,
+    "final_evaluation_set": "untouched_holdout",
+    "training_data": "development_only",
+    "configuration_policy": "reuse_locked_research_configuration"
+  },
+  "dataset": {
+    "path": "data\\pipeline_output\\stage3_final_labeled.csv",
+    "sha256": "4eebb505d209d50ea1c3b670a41122996c9a0d8bbab511a28959c7cbdc774be7",
+    "labeling_signature": "35556cd8aa83a4c5672c24c09b9d243881fe3e56e5374592103beb8a729b1137",
+    "total_samples": 2780,
+    "development_samples": 2224,
+    "holdout_samples": 556,
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final",
+    "class_distribution": {
+      "negatif": 419,
+      "netral": 578,
+      "positif": 1783
+    },
+    "classes": [
+      "negatif",
+      "netral",
+      "positif"
+    ]
+  },
+  "split": {
+    "train_size": 0.8,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true
+  },
+  "configuration": {
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "multiclass": {
+      "strategy": "ovo"
+    },
+    "imbalance": {
+      "method": "none"
+    }
+  },
+  "metrics": {
+    "holdout_accuracy": 0.8902877697841727,
+    "holdout_precision_macro": 0.8512688367131677,
+    "holdout_recall_macro": 0.8466987078959183,
+    "holdout_f1_macro": 0.8479740769947947,
+    "holdout_f1_weighted": 0.8885496073792313,
+    "train_accuracy_diagnostic": 0.9901079136690647,
+    "train_f1_macro_diagnostic": 0.9877330681606574
+  },
+  "holdout_metrics": {
+    "accuracy": 0.8902877697841727,
+    "precision_macro": 0.8512688367131677,
+    "recall_macro": 0.8466987078959183,
+    "f1_macro": 0.8479740769947947,
+    "f1_weighted": 0.8885496073792313
+  },
+  "confusion_matrix": [
+    [
+      74,
+      7,
+      3
+    ],
+    [
+      13,
+      82,
+      21
+    ],
+    [
+      2,
+      15,
+      339
+    ]
+  ],
+  "expert_holdout": {
+    "rows": 51,
+    "accuracy": 0.7843137254901961,
+    "f1_macro": 0.5671957671957671,
+    "support": {
+      "negatif": 23,
+      "netral": 4,
+      "positif": 24
+    }
+  },
+  "confusion_matrix_labels": [
+    "negatif",
+    "netral",
+    "positif"
+  ],
+  "per_class": {
+    "negatif": {
+      "precision": 0.8314606741573034,
+      "recall": 0.8809523809523809,
+      "f1-score": 0.8554913294797688,
+      "support": 84.0
+    },
+    "netral": {
+      "precision": 0.7884615384615384,
+      "recall": 0.7068965517241379,
+      "f1-score": 0.7454545454545455,
+      "support": 116.0
+    },
+    "positif": {
+      "precision": 0.9338842975206612,
+      "recall": 0.952247191011236,
+      "f1-score": 0.9429763560500696,
+      "support": 356.0
+    }
+  },
+  "versions": {
+    "python": "3.10.6",
+    "scikit_learn": "1.7.2",
+    "numpy": "1.26.2",
+    "pandas": "2.1.4"
+  },
+  "artifacts": {
+    "pipeline": "models\\final\\final_pipeline.joblib",
+    "model": "models\\final\\final_pipeline.joblib",
+    "vectorizer": "models\\final\\final_pipeline.joblib",
+    "metadata": "models\\final\\metadata.json",
+    "predictions": "output\\experiments\\final_holdout_predictions.csv",
+    "evaluation": "output\\experiments\\final_model_evaluation.json",
+    "classification_report": "output\\experiments\\final_classification_report.json",
+    "confusion_matrix": "output\\experiments\\final_confusion_matrix.csv"
+  }
+}

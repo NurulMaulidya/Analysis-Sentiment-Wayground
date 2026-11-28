@@ -1,0 +1,4 @@
+﻿source_row,reviewId,at,rating,content,appVersion,status,reason,matched_reviewId,matched_source_row
+1,a,2024-01-01,5,Bagus,8.20,KEEP_FINAL,Lolos seluruh seleksi scraping,,
+2,b,2026-06-30,5,bagus,8.20,DROP_DUPLICATE_CONTENT,Teks mentah sama setelah normalisasi,a,1
+3,c,2026-07-01,5,Seru,8.20,DROP_PERIOD,Tanggal di luar periode penelitian atau tidak valid,,

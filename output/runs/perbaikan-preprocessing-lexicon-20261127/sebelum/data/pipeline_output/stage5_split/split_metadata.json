@@ -1,0 +1,29 @@
+{
+  "stage": 5,
+  "dataset_sha256": "3bdc5195be51376e426f7e4ecca4a6ddee65c5ec83594f9212a11d1ac9d5b682",
+  "random_state": 42,
+  "test_size": 0.2,
+  "stratify": true,
+  "method": "stratified train_test_split",
+  "development_sha256": "40f7e58cb8d02a89d78ca44b54191f94dd52b3ceb421953e73ed00240bd15465",
+  "holdout_sha256": "032a79b2dd053a5d851a5a46f29bf5976673cc20350c7eed8166dc5d220ea0fa",
+  "total_rows": 2780,
+  "development_rows": 2224,
+  "holdout_rows": 556,
+  "holdout_used_for_selection": false,
+  "label_distribution_total": {
+    "Positif": 1793,
+    "Netral": 563,
+    "Negatif": 424
+  },
+  "label_distribution_development": {
+    "Positif": 1437,
+    "Netral": 448,
+    "Negatif": 339
+  },
+  "label_distribution_holdout": {
+    "Positif": 356,
+    "Netral": 115,
+    "Negatif": 85
+  }
+}

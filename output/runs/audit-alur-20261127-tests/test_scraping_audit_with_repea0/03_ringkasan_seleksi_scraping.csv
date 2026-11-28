@@ -1,0 +1,6 @@
+﻿tahap,status,masuk,dikeluarkan,tersisa
+Validasi rating,DROP_INVALID_RATING,5,0,5
+Validasi bahasa Indonesia,DROP_LANGUAGE,5,0,5
+Filter periode,DROP_PERIOD,5,1,4
+Konten mentah kosong,DROP_EMPTY_CONTENT,4,1,3
+Duplikat konten,DROP_DUPLICATE_CONTENT,3,1,2

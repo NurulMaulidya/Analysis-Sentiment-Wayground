@@ -1,0 +1,11 @@
+{
+  "data/pipeline_output/stage3_labeled.csv": "cb01ea4cb1ac853659a44bbbb6abeffd2dc7f2cbcdddc1a3677e25e2f29a77f8",
+  "data/pipeline_output/stage3_final_labeled.csv": "3bdc5195be51376e426f7e4ecca4a6ddee65c5ec83594f9212a11d1ac9d5b682",
+  "data/03_data_audit_scraping.csv": "72422b99a84e325303fa7459b74b8ee12888b9801f0ac669e058efb3a139a90e",
+  "dataset/Hasil_Validasi_Pakar.tsv": "1656a0fbfbaecf7f536b875c64107bd05acee5aebd5ff65143849e31467b8a59",
+  "data/pipeline_output/stage5_split/development.csv": "40f7e58cb8d02a89d78ca44b54191f94dd52b3ceb421953e73ed00240bd15465",
+  "data/pipeline_output/stage5_split/holdout.csv": "032a79b2dd053a5d851a5a46f29bf5976673cc20350c7eed8166dc5d220ea0fa",
+  "data/pipeline_output/stage5_split/split_metadata.json": "05ef6c2f554d210e8dc5f8ea18dd285b5585b4f714ac4d196c393259d0f048b3",
+  "data/pipeline_output/stage5_split/test.csv": "d66a06f1f74009e0b3fe89a8804be27b2dcfe0f991132719812fb8816423a104",
+  "data/pipeline_output/stage5_split/train.csv": "604704c2330df860ff76d828acb5ac53072ba4ac0f65f144bd9cdd04a1fc21c5"
+}

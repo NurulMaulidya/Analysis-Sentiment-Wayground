@@ -1,0 +1,10 @@
+{
+  "data/pipeline_output/stage3_final_labeled.csv": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+  "data/pipeline_output/stage5_split/development.csv": "b5a3d53efbad5c4baa81401e6992bffa7a475b21356b7f864cb71cb20684fcee",
+  "data/pipeline_output/stage5_split/holdout.csv": "a51736b16cd60396e78274a386fd51036fdc78831bd201e97b4c0fa4c8e0b3c5",
+  "data/pipeline_output/stage4_aspects.csv": "69cca938a5adfd0b601c0238d23ce4c153bc167518ae04572dd691be71900305",
+  "output/experiments/best_config.json": "af769a419e2667f9e561de113c8d875e40071c48923a60abf1edebada932d8e6",
+  "output/experiments/final_holdout_predictions.csv": "a3b9c7e5739f524469b2eca85adbe33a123385ae51749f23fa02ca9df8616caa",
+  "output/experiments/final_model_evaluation.json": "7610e386d0254beeb4f7700b70fb005ba863415e9b40d821a0ecd0f64195bcc7",
+  "models/final/final_pipeline.joblib": "e066d852bd21917bee5da979b8d1ea95978a3adcb670f6551d9cad2dec4dea0e"
+}

@@ -1,0 +1,8 @@
+﻿tahap;masuk;teks_berubah;menjadi_kosong;tersisa;jumlah_token;jumlah_baris
+1_cleaning;3;2;1;2;2;4
+2_case_folding;2;1;0;2;2;4
+3_tokenizing;2;0;0;2;2;4
+4_normalization;2;0;0;2;2;4
+5_negation;2;0;0;2;2;4
+6_stopwords;2;0;0;2;2;4
+7_stemming;2;0;0;2;2;4

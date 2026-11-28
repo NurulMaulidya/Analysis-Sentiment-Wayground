@@ -1,0 +1,19 @@
+{
+  "fingerprint": {
+    "input_sha256": "3a53e451922d6ef230636a05f0f95bda85ecb925c4f3b2ca428e0286a673760f",
+    "files_sha256": {
+      "shared\\preprocessing.py": "e17ce93470895e962abcb2872d81a859bb5ade1630ebdf6e0e0b5c21ae5079ab",
+      "pipeline\\clean_data.py": "4673856693671904b7189901319711cf026f3122aef30ba71b206a7cbabf6586",
+      "pipeline\\run_pipeline.py": "c41f618e91f8510649771f68f297494d8ac627fd06900f8b8e9d8b2c1edd952c",
+      "shared\\constants.py": "8fc56106eaab5c591892db725827a307da2abfb468c2606c4df6f9f4fb687b33",
+      "shared\\stemmer.py": "fc1621b4b8528a2bd4fe74e76bd4cce01519aad59bb2764e16567c19abb6d4be",
+      "shared\\selection_reports.py": "4066592f2f03b61b81a6da8f9e2cd7c31e224a3de095d413c2fd460d0691c75a",
+      "data\\slang_dict_v2.json": "43bf0a1d3dee474a69a3a4e0cc065cd7046231c65366a304c08b0812247e3224",
+      "data\\normalization_dict_v2.json": "75e4b5d3c669781cc724ed0f60bea635c8881925b29949518eca486ff83c3b1c",
+      "data\\normalization_dict_v3.json": "dd876d6ab73411cd97b6aece8008363803ff386e2aaba28b641569f72fd6cb5d"
+    }
+  },
+  "preprocessing_version": "skripsi-v3",
+  "input_rows": 3116,
+  "cleaned_rows": 2772
+}

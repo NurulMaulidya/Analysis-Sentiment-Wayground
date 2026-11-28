@@ -1,0 +1,613 @@
+﻿dataset_index,rating,content,reviewId,actual_sentiment,predicted_sentiment,correct,processed_text
+2973,5,Mantap menjadi revensi guru,8861cb5a-c226-4831-8421-525a51a3aa2e,positif,positif,True,mantap jadi revensi guru
+1032,5,ini sangat berguna,4ad95c85-060e-4a62-9c4a-25c3286b29f2,positif,positif,True,sangat guna
+1162,5,bermanfaat,059e9535-b5de-4c73-a530-8afc78309e52,positif,positif,True,manfaat
+2701,4,"Bagus,tapi saat berbeda sedikit langsung salah",3d3f01aa-2fab-471a-b5fb-c1e472bd6289,negatif,negatif,True,bagus beda sedikit langsung salah
+2743,5,Bagus banget buat yang mau ulangan dan yang mau belajar,855323d2-a782-45cf-b689-3489ffe5f128,positif,positif,True,bagus banget buat mau ulang mau ajar
+2673,4,Aplikasi masih perlu dipercepat lagi loading app nya,41ba8e04-12e0-42c5-8811-d0e054baac47,positif,positif,True,aplikasi masih perlu cepat loading aplikasi
+2500,5,baguw,73a9f178-75e5-4b6b-9488-c076e1c7f569,netral,netral,True,baguw
+2300,1,Gk guna,762faaea-8fe3-44a8-8c9d-c937c49bd9d8,negatif,netral,False,tidak_guna
+1739,1,Aplikasinya lemot,61f1c91f-cdcb-4be2-a3bc-ab01048021c4,negatif,negatif,True,aplikasi lot
+654,5,menarik dan memudahkan pelaksanaan asesmen,88c7cdac-a409-4647-8edb-f871dd653191,positif,positif,True,tarik mudah laksana asesmen
+983,5,"Aplikasi Quizizz Ini Memang Bagus & Seru Banget Untuk Belajar Anak Anak Di Rumah,Sekolah,& Dimana manapun. Tapi,Quizizz Ini Memerlukan Kode reddem Dari Guru.",5fc84a9c-2648-4e5b-a2b9-e3acab8e22d9,positif,positif,True,aplikasi quizizz memang bagus seru banget untuk ajar anak anak rumah sekolah mana quizizz perlu kode reddem guru
+841,5,good job👏👏,45dd1f7f-8e13-4d64-9645-aa9ea8e73749,positif,positif,True,good job
+1603,5,applikas ini sangat bagus untuk/cocok anak2 yg suka bermain,cee272de-64d8-42a6-af04-cd063f248da4,positif,positif,True,applikas sangat bagus untuk cocok anak suka main
+1896,5,Seratus,11e4fd0e-ef75-407b-8e68-b140c52533bc,negatif,netral,False,ratus
+120,2,"bugnya banyak bgt,bolak-balik instal uninstal appsnya, udah bikin email baru juga nggak bisaaa:(",98d15d4b-9eef-4547-b688-e9b50e3a72a4,negatif,positif,False,bugnya banyak banget bolak balik instal uninstal appsnya buat email baru tidak_bisaaa
+720,5,Sangat membantu memberikan tugas. Mudah dimengerti dan gratis.,8dc45c34-b330-4f2a-a77e-42b34d52c3ef,positif,positif,True,sangat bantu beri tugas mudah erti gratis
+2025,5,Kak mau tanya ini game atau aplikasi biasa ya,daebc563-a836-46dc-9a2c-bd4e5da1d0ee,positif,positif,True,kak mau tanya game aplikasi biasa
+1018,4,Tidak bisa download hasil harus lewat web,e10096a3-9efa-4168-aee3-f6a4d1c4ffbe,negatif,negatif,True,tidak_bisa download hasil harus lewat situs
+2204,5,Ini sangat bagus dan menambak IQ terimakasih yg membuat game ini😁😁😁😁🤩🤩🤩🤩,609d595b-843a-46df-95ac-9ac2a9a45ecb,positif,positif,True,sangat bagus tambak iq terimakasih buat game
+2446,5,Woww amazing,80d53ba2-6fce-4d7f-aaf0-64096df424fc,netral,netral,True,woww amazing
+1902,4,Quizz ini sangat bagus dapat menambahkan pengalaman,95f2e381-e3af-44e8-aa99-84d0d3160bf4,positif,positif,True,quizz sangat bagus tambah alam
+2613,5,Bagus bgt 👍,7af43434-3f0d-4e3c-99ff-d15da4caa8a8,positif,positif,True,bagus banget
+1772,5,Nerguna,071c59f2-5d53-4b3f-b833-5ae426b2cb3b,netral,netral,True,nerguna
+3052,5,"sejauh ini bagus banget si, soalnya ngebantu juga.",08210a1f-e7a1-49f0-b6a7-eff5cba67b4c,negatif,negatif,True,jauh bagus banget soal ngebantu
+776,5,karena sangat bermanfaat,b16de850-1ab6-4815-a59a-ab4d235c10f9,positif,positif,True,sangat manfaat
+735,5,mantul..,55f63d10-1348-40de-b719-14d031781b43,positif,positif,True,mantap
+539,4,SERU BANGETT 🤭,3f44321d-2723-4f90-be9a-b746bcdb18b7,positif,positif,True,seru bangett
+2092,5,Seru gak bikin bosenin🩷,d6e3d3ea-6516-4c48-a13c-0c50ff5dbc91,positif,positif,True,seru tidak_buat bosenin
+362,5,sangat membantu sekali dalam pembelajaran,efe8756b-a54f-4ca1-90a4-c1714b49f282,negatif,negatif,True,sangat bantu sekali ajar
+2034,5,Berguna,ff10d6db-c22f-4268-935a-fa4fa86b5d04,positif,positif,True,guna
+475,5,sangat membantu dalam pelajaran,f065aa06-fbda-47bd-821b-08028bc9e017,netral,netral,True,sangat bantu ajar
+1946,5,"Kalau saya ada ujian, saya bisa pakai aplikasi ini",fa335777-7dee-4848-a2e8-cebcce26789f,positif,positif,True,kalau uji pakai aplikasi
+2909,5,"God , sangat membantu",b7965c07-4be1-443e-a2cd-08dfbcce4b42,netral,netral,True,god sangat bantu
+368,5,bagus aja,08f95e84-4d6e-42fe-8223-7cb90646cb47,positif,positif,True,bagus aja
+2861,5,Awesome app,15463119-e719-4bcd-8d99-19ecd0b89d66,netral,netral,True,awesome aplikasi
+919,4,sangat membantu kami,3b23f255-5024-4a35-9b1a-35031dbd48f5,netral,netral,True,sangat bantu
+1016,5,terlalu bagus,b941cee8-f785-4a22-93b8-e363b79f6c06,negatif,positif,False,terlalu bagus
+1115,5,Bagus dan seru,de09e5f7-daea-4b89-ab3a-dfe0d168a859,positif,positif,True,bagus seru
+2303,5,Bagus sekali aplikasi ini!,fa1a5d23-61fc-4fa8-a088-db556fc5f898,positif,positif,True,bagus sekali aplikasi
+939,5,bgus bett,5cc347dd-560c-44c5-b40b-64db4a13f5fe,netral,netral,True,bgus bett
+1910,5,Aplikasi yang dapat melatih daya ingat dan pola pikir saya pokoknya mantap deh 👍🏻,583f2747-f6c3-44f1-86d6-a0c03f0eb0e1,positif,positif,True,aplikasi latih daya ingat pola pikir pokok mantap
+2059,4,Mengenang kan,cb0695f1-c0d6-45a4-a21c-68885d4301c8,netral,negatif,False,kenang kan
+1548,5,Sangat membantu sebagai salah satu media pembelajaran yang menyenangkan,258b0481-fbb1-4b55-8fe4-cda674f33944,positif,positif,True,sangat bantu salah satu media ajar senang
+1653,1,"Mengapa tidak bisa terhubung? Ada masalah dengan kode saya, bagaimana cara memperbaikinya? Mohon tanggapan cepat.",f2e3923c-039a-4e0e-83ea-6b63df0819fa,netral,negatif,False,tidak_bisa hubung masalah kode bagaimana cara baik mohon tanggap cepat
+2111,5,Bagus banget untuk belajar banyak hal,ff2a6f67-3a52-4cf8-8068-d24e64458963,positif,positif,True,bagus banget untuk ajar banyak
+2591,5,gpp/cukup,beec2e8a-7a2c-4535-9d17-2368b17947aa,negatif,negatif,True,gpp cukup
+1474,5,Memberi kebutuhan dan bisa bergotong royong dengan sesama guru,423a7c6f-1a04-4885-bcb1-48b18afeed5b,positif,positif,True,beri butuh gotong royong sama guru
+2438,5,"Aplikasinya sangat berguna untuk belajar,semua ada disini,lengkap banget!!",3e5088c5-2b72-4ce5-82f2-ce2774756c18,positif,positif,True,aplikasi sangat guna untuk ajar semua sini lengkap banget
+2424,4,Aduhai,b4cf1b75-9190-4d85-8a6d-27131d23ee23,positif,netral,False,aduhai
+2442,5,anak anak jadi lebih senang belajar,c88524be-518c-4292-90b0-298960b3bb25,netral,positif,False,anak anak jadi lebih senang ajar
+2284,5,Bagus banget ketagihan aku Makasih banyak yg sudah menciptakan Aplikasi nya❤❤❤❤❤,0ed5156f-8aaf-465c-a34c-1f5b33e2a4d5,positif,positif,True,bagus banget tagih aku makasih banyak selesai cipta aplikasi
+1071,5,wow,662cda48-b090-47cb-8bce-e873831f9041,netral,netral,True,wow
+5,5,seru banget nih apj,f93ccbc5-2eb3-4b7b-a612-da2bea0a71e6,positif,positif,True,seru banget aplikasi
+213,5,belajar tka pake ini gak bakal pusing,f0268b4a-f2ef-4bb0-a5d6-575aeb838344,negatif,positif,False,ajar tka pake tidak_bakal pusing
+692,5,Lancar,7cc9bd67-6de9-4043-bd5e-c95deaba4322,positif,positif,True,lancar
+2069,5,Bagus utk belajar👍👍👍,b967461b-0e28-46e6-8a6c-da191588a9c7,positif,positif,True,bagus untuk ajar
+2397,1,Tolong untuk kedepanya lagunya di fix sama ketika tombol pencetanya di fix,855c2e70-8253-45a2-a51c-0f291901e48a,positif,positif,True,tolong untuk depa lagu fix sama tombol pencetanya fix
+2994,5,Mantap aku jadi bisa,7cefedc4-1978-4bed-a05e-4f987110edd4,positif,positif,True,mantap aku jadi
+2578,5,bagus bngt buat belajar,869fbf32-f9d8-470d-b69f-033770746edb,positif,positif,True,bagus banget buat ajar
+2505,4,ini seru bgt,bc8692b2-7423-49ab-b8a8-ae0d59fbd7b0,positif,positif,True,seru banget
+1372,5,Allhamdulillah semua terkendali,79d223ef-b46a-4216-a9af-a1b634b6c16f,negatif,negatif,True,allhamdulillah semua kendali
+2594,3,Tulisan nya suka ngecilin sendiri,987c2406-359f-4b15-8ab2-5abfceaf8e9f,netral,negatif,False,tulis suka ngecilin
+254,5,Bagus untuk pelajaran interaktif,f0e0aed6-7018-4026-bbba-2765e65e873f,positif,positif,True,bagus untuk ajar interaktif
+2153,5,wow quizziz bagus,537eb220-796f-41a4-9b07-500298242dc5,positif,positif,True,wow quizziz bagus
+1775,5,always love quizizz,83d0b091-61df-4a22-8fff-f16b80f4d34c,netral,netral,True,always love quizizz
+167,4,"sangat berguna untuk pelajar seperti saya apa lagi matematika sangat berguna, tetapi terlalu banyak meme meme yang muncul saat selesai menjawab menurut ku ya itu ga menggangu tapi ini soal pelajaran bukan tentang candaan.",8c499540-e67f-4de0-b381-b04f0d01b598,positif,negatif,False,sangat guna untuk ajar apa matematika sangat guna terlalu banyak meme meme muncul selesai jawab ku tidak_menggangu soal ajar bukan_tentang canda
+2099,5,Yang buat pasti memiliki dukungan tiada batasnya,8cc6ca08-303b-482d-81b2-150f60fb9885,positif,positif,True,buat milik dukung tiada_batas
+2093,4,"Lumayan bagus, tapi masalahnya, tampilan aplikasi malah berbeda dengan yang di web dan terdapat beberapa fitur yang hilang, seperti skin characternya",e23965a2-b980-4fba-9ca1-d96a61504ead,negatif,negatif,True,lumayan bagus masalah tampil aplikasi malah beda situs dapat fitur hilang skin characternya
+801,5,aplikasi terbaik dalam pembelajaran deep learning.,1be582e3-43f7-443d-81b6-c1756f5a9662,positif,positif,True,aplikasi baik ajar deep learning
+842,5,sangat luar .biasa mengasah otak,6b528b8b-f5c0-490a-9056-e34d48bf69c1,negatif,negatif,True,sangat luar biasa asah otak
+1102,5,Anak JD senang dan gembira saat belajar,4579a165-e593-4f78-bec2-1921d3b5f381,positif,positif,True,anak jadi senang gembira ajar
+2179,5,"Sangat membantu dan lebih simple,semoga kedepan utk soalnya bisa lebih banyak lagi. Terimakasih",430e4f69-4dc4-4f15-bf9a-2404e4f187e6,positif,positif,True,sangat bantu lebih simple moga depan untuk soal lebih banyak terimakasih
+266,5,very good.,196bdb2d-dcf5-49d2-a2ff-aeccac191878,positif,positif,True,very good
+1833,5,Bagus untuk mrngulang owlajaran biar tsmbah mahir,7add34aa-5943-4d56-9a35-4d4d1c7b5e89,positif,positif,True,bagus untuk mrngulang owlajaran biar tsmbah mahir
+387,5,Bagus sekali utk latihan² soal. exciting,f9b91d2b-46e9-4afd-b386-634acb579103,netral,positif,False,bagus sekali untuk latih soal exciting
+9,5,bagus poll ga bisa berkata-kata,f31f9f12-7137-4a17-822d-2f75010546c6,netral,positif,False,bagus poll tidak_bisa kata kata
+1625,5,Keren jawab nya ini,c56749e7-0a18-4aa4-972e-c579b2b9f184,netral,netral,True,keren jawab
+621,4,"Aplikasi ini bagus, tetapi power up hanya bisa dipakai sekali dari 3 yang disediakan",9010d0d0-2c7e-46e3-855b-e6a69187b999,positif,positif,True,aplikasi bagus power up pakai sekali sedia
+363,5,memuaskan,3553da6c-2a47-47ca-a9a4-22487838ce2e,positif,positif,True,muas
+326,5,"ini berguna bangett woii, kalo ujian ini sih kepake banget ♡⸜(ˆᗜˆ˵ )⸝♡ bisa buat latihan soal, dan soalnya beberapa ada yg keluar di ujian , jadi berguna banget ( ꈍ꒳ꈍ)",37c995a5-759d-4545-84a9-09b7cf11a2cf,positif,positif,True,guna bangett woii kalau uji kepake banget  buat latih soal soal keluar uji jadi guna banget
+1038,5,aplikasi bisa membuat kita ulangan yang tepat,7b694313-223f-4d31-9c61-1d198d92bccb,positif,positif,True,aplikasi buat ulang tepat
+673,5,aplikasi ya berat .hp ku ampe panas,daa2a925-8429-4378-a557-b95ade285b4a,negatif,negatif,True,aplikasi berat hp ku ampe panas
+1714,3,Bagus untuk nge p lokiii,412d6698-8c78-464c-b73d-bd44c94fcffa,positif,positif,True,bagus untuk nge p lokiii
+908,1,"sering nge bug, gabisa join dari link",b50bf758-7ebf-4f3c-8311-82b92dcaa6f1,negatif,negatif,True,sering nge bug tidak_bisa join link
+2943,5,Waw cukup bagus,f21bd1b1-f5e1-416a-bad7-dce6ce49313d,negatif,negatif,True,waw cukup bagus
+686,3,mohon kepada pemilik quizziz atau wayground mohon dipercepat lagi updatenya karena semakin lama tidak diupdate semakin banyak bug bug nya kayak aku pas saya disuruh mengerjakan 50 soal pas ke 30 soal tiba tiba ditendang keluar dantiba tiba kepencet sendiri jawabanya. apa lagi ada bug pas iklan di posisi ngerjakan soal tiba tiba keluar sendiri dari soal semoga di kedepan nya bug nya udah di fix terima kasih,b22b254c-e457-42f7-b36e-e1c7e5be2510,negatif,negatif,True,mohon milik quizziz wayground mohon cepat updatenya makin tidak_diupdate makin banyak bug bug kayak aku pas suruh kerja soal pas soal tiba tiba tendang keluar dantiba tiba pencet jawabanya apa bug pas iklan posisi ngerjakan soal tiba tiba keluar soal moga depan bug fix terima kasih
+1840,2,Quizizz nya sangat seru🤗. Saya jadi pintar sekarang semuanya.,60527deb-2f9a-420d-ac76-39568e461bc2,positif,positif,True,quizizz sangat seru jadi pintar sekarang semua
+2315,5,Puas dengan aplikasi ini,2a282ce4-3971-4b36-a439-82ce6891761a,positif,positif,True,puas aplikasi
+1939,5,Aplikasi ini bagus sekali saya suka bgt🥰🥰🥰,844ceeb6-daaa-46fc-a684-ba1bb2399eb1,positif,positif,True,aplikasi bagus sekali suka banget
+583,5,Sangat keren,c5bff9a9-3faa-4d55-a671-88222a88a1e4,netral,netral,True,sangat keren
+1997,5,Aku suka karena guru kami meminta untuk download aplikasi nya,6efb032d-7c20-4f8d-942b-c7971b4afb59,positif,positif,True,aku suka guru minta untuk download aplikasi
+2265,1,"Jelek banget gila Ngelag Mulu, padahal internet ku lancar jaya aja waktu ngebuka aplikasi lain",93fb676e-3aee-43a1-9c73-7deb100d3692,negatif,negatif,True,jelek banget gila lag mulu padahal internet ku lancar jaya aja waktu ngebuka aplikasi
+1174,5,Mamah aku suka 😍😍😋,5bb8a435-48c8-4046-b677-a14188a3f056,negatif,positif,False,mamah aku suka
+2294,5,Quizizz ini sangat sangat seru buat saya lumayan kasih belajar di rumah gausah belajar dah main ini aku kasih bintang 5 terimah kasih devoloper ya buat ini saya menjadi pintar,df89c9fa-2d1d-41f6-b999-cc10b4bb5073,positif,positif,True,quizizz sangat sangat seru buat lumayan kasih ajar rumah gausah ajar dah main aku kasih bintang terimah kasih devoloper buat jadi pintar
+787,1,"kok, setelah berubah nama menjadi wayground nih aplikasi gak bisa diapa apain si, mau nyari quiz pun gak bisa, mau login pun susah, entah karena device saya, tapi sinyal bagus kok, wifi keceng tapi dicoba berkali kali tetep gak bisa, padahal ini salah satu app favorit saya dalam quiz ringan loh",58100be5-83c3-457b-9b03-9d6500c081ca,negatif,negatif,True,kok ubah nama jadi wayground aplikasi tidak_bisa apa apain mau nyari quiz tidak_bisa mau login susah entah device sinyal bagus kok wifi keceng coba kali kali tetep tidak_bisa padahal salah satu aplikasi favorit quiz ringan loh
+61,5,"intinya bagus , dah saya mau main lagi males ngetik intinya sih bagus 😁👍",cd2c2ab4-800e-4384-be23-97a2ebdbbb5a,negatif,negatif,True,inti bagus dah mau main malas ngetik inti bagus
+2733,5,Aplikasi yang sangat bagus untuk materi akademik,4725a33a-c55a-4a8e-a0e2-5013e2ab74bf,positif,positif,True,aplikasi sangat bagus untuk materi akademik
+79,1,kok setiap dicari soalnya ga muncul sih jeleg banget,ca72ca5e-1e73-4454-8146-ce31a7607bc4,negatif,negatif,True,kok cari soal tidak_muncul jeleg banget
+2789,5,Aplikasi nya jelek banget,b13e2764-ec9d-4d8b-a559-5a7764c39c0f,negatif,negatif,True,aplikasi jelek banget
+99,5,sudah mulai dibatasi pesertanya,b0ecfc06-1626-43b3-86d1-5b08f7997372,negatif,negatif,True,selesai mulai batas serta
+2385,5,Aku suka quiz karna bisa belajar dan bermain,20bc0eec-a3df-4d33-8412-9661fbfb1caf,positif,positif,True,aku suka quiz karna ajar main
+1858,5,"Pelajarannya banyak, ada untuk bersaing nya pokoknya udah bagus banget",dd2a7727-a445-407c-a0b6-ee948eda2aac,positif,positif,True,ajar banyak untuk saing pokok bagus banget
+2561,5,Sangat menyenangkan Anak bisa belajar tanpa harus di paksa.,64a7743f-2f40-4dc7-89d1-477a08af5694,negatif,negatif,True,sangat senang anak ajar harus paksa
+3010,3,loding terus,2877b1c1-52f1-4ef1-ae26-127843315364,netral,negatif,False,loding terus
+757,5,sangat menyenangkan untuk merefleksi pembelajaran kami dengan pertanyaan yg di buat..,df72c4c8-4971-4163-bc63-6d21eb5b7d5c,positif,positif,True,sangat senang untuk refleksi ajar tanya buat
+60,1,aplikasi nya tarjadi bug,5f402d83-7001-4166-854c-25cec7ed3841,negatif,negatif,True,aplikasi tarjadi bug
+1055,1,"gak mikirin buat anak anak umur 9 kayak aku, bodoh banget. nyesel download game gak jelas kayak gini. Semua aplikasi gak ada yang mikirin buat anak kecil",cbd4edf5-6914-47eb-b5ff-8953582b137b,negatif,negatif,True,tidak_mikirin buat anak anak umur kayak aku bodoh banget nyesel download game tidak_jelas kayak gin semua aplikasi tidak_ada mikirin buat anak kecil
+335,5,Sangat mengasyikan 😀,67ca3821-cc0c-4b79-9ef6-cf223829eb09,netral,netral,True,sangat asyik
+2924,1,Aplikasi kek TT (tetap terbaik) apa lah tidak memiliki tanda tanya,f054ee9b-c4b6-47d9-a75c-a9f562008199,negatif,positif,False,aplikasi kek tt tetap baik apa lah tidak_milik tanda tanya
+64,5,mantap,dd831bc8-b316-4ecf-b404-7d3d6b9799ed,positif,positif,True,mantap
+1458,5,tempat anak2 saya belajar mengasah pemahamannya ttg apa yg sudah dpelajari... bagus,85c9df4d-f484-4e7f-80a3-3920f5fc67ce,negatif,negatif,True,tempat anak ajar asah paham kena apa selesai dpelajari bagus
+2182,5,bagus banget lahhh pokoknya,2916354e-f28c-447f-8e50-1342a962e184,positif,positif,True,bagus banget lahhh pokok
+2917,5,Menjadi fokus belajar,c74e1c79-6dbb-4918-bceb-78c26d7ff6e2,netral,positif,False,jadi fokus ajar
+1963,5,Sangat baik baik saja,fc661c9b-fb19-415c-88af-6844e89ef563,positif,positif,True,sangat baik baik
+55,5,yang lagi ujian peke ini aja deh seru apalagi ngajarin anak lebih seru ayo download aku support lah sama developer nya seru banget langsung download nya,72721433-93dc-403d-a6c6-986098e76deb,positif,positif,True,uji peke aja seru ngajarin anak lebih seru ayo download aku dukung lah sama developer seru banget langsung download
+1954,5,aku disekolah sering pakek apk ini bagus banget,1c585387-663a-4b9c-b86c-fd03cf686e88,positif,positif,True,aku seko sering pakek aplikasi bagus banget
+2647,4,Beda sama yang di website,a42f8be1-6891-46b5-8ecc-c08377bdfe9a,positif,positif,True,beda sama website
+49,5,good job,e6133ea1-6ee3-4e85-84d5-7b1034ff843d,positif,positif,True,good job
+1146,5,Sangat membantu dan seru dalam melaksanakan pembelajaran 🔥,936afad7-6951-4dfb-86e7-b3c62570ea21,positif,positif,True,sangat bantu seru laksana ajar
+2709,4,Yo cukup baguslah,1bcd1fbd-cebb-4c28-b121-ee408775f6c7,negatif,negatif,True,yo cukup bagus
+63,5,"kalian kalo mau latihan soal mending pake ini. ini tuh beneran seru, ngebantu banget buat aku yang sebelum ujian untuk mencoba latihan soal . karena emang banyak pilihan jadi bebas kalian mau pake yang mana. itu aja dari aku semoga sukses terus yaah. lopp💓",8e3e1fee-fd91-43e1-8490-06c58d2a5056,positif,positif,True,kalian kalau mau latih soal mending pake beneran seru ngebantu banget buat aku uji untuk coba latih soal emang banyak pilih jadi bebas kalian mau pake mana aja aku moga sukses terus yaah lopp
+1434,1,tidak dapat di buka,7e70560a-3239-4254-ab9e-227decbf4d41,netral,netral,True,tidak_dapat buka
+1139,5,sangat puas,95e93c50-cfd9-4063-b7cb-70bd01b9213f,positif,positif,True,sangat puas
+299,5,bagus lanjutkan,7ab097ac-20e7-4dd5-91e4-13a1416f2035,positif,positif,True,bagus lanjut
+181,5,recommended banget untuk belajar mandiri atau berkelompok,ca58efef-a8cc-4ad5-97c7-d728d564afce,negatif,negatif,True,anjur parah untuk ajar mandiri kelompok
+999,5,bagus sekali!!!,99831d90-2517-4b93-9daf-2fb4e8d85e1b,positif,positif,True,bagus sekali
+2814,5,Sangant menarik,36967c6a-7786-4160-bae7-e7507d9cb649,positif,positif,True,sangant tarik
+530,5,Mantap berubah jadi wayground makin keren,20f39721-e1af-4728-b55c-763195ac05cf,positif,positif,True,mantap ubah jadi wayground makin keren
+2819,5,Seru sekali dan mengasah otak,75095f88-e31e-4758-a76a-8f6dc46844e2,positif,negatif,False,seru sekali asah otak
+1798,5,"Aplikasi ini sangat bagus untuk belajar,dengan kuis yant menarik dan sangat sangat membantu",bd4eda5a-ada3-4015-aa36-fcdee13a0c89,positif,positif,True,aplikasi sangat bagus untuk ajar kuis yant tarik sangat sangat bantu
+1622,5,Bagus buat belajar...,b1696a6f-424f-4a36-b2d9-1faf26fb2ca3,positif,positif,True,bagus buat ajar
+2081,5,App ini bagus buat membuat quizz buat siapa saja Dengan adanya app bisa dipantau dimana saja,87853bee-b638-419e-93c8-fe2e4f3e38f5,positif,positif,True,aplikasi bagus buat buat quizz buat siapa ada aplikasi pantau
+836,4,"bagus banget, bahkan guru saya sering memakai aplikasi ini",4defd777-a5a8-4569-a6e5-303cb2fc6be5,positif,positif,True,bagus banget bahkan guru sering pakai aplikasi
+1942,5,"Keren buat belajar, walaupun sudah menjadi guru namun aplikasi ini sangat membatu saya untuk belajar soal soal pck, p3k, dan sebagainya.. pastinya juga dapat di manfaatkan untuk pembelajaran",83726804-e4bc-47c7-a8ff-265bec701c57,positif,positif,True,keren buat ajar walaupun selesai jadi guru aplikasi sangat batu untuk ajar soal soal pck p k bagai pasti manfaat untuk ajar
+696,1,"tolong diperbaiki mode bank soal, sulit pilih jumlah soal dengan kelipatan besar,,,",23d03b24-9a4a-45f9-b6f3-feb28917f056,negatif,negatif,True,tolong baik mode bank soal sulit pilih jumlah soal kelipat besar
+519,1,ada bug yang membuat saya sebagai siswa tidak bisa masuk ke dalam,22db0727-ba49-44ca-9987-d053ff5f57f3,negatif,negatif,True,bug buat siswa tidak_bisa masuk
+1175,5,Superrr untuk asah otak,e87a85a2-5199-4644-a2cd-f3135d80ad85,negatif,negatif,True,superrr untuk asah otak
+2869,5,Luar binasa,3849026b-f8b9-4ee3-9bd1-fcf7d288e961,netral,positif,False,luar binasa
+1054,5,bagus bisa menguji belajar seberapa bisa,acfd5a98-c83d-46df-8dff-94e06fea3462,positif,positif,True,bagus uji ajar berapa
+1888,5,"seruu, membantu buat belajar jugaa",886a794f-f06b-4beb-a6e8-d3cf0647f8b2,positif,positif,True,seruu bantu buat ajar jugaa
+2794,5,Xixixi,87f78ced-731d-4e8d-aed3-64a312ddf341,netral,netral,True,xixixi
+1027,5,iya keren banget,f9a920c0-cb40-4048-bf64-8a54a33a4efa,positif,positif,True,iya keren banget
+2155,5,Aplikasi Sangat Bagus,a00f9b25-6fc5-4b58-991d-c436e7c6061d,positif,positif,True,aplikasi sangat bagus
+1866,5,Baguss bangaeettf,41189c11-07db-469e-a2ab-b31fd308ecde,netral,netral,True,baguss bangaeettf
+1964,5,Bagus banget ❤️,1031689b-749c-437c-9c2a-3c4eaca3fd3c,positif,positif,True,bagus banget
+2537,5,Aplikasi ini sangat membantu anak saya saat belajar,543b953c-059a-413d-a8a2-a089633b11aa,positif,negatif,False,aplikasi sangat bantu anak ajar
+78,5,asik,2ff481a9-7250-4529-a3e1-19875eac3aaf,positif,positif,True,asik
+90,5,boleh juga dan sangan seru 😁,8ffca307-a2db-4d00-9fb1-d7ae73831eb7,positif,positif,True,sangan seru
+2334,5,Yeah,156f63f1-5676-4fc0-bc05-aa45964fba83,netral,netral,True,yeah
+2496,5,"Aku suka banget ma aps ini, tapi kemaren guru aku pake yang cuma 1 kli kesempatan. Pertamanya aku buka tu trs sinyalku lag, nah aku kembaliiin kan. Pas masuk lagi kesempatannya dah abiss:(",1eaf6b08-459f-4481-9a79-d95869c20407,netral,negatif,False,aku suka banget ma aps kemaren guru aku pake cuma kli sempat pertama aku buka terus sinyal lag nah aku kembaliiin kan pas masuk sempat dah abiss
+1550,5,So amazing,373aefe4-5e5d-4ea7-b439-ee39c7c6c543,netral,netral,True,so amazing
+277,3,saat mengerjakan soal tiba tiba firewall harus diperbaiki,2c69e1a2-d02c-4ce2-99f7-fbabd316020c,negatif,negatif,True,kerja soal tiba tiba firewall harus baik
+546,5,gamenya bagus banget terus bikin semangat belajar di rumah aku tadi di sekolah juga gitu seru banget gamenya jadi aku kasih bintang 5,37e478cf-8fe9-4a9d-af38-7ea6ffe2f0b5,positif,positif,True,gamenya bagus banget terus buat semangat ajar rumah aku tadi sekolah seru banget gamenya jadi aku kasih bintang
+1583,5,Jika belajar dengan ini pasti bener-bener seru ^_^,cffd548b-2e0b-4744-92d3-599745766c42,positif,positif,True,ajar benar benar seru _
+3042,1,AAAAAAGGGGHHH NILAI GUAAAAA,cebf9972-aec0-4ea6-ac62-b53df10f6bba,positif,positif,True,aaaaaagggghhh nilai guaaaaa
+1851,3,kenapa tidak ada karakter qbit seperti di dalam website nya??,c44f4e41-126f-49ff-b9b5-0471eeb030a2,negatif,negatif,True,tidak_ada karakter qbit website
+2592,5,"Sangat membantu untuk membuat anak"" Jdi bljar lbih menyenangkan",b295789b-af9b-4c2b-bb46-81d55ed201d7,positif,positif,True,sangat bantu untuk buat anak jadi bljar lbih senang
+1243,5,Sangat bagus untuk mengejarkan ulangan di sekolah,e6b2e002-8e1b-4feb-ba8c-eeba34037639,positif,positif,True,sangat bagus untuk kejar ulang sekolah
+18,5,mantaplah,8da45ce8-344d-422f-9395-90a82c5ff896,positif,positif,True,mantap
+921,5,siip,3f3b6806-e520-4740-8079-c82be7e3c1e8,netral,netral,True,siip
+294,5,bagus dan tidak lemot,14a77eac-4fc5-44ce-8cfc-98ef05ddefeb,positif,positif,True,bagus tidak_lot
+1527,5,Apk yang cocok buat latihan pelajaran² umum,987ef158-93c3-4f52-a815-3b3783976c92,positif,positif,True,aplikasi cocok buat latih ajar umum
+2108,5,Jozzz,6cc8faab-3655-451c-b236-3f279122d439,netral,netral,True,jozzz
+564,5,kerenn,2f169ca9-c149-46b2-b60d-5ca0957a4b8f,netral,netral,True,kerenn
+2381,4,lag,05ee71de-253c-4df8-b2a9-41c7931f60b7,negatif,negatif,True,lag
+991,5,wihh ini seru banget,10f6aa77-4c79-4749-ab82-905c4dc068d0,positif,positif,True,wihh seru banget
+269,5,aplikasi ini sangat berguna banget saya suka sekali,bec4f6bd-65ca-4f03-a0e1-b298ed4af3d1,positif,positif,True,aplikasi sangat guna banget suka sekali
+2677,5,"Aplikasinya bagus, cocok buat anak belajar, aplikasi yang cocok buat bikin belajar jadi menyenangkan Recomended sih👍",b31f2d78-0b6e-4267-918d-b2df41d4b448,positif,positif,True,aplikasi bagus cocok buat anak ajar aplikasi cocok buat buat ajar jadi senang recomended
+1871,5,Game ini sangat seru bisa dipakai saat ujian sekolah ataupun belajar sj dan game ini juga bisa membuat pikiran lebih cepat tau jawaban karena ada timer,913db7c0-8e3d-4cfd-a593-a84358d356b1,positif,positif,True,game sangat seru pakai uji sekolah atau ajar game buat pikir lebih cepat tau jawab timer
+717,5,Sangat inspiratif,5680a43d-e4c5-4a64-877b-f2a84e2491e6,netral,netral,True,sangat inspiratif
+1722,5,Yaa snggt suka denggan aplikasinya,830c9e65-f3de-4e6b-9288-6ec80cfb000f,positif,positif,True,yaa snggt suka denggan aplikasi
+456,5,sangat membantu dalam membuat soal interaktif.,335434e4-0c97-4e29-8575-d344dafb05a4,netral,positif,False,sangat bantu buat soal interaktif
+1381,5,Makasih seru,b7b0f32b-2a64-400c-a3aa-0effb97a58ad,positif,positif,True,makasih seru
+2167,5,Bagus😸😸😸,53036216-036f-4caf-bd4a-adaaee43b097,positif,positif,True,bagus
+990,5,sangat baikk,65dfc812-0e50-4bca-ba8b-e4e5122145c0,netral,netral,True,sangat baikk
+1171,5,Sangat bagus dan membantu pelajar,77c1eff6-cf75-446d-a8a9-c6ed61eaad27,positif,positif,True,sangat bagus bantu ajar
+902,2,sulit di gunakan,23c29c5e-2866-422c-989d-73108240d685,negatif,positif,False,sulit guna
+1803,5,awesome activity,d3b8f2dc-162d-4131-bc04-ca49cbcc71f3,netral,netral,True,awesome activity
+1613,5,semoga platform ini semakin tumbuh dan berkembang. Karena platform ini inovatif dan bermanfaat.,f4cb1a80-aa69-45dc-bd17-d451d5b58f6c,positif,positif,True,moga platform makin tumbuh kembang platform inovatif manfaat
+1949,5,"Bagus, berguna, keren, pokoknya aku suka quiznya juga seru gak bosenin rating dari aku 1000/5 bagus banget lancar terus yaaa💗💗💗💗💗",0445288c-4539-493a-8a28-e7f81d0f17f6,positif,positif,True,bagus guna keren pokok aku suka quiznya seru tidak_bosenin rating aku bagus banget lancar terus yaaa
+2847,5,Semoga selalu berjalan dengan baik,1a733d4f-500e-4cc2-ad8e-8adf45ac7ae9,positif,positif,True,moga selalu jalan baik
+2852,5,Cukup membantu,8f793c6d-35fd-4a51-9a85-c800c27cd90f,negatif,negatif,True,cukup bantu
+1212,5,Saya suka banget dengan quis ini,4cfe1120-5adb-4037-91bb-63b19740a3cc,positif,positif,True,suka banget quis
+1760,5,Bagus untuk anak anak belajar ini seru banget sih buat aku juga,982093b0-45c6-4451-9310-b14c5018f455,positif,positif,True,bagus untuk anak anak ajar seru banget buat aku
+1675,5,Aplikasi ini sangat berguna untuk menimbah ilmu dan melatih kepintaran,4137975f-a5fd-499e-9459-610959043857,positif,positif,True,aplikasi sangat guna untuk menimbah ilmu latih pintar
+2276,5,"Sesuai perkembangan jaman, keren, seruuu",7df1f026-c033-4827-b523-311e8ed5ce76,positif,positif,True,sesuai kembang jaman keren seruuu
+2186,5,Mantap walau agak ngelag,b77465ef-b47c-4e68-8df5-057151ecba49,positif,positif,True,mantap lag
+2928,5,Aplikasi dapat membantu saya mengikuti lomba OSN.Terimakasih,fb94509a-b845-4da8-b9c3-1bd36433df30,positif,positif,True,aplikasi bantu ikut lomba osn terimakasih
+2220,5,Bagus utk guru dan siswa recommended,07a9413b-b0f8-4b43-a3a7-2f142df99f2c,positif,positif,True,bagus untuk guru siswa recommended
+459,1,"error terus, lelet. laporan tidak bisa dibuka",4e882f97-a78f-4289-96d2-f4c8a067adcb,negatif,negatif,True,error terus lot lapor tidak_bisa buka
+1615,5,"Sangat menarik untuk melakukan asesmen pembelajaran, siswa jadi semangat dan ketagihan mengikuti ujian. Jadi candu ujian.",8db55e87-27e1-4467-9bf7-8dafc28d7cd6,positif,positif,True,sangat tarik untuk laku asesmen ajar siswa jadi semangat tagih ikut uji jadi candu uji
+866,5,ini sangat penting untuk anak yang sudah belajar,82c6b287-8caa-43be-8d5b-30ebe0833cfb,negatif,negatif,True,sangat penting untuk anak selesai ajar
+209,5,aplikasi memuaskan good locking,9aae5cdf-66dd-4b1d-b8d4-6e69ef4d4525,positif,positif,True,aplikasi muas good locking
+311,5,i love,13e069e3-4da4-469c-aece-65fa1b351130,netral,netral,True,i love
+2478,5,Keren bgt,b4d4154c-1baa-45eb-a981-4d036fe394f5,positif,positif,True,keren banget
+610,5,kreatif banget nih apk,6ede98fb-9446-468f-84a3-2ec416920ba0,positif,positif,True,kreatif banget aplikasi
+561,5,bermanfaat sekali aplikasi ini,fe01cb7b-c97b-42ac-bdbb-bc0b170a937d,positif,positif,True,manfaat sekali aplikasi
+1640,5,Aplikasi yang bagus dan menarik,49ba0753-e634-4bf1-bb80-b509e33c2830,positif,positif,True,aplikasi bagus tarik
+109,5,Sangat membantu guru,e749f85a-960c-40fa-b9f2-aad68bd7f6cd,positif,positif,True,sangat bantu guru
+2812,5,good untk belajar,bc50bd46-bdb2-4fa8-b688-ce177a87391e,positif,positif,True,good untk ajar
+44,5,bagus sekali sangat kompetitif,36165320-1cda-47a7-ba9b-1f6e3a42cb0c,positif,positif,True,bagus sekali sangat kompetitif
+1568,5,Aplikasi yang seru,aa986289-8e12-426b-a042-49bbcc9461e4,positif,positif,True,aplikasi seru
+278,5,amazing,9701076e-8e53-42b7-9b38-171e0983f3d3,netral,netral,True,amazing
+2428,5,sangat membantu👍,1a9ada54-d1bc-4136-9d79-86e06f68a2f7,netral,netral,True,sangat bantu
+2585,5,Sangat bermanfaat untuk anak anak yang ingin belajar tapi tidak dengan buku,8460f95c-4c46-463f-8d13-b608c4e93302,negatif,negatif,True,sangat manfaat untuk anak anak ajar tidak_dengan buku
+1547,5,"Membuat soal lebih menyenangkan, lebih menarik lebih mudah dan praktis. Siswa menjadi bersemangat aktif dalam menjawab soal serta mempermudah dalam pemberian nilai",145336c8-b14e-4328-8421-28d4aff36abd,positif,positif,True,buat soal lebih senang lebih tarik lebih mudah praktis siswa jadi semangat aktif jawab soal mudah beri nilai
+1379,1,"SAYA HARAP APLIKASI INI DAPAT DI PERBAIKI, karena aplikasi ini tidak mau memulai quiz ny. Selalu ad kata ""connecting"" padahal sudah terhubung dengan internet. Saya harap di perbaiki secepatnya",e7c568c9-73cc-4b8b-a8f5-c4141bca7988,negatif,negatif,True,harap aplikasi baik aplikasi tidak_mau mulai quiz ny selalu ad kata connecting padahal selesai hubung internet harap baik cepat
+2562,5,Bagusus,acc027e2-a05f-4e7c-ab62-52ab2ea96154,netral,netral,True,bagusus
+2748,5,.baus,d116e9f3-62a2-4925-a17c-57bd017b6f7b,netral,netral,True,baus
+2810,5,Permainan ini seru dan bisa bikin pintar,d1912bad-06c4-4a91-8bba-ba6fc4482c08,positif,positif,True,main seru buat pintar
+837,5,ini sangat menyenangkan 😍😍😍 saya kira apk ini hanya bisa di mainkan di sekolah dengan bantuan guru dan crombook ternyata tidak saya menyesal baru tahu ini😭😭😭,04b29dd8-0759-48a2-ae0b-929d32feff22,positif,positif,True,sangat senang kira aplikasi main sekolah bantu guru crombook nyata tidak_saya sesal baru tahu
+882,5,bagus banget 😁,d8342087-0f68-4e35-9df2-d465068b0c0b,positif,positif,True,bagus banget
+2721,5,Bantu banget buat belajar,b5604e38-e8fe-49d1-a886-d74d5b6225b4,positif,positif,True,bantu banget buat ajar
+838,2,"aplikasinya lemot klau pake teks yg panjang,atau bacaan yg panjang lebar. kurang rekomendasi buat Penilaian ukk",daad282a-d651-49d3-964d-4f316daf174a,negatif,negatif,True,aplikasi lot klau pake teks panjang baca panjang lebar kurang_rekomendasi buat nilai ukk
+1856,5,sangat seru game nya,7d7404a6-d51c-41e2-bf75-95fd7801f2d3,positif,positif,True,sangat seru game
+442,1,berhenti sendiri quiziz nya harus nya sy dapat nilai seratus tiba2 langsung di selesain di jawab sendiri sama quiziz nya padahal batas waktu masih lama internet kenceng aneh banget hadehhh,dc892bf9-af31-4042-945f-59f9fce0ac78,negatif,negatif,True,henti quiziz harus nilai ratus tiba langsung selesain jawab sama quiziz padahal batas waktu masih internet kenceng aneh banget hadehhh
+623,5,alhamdulillah bagus,d9532fa8-1941-4997-bc26-136fa8cdb22f,positif,positif,True,alhamdulillah bagus
+714,1,banyak bug.,e6162e8e-1ab2-45aa-8d2d-b8b86089c609,negatif,negatif,True,banyak bug
+1937,5,SERU COY,f0623df5-9170-403a-96a7-a7f16064b898,positif,positif,True,seru coy
+2507,5,mntap banyak ilmu di dalam nya,ae935886-4fcc-420b-ace4-170892578742,positif,positif,True,mntap banyak ilmu
+2295,5,Sangat membantu dan bermanfaat sekali untuk pembelajaran,e562bd3b-18bb-42cd-96a3-a527385689b2,positif,positif,True,sangat bantu manfaat sekali untuk ajar
+373,5,permainan ini sangat seruu,35981465-844f-41c6-98d6-6ce72f1d1a8b,netral,netral,True,main sangat seruu
+1576,5,Alhamdulillah aplikasi nya bagus membantu anak belajar di rumah,079cbd2d-b61b-4bb8-a8c7-b9de7a1d315f,positif,positif,True,alhamdulillah aplikasi bagus bantu anak ajar rumah
+301,5,sangat bagus untuk belajar asesmen,95826480-9051-489e-b710-c6fd575c0f70,positif,positif,True,sangat bagus untuk ajar asesmen
+489,5,saya jadi semangat untuk belajar,d70bf377-aec4-4384-b181-592fa0116785,positif,positif,True,jadi semangat untuk ajar
+2513,1,Gara gara bug tulisan jadi kecil nilai saya jadi 87👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿👎🏿,b61f947a-67ee-4cd5-a039-1bbb62878e5a,negatif,negatif,True,gara gara bug tulis jadi kecil nilai jadi
+1784,5,Platform gak ada matinya-menyala terus sepanjang masa paling kreatif dan inovatif,f97209e7-e82e-4e62-bd88-4de376bd26ef,negatif,negatif,True,platform tidak_ada mati nyala terus panjang masa paling kreatif inovatif
+2237,4,Good time,a4a017a9-29ee-4a4a-9da8-e31236d61fd6,positif,positif,True,good time
+1387,5,aktifkan,eaae79e1-b222-4329-aac6-6f95a9246051,netral,netral,True,aktif
+2230,5,Sangat bagus >_<>_<>_<,64b953b9-d160-4f76-9f36-24296156dac9,positif,positif,True,sangat bagus _ _ _
+37,5,omg bagus banget walaupun salah tapi aku tetep bisa jir,bb72c5a8-4f05-46e6-8d49-081f194d5ffb,negatif,negatif,True,omg bagus banget walaupun salah aku tetep jir
+2227,5,Bagus👍,fbfef0ee-bb9f-49b6-aa91-5cddc3f0d0e3,positif,positif,True,bagus
+1484,1,Lag kontoooooo,80da0546-b078-4647-8324-0856b184f4ae,negatif,negatif,True,lag kontoooooo
+1617,5,Bagus bgtt,d4c84a65-5ccc-4a6f-91ad-06de4fcb8524,positif,positif,True,bagus bgtt
+2454,1,"0/5 menyusahkan saya saat sedang ujian dan sekolah saya yg mengatakan harus jujur ternyata sekolah saya berbohong, pertanyaan pertanyaan dan jawaban jawaban yang panjang kepotong",9a6c09e1-07bd-428c-b210-cff02f7ace92,negatif,positif,False,susah sedang uji sekolah kata harus jujur nyata sekolah bohong tanya tanya jawab jawab panjang potong
+2196,5,baguss bangett,5c305cdf-14c8-474f-a394-d73c2fc9e80c,negatif,netral,False,baguss bangett
+2176,5,Semua tugas menjadi mudah dan terpercaya 🤗,867287a7-0fa8-4e52-9b82-4e6ab8625109,positif,positif,True,semua tugas jadi mudah percaya
+1870,5,Bagusss bgt buat anak2,4aec4f6c-18b8-45c8-857d-87e11a4cfb18,positif,positif,True,bagus banget buat anak
+2526,5,Bagus dalam pelajaran,09d98ee1-bb48-4f18-b289-37dbfec3b017,positif,positif,True,bagus ajar
+2343,5,Goood,c17efd54-cdde-49b2-83ff-9b0d54f9a4ac,netral,netral,True,goood
+1528,5,Bagus 😘,79975a60-747a-4b8b-ad88-2eb522b9c041,positif,positif,True,bagus
+1168,1,tolong perbaiki apk nya sering banget error keluar dari game terus berkali2,ce5a64d2-fe26-4e4d-9830-7fea7b7b5997,positif,negatif,False,tolong baik aplikasi sering banget error keluar game terus kali
+1345,5,Sangat lebih dari dlu gan,6750c741-0b31-4a6f-b2c8-080949d310a3,positif,positif,True,sangat lebih dulu gan
+797,3,"Kadang iku ora bisa dibukak, iku lags",2c705bc7-e6a7-4572-b5bf-0dac98715746,negatif,netral,False,kadang iku ora dibukak iku lags
+609,5,dia bikin siswaku bersemangat dalam belajar,a2ac044d-1e6c-4cd8-9d1d-93acf7cd5a9d,positif,positif,True,buat siswa semangat ajar
+1440,5,Sangat edukatif 😍 Terima Kasih Quizizz!,06e8560c-c079-4f5d-a1ae-528fb03fe597,positif,positif,True,sangat edukatif terima kasih quizizz
+3015,1,gabisa ketik soal,c9f6a049-aaff-46e2-a719-26d30767e81d,negatif,negatif,True,tidak_bisa ketik soal
+2309,5,Segat bagus untuk anak,4df646c2-eb97-4bb6-a70e-4c3e17a0fda2,negatif,negatif,True,segat bagus untuk anak
+1280,5,Sangat membantu dan memberikan stimulasi aktif terhadap siswa,b315b1a3-f331-4014-b865-f1e8435e9ebc,positif,positif,True,sangat bantu beri stimulasi aktif siswa
+2629,5,Aplikasi ini seru dapat menjawab pertanyaan pertqnyaan,d31d1007-d4fd-4be6-b805-9177ffcc7f82,positif,positif,True,aplikasi seru jawab tanya pertqnyaan
+283,5,sangat membantu anak belajar b.inggris,a00dfd5d-269f-4f5f-9627-ba5ffac5b688,negatif,negatif,True,sangat bantu anak ajar b inggris
+419,5,sangat memotivasi dalam belajar,f8a3c8ab-4eb8-4165-bc91-a398cb8f87cc,positif,positif,True,sangat motivasi ajar
+2328,5,Terima kasih banyak atas apknya. Karena dengan apk ini Pembelajaran menjadi lebih menarik dan menyenangkan,dbeba1db-e5f3-43ac-b5b0-b22b2dbbcb8e,positif,positif,True,terima kasih banyak atas apknya aplikasi ajar jadi lebih tarik senang
+1200,5,baguss sekali saya bisa belajar untuk ulangan disini mempelajari soal soal,71322fae-112b-4987-915a-2428cf2bb96b,negatif,positif,False,baguss sekali ajar untuk ulang sini ajar soal soal
+3003,4,Aplikasi bagus sih bagus tapi kadang ngelek jadi aku sebel,99e6ffe9-f8a3-4f26-9ee8-1a436cd5a1a3,negatif,positif,False,aplikasi bagus bagus kadang ngelek jadi aku sebel
+2331,5,"bagus banget pokok, kayak anak yg belajar disini tu seru gitu kayak game tapi belajar keren dehh👍🏻👍🏻👍🏻",420fff9f-e40d-487c-a469-ccf3b777e7f3,positif,positif,True,bagus banget pokok kayak anak ajar sini seru kayak game ajar keren dehh
+1996,3,Kenapa tidk bisa log in pake akun belajar?,4c7888c0-ac59-4466-86e6-0c1c8e7abdbb,negatif,netral,False,tidk log in pake akun ajar
+2122,5,Bagus buat belajar sekolah ada game nya lagi semakin seru😊,2e2179eb-8a4b-4096-bf0a-36092b83e734,positif,positif,True,bagus buat ajar sekolah game makin seru
+1096,5,apk ini mengajar kita tentang bnyak hal dan seru banget,fec9a87d-b7e5-49f1-9ee8-f991b1f0feef,positif,positif,True,aplikasi ajar bnyak seru banget
+2630,5,Miaw,459f3789-9efa-4cf9-a7b0-ca7366541fa4,netral,netral,True,miaw
+2144,1,Kok aku gak bisa ke download ya,f2e92f08-2af5-45fe-89ae-bcceda025236,negatif,negatif,True,kok aku tidak_bisa download
+1415,5,ᑲᥲgᥙs sᥱkᥲᥣі,50536bad-2d87-4683-8f96-a62b287fb0df,netral,netral,True,g s s k
+1925,5,lucuu,40f68bfd-fcce-49c5-a41b-93659633276b,netral,netral,True,lucuu
+625,4,"Lumayan buat belajar anak"" dirumah",a20aaa8d-2fa0-43a5-8b74-f0008ec65b03,positif,positif,True,lumayan buat ajar anak rumah
+2722,5,Kelas boskuh,d615c6fb-f906-4138-9be3-7ddbabc64cab,negatif,negatif,True,kelas boskuh
+829,5,bagussss sukaaaaqq,aef82ef2-ac7c-49ec-8c57-5ae12e143b49,positif,positif,True,bagus sukaaaaqq
+2332,5,Bagus buat latihan ulangan harian atau ulang semester genap,0a4a3fee-e59b-44b6-ba18-dfddc412ba35,netral,positif,False,bagus buat latih ulang hari ulang semester genap
+756,5,sangat bagus dan membantu saya dalam belajar,e656722b-d0ab-4658-87ba-f1b2bbf1e75d,positif,positif,True,sangat bagus bantu ajar
+2835,5,gila enak banget kalo mau latihan soal,14ece45e-b70e-4050-87e0-012b1167c363,netral,positif,False,gila enak banget kalau mau latih soal
+1514,5,Menyenangkan belajar dengan quizizz. Apalagi skrg fitur2 nya bertambah keren. Dan terintegrasi dengan akun belajar.id. sukses untuk Quizizz team,ed18d9ae-aba4-4c63-a68e-0215bd607cec,positif,netral,False,senang ajar quizizz sekarang fitur tambah keren integrasi akun ajar id sukses untuk quizizz team
+122,5,ini sangat bermanfaat,9cf9c470-7536-49f1-a6ec-96200f95bc7a,positif,positif,True,sangat manfaat
+2135,5,Wauuuuuuuuuuuuuuuuuuuuu bagus sekali,4d1bff2d-99af-40a2-8d8c-c18cc43b19ff,positif,positif,True,wauuuuuuuuuuuuuuuuuuuuu bagus sekali
+1828,3,Lumayan bagus itu aja sih 👍,1cf16309-b82e-466a-8c26-9428e8b6799d,positif,positif,True,lumayan bagus aja
+27,5,bagus plus membantu buat belajar,ed37d91c-240e-4c15-a143-658d0d09f257,positif,positif,True,bagus plus bantu buat ajar
+320,1,"apk nda guna, nda cocok dipake ulangan, salah dikit essai malah dikasih salah sepenuhnya, apa maunya ini quizziz, giliran benar jawaban tapi ada kata yang beda sedikit malah di kasih salah sepenuhnya",ae2b50ce-e057-43cf-8675-57acb6448d8b,negatif,negatif,True,aplikasi tidak_guna tidak_cocok dipake ulang salah dikit essai malah kasih salah sepenuh apa mau quizziz gilir benar jawab kata beda sedikit malah kasih salah sepenuh
+4,1,sangat buruk gak bisa masuk mental terus,912ff23c-17bd-482f-8cdc-5347cfa2762d,negatif,negatif,True,sangat buruk tidak_bisa masuk mental terus
+15,3,gua ga bisa masuk anjir,0cb03a93-def5-49fe-8f1b-d2deb8dbed04,negatif,negatif,True,gua tidak_bisa masuk anjir
+2125,5,Cukup mengasah otak perbanyak belajar...,c7e95c3c-87a0-467c-8601-5682b10a6f9e,negatif,negatif,True,cukup asah otak banyak ajar
+843,5,bikin anak jadi tertarik belajar terus menerus,9481666b-db48-489b-ad1b-307593f7ff55,netral,negatif,False,buat anak jadi tarik ajar terus terus
+615,5,cukup seru,7acb44de-639f-4871-acab-c36094a68eea,netral,negatif,False,cukup seru
+2270,4,Mantafff,95e42d7e-5897-4db3-a2a1-98fe2e7291bd,netral,netral,True,mantafff
+2777,5,soalnya seru,4eb8be1a-399d-4753-a7b6-f0603aa796c6,positif,positif,True,soal seru
+2192,5,Sangat bagus dalam belajar,0894d3fe-9c73-4a46-895b-0ec13763d5d3,positif,positif,True,sangat bagus ajar
+2449,1,Lag jawaban ga keliatan soal ga keliatan,6549907f-9225-439b-9739-df02553267e5,negatif,negatif,True,lag jawab tidak_liat soal tidak_liat
+1658,5,bagus membuat anak anak pintar!.,8e5570d5-756f-410b-9b95-982d81151a16,negatif,negatif,True,bagus buat anak anak pintar
+2302,5,Soal beragam dan tampilan bagus,209ad4d6-b4aa-493b-86c7-2857062db004,positif,positif,True,soal agam tampil bagus
+2163,5,"Bgs bgt, cocok untuk melatih pengetahuan bhs Inggris",8b26d0a6-13db-4314-a90b-7a2f182a8bfd,positif,positif,True,bgs banget cocok untuk latih tahu bhs inggris
+494,5,makasih bu Dian,79f067ca-8d2e-405f-ae74-487b28dad88f,positif,positif,True,makasih bu dian
+1487,5,Bagus mendapat kan ilmu,8ef64acd-2738-467e-945a-6ccec20fcca8,positif,positif,True,bagus dapat kan ilmu
+2383,1,Nge lag,4f5467fc-0ad4-4753-b813-0344a2346313,negatif,negatif,True,nge lag
+1619,5,BAGUS PLIKASI NYA,e88e3083-bb96-4f87-bb57-dc7fce67fff0,positif,positif,True,bagus plikasi
+1233,5,Aplikasi bagus😎👍🤩,15921f26-d10a-4f97-a24f-b60b9cebb043,positif,positif,True,aplikasi bagus
+210,5,sangat membantu saya dalam memberikan soal-soal yg lebih variatif pada siswa,d5556d61-d1b5-4a89-aa65-fa175a84ac6b,positif,positif,True,sangat bantu beri soal soal lebih variatif siswa
+2164,5,bosRazzan,482a9ce6-741a-4271-9e9f-b705abf8f921,netral,netral,True,bosrazzan
+1347,5,Bagus banget. Belajar jadi lebih menyenangkan dan menantang,ff62cdf4-18db-4498-b56b-8d652ec26d3c,positif,positif,True,bagus banget ajar jadi lebih senang tantang
+2808,5,Berguna untuk belajar sebelum ujian cuyyyyy 🔥🔥🔥🔥,88238bb2-6686-43b9-b3f8-07c7c550c9be,positif,positif,True,guna untuk ajar uji cuyyyyy
+1339,5,QUizizz ini sangat menyenangkan,02a02a34-872a-4c01-9281-2cf26c6b83f3,positif,positif,True,quizizz sangat senang
+1472,5,Sangat Bagus dan Inovatif banget 👍🏼🥰,0f1909c4-ff70-420a-97b7-b48688398ee6,positif,positif,True,sangat bagus inovatif banget
+1470,5,Membantu untuk pelajaran,6a7a822b-de57-44b8-8ce3-c78d75b1116a,netral,netral,True,bantu untuk ajar
+802,5,bisa untuk belajar dg tekanan,f6b4302c-9372-4779-b5b7-f866e6c20f46,netral,netral,True,untuk ajar tekan
+17,5,Sangat mudah untuk digunakan,0205f6cd-9709-4308-b9c1-8bdea8cf9f9d,positif,positif,True,sangat mudah untuk guna
+2560,5,Informative and interesting,44a9a635-5bc1-40bb-afad-ad942c248e7b,netral,netral,True,informative and interesting
+1421,5,membantu banget sih karena kita bisa cari soal dan kita bisa belajar juga,679cf685-2683-4e44-9482-fd84611f8527,negatif,negatif,True,bantu banget cari soal ajar
+1620,5,Enak,2f1500c3-2547-4eca-8e97-43846e8b4056,netral,positif,False,enak
+1109,1,"Kenapa setiap mau masuk game gk bisa cuman bisa liat conecting sama loading muter dowang , 😑",ad19bd9e-2aa6-40a2-911d-bd6114206077,negatif,negatif,True,mau masuk game tidak_bisa cuman liat conecting sama loading muter dowang
+449,1,"aplikasi sampah, bnyk bet bugnya, gw teken option 1 malah kepilih nya 3. kgk jelas bikin nilai gw ancur!!!!",1283e08a-cb78-49b6-b350-8eb3c110e69a,negatif,negatif,True,aplikasi sampah banyak bet bugnya teken option malah pilih kgk jelas buat nilai ancur
+100,2,jelek lag,9eb967c2-e12a-4f68-85ce-750c3dae799f,negatif,negatif,True,jelek lag
+1953,5,Permainannya seru banget dan menambahkan wawasan,eb3c0615-880e-400f-ad96-55b14fce64b8,positif,positif,True,main seru banget tambah wawas
+2109,5,Bagus saya tambah pintar,f070ce80-abe7-4ed1-8008-c21d4f8c80f8,positif,positif,True,bagus tambah pintar
+2581,5,Bagus untuk anak belajar bahasa Inggris 😊,a78b1622-a98f-4473-aebb-1f8b47ac7ff0,negatif,negatif,True,bagus untuk anak ajar bahasa inggris
+1716,5,"Bagus banget nih apk buat improve skill. Kalian bisa ngerjain soal tanpa iklan, maupun apapun. Tinggal ketik, cari, udah!",a9094433-2118-4729-8a82-ebfd74d6bfe4,negatif,negatif,True,bagus banget aplikasi buat improve skill kalian ngerjain soal iklan maupun apa tinggal ketik cari
+1082,5,kita bisa belajar sambil bermain,a4d7a619-cdf3-430a-a638-6afb40a73933,netral,netral,True,ajar main
+2146,1,wauwwwhh gue suko sukali sama prminon inuhh 😘😘😘🤑🤑🤑,2907e88a-2f62-4fcb-aade-6c4739a1ac97,positif,netral,False,wauwwwhh gue suko sukali sama prminon inuhh
+2787,1,"aplikasi ga jelas, ga direkomen! yang ngasih bintang 4, 5 setres kali ya",d76ed241-0100-4d09-8712-1a863faccb05,negatif,netral,False,aplikasi tidak_jelas tidak_direkomen ngasih bintang tres kali
+2894,1,"Aplikasi gadungann, apaan nge lag bet😡",ed2f73ff-b782-4296-88a2-532b2aba1573,negatif,negatif,True,aplikasi gadungann apa nge lag bet
+1249,5,Sangat menarik dan mudah digunakan,26e7e86c-13f0-4038-8a19-9921180a5e48,positif,positif,True,sangat tarik mudah guna
+2173,5,t ho,2ac300cb-fb5b-47de-ab45-0f4d33a6d0fe,netral,netral,True,t ho
+2510,5,Aplikasinya seru untuk belajar bersama dan mendapatkan ilmu!!,24f9d1d8-a99d-4f9e-87c2-07b2b6682fd9,positif,positif,True,aplikasi seru untuk ajar sama dapat ilmu
+2551,5,Sangat bermanfaat dan membantu dalam proses belajar dan mengajar serta anak anak menjadi lebih bersemangat dalam belajar,dc58d75b-d90e-4e1d-92ff-5eabe73a4882,positif,positif,True,sangat manfaat bantu proses ajar ajar anak anak jadi lebih semangat ajar
+2605,3,Minimal ada emel,1bf83973-8b95-40ae-8917-8bf047bd754f,negatif,netral,False,minimal emel
+408,5,hms seru,7ce5587d-9758-4a93-bd78-2bcb05fd64bb,positif,positif,True,hms seru
+1985,5,"Bagus banget rating 5 buat aplikasi ini gara² aplikasi ini aku jadi rank 1 !, sebenarnya aku udah nyoba banyak app buat belajar contohnya ruangguru tapi kurang cocok sama aku, trs guru les mapel aku bilang cb ap quizizz trs aku blg y dan se EFEK ituhhh makasih ya quizizz maaf klo penulisnya salah :)",cd476aa5-0023-4ef8-ba5d-79d5e890daaa,positif,positif,True,bagus banget rating buat aplikasi gara aplikasi aku jadi rank benar aku nyoba banyak aplikasi buat ajar contoh ruangguru kurang_cocok sama aku terus guru les mapel aku bilang cb aplikasi quizizz terus aku blg efek ituhhh makasih quizizz maaf kalau tulis salah
+1239,5,"Aplikasinya keren ! Ngerjakan soal jadi gak bosan, banyak varian kuis yang bisa diakses. Sukses terus developer !!",ca3ca68a-c2e9-48c6-a8c8-0c805e4e652b,positif,positif,True,aplikasi keren ngerjakan soal jadi tidak_bosan banyak varian kuis akses sukses terus developer
+2198,5,Karena aplikasi belajar saya,50a106cd-2b56-4fa8-abf7-a0c0f347c11c,netral,netral,True,aplikasi ajar
+385,5,sangat menyenangkan,1411706d-431d-4e22-9535-7ff4684100db,positif,positif,True,sangat senang
+1715,5,Good 👍,3fb1c299-24ea-4163-9e33-fc5f0ff7d70b,positif,positif,True,good
+2121,5,Best lah pokoknya,3c4d8174-0172-4927-8d58-d1ce988b77b9,netral,netral,True,best lah pokok
+2876,5,sangat bagus untuk melatih kemampuan,3dffc841-7e7f-4bd0-b468-520028b58a7a,positif,positif,True,sangat bagus untuk latih mampu
+1337,5,aku suka banget bisa belajar di sekolah akuuu Im so likee XD🙉🙉💨,dcc13e54-1d98-48ba-98fe-61cd9e9b7b6e,positif,positif,True,aku suka banget ajar sekolah akuuu im so likee xd
+246,1,APLIKASINYA MANTAP BANGET,c6cd0680-0e66-4807-988e-d833a6fbfe59,positif,positif,True,aplikasi mantap banget
+1272,5,Bagus buat belajar Karena jadi gak bosen soalnya ake hp Kalo pake buku rasanya ngantuk dan bosen banget bikin aku lebih mengetahui mata pelajaran Aku lebih fokus kalo pake hp seru banget udh itu aja makasih,fd2dd537-e07b-44b7-a9f3-a13dbd8cf954,positif,positif,True,bagus buat ajar jadi tidak_bosen soal ake hp kalau pake buku rasa ngantuk bosen banget buat aku lebih tahu mata ajar aku lebih fokus kalau pake hp seru banget aja makasih
+178,3,"bagus berguna apa lagi kalo ulangan bisa latihan soal disini,tapi sayangnya pake pulsa kalo pake pulsa untuk anak anak kurang cocok",e613ee3c-8314-4e58-a763-e450a37173ec,positif,negatif,False,bagus guna apa kalau ulang latih soal sini sayang pake pulsa kalau pake pulsa untuk anak anak kurang_cocok
+1000,5,aplikasi menarik,ac9c1f89-f24a-4346-9966-a49460770c4a,positif,positif,True,aplikasi tarik
+2181,1,Kepencet jawaban lain bang,8de0b674-7a6e-4416-ada8-4019197bd54d,negatif,negatif,True,pencet jawab bang
+2145,5,Sangat membantu dalam membuat asesmen,85d501bc-b809-4552-bb36-c03a3e318031,positif,positif,True,sangat bantu buat asesmen
+604,5,sigma,f31d9c3c-8d8c-4292-ad2e-40b54718dc4c,netral,netral,True,sigma
+608,5,dapat melatih otak,762e9432-42c0-4f93-9339-b06d8f5d93b9,netral,netral,True,latih otak
+565,5,seru banget jadi tambah ilmu dari pada di google malah bermasalah terus😡😡😡😡😡,c4f1c08b-51f6-4c96-b6cd-ef584c906c67,positif,positif,True,seru banget jadi tambah ilmu google malah masalah terus
+1575,5,ini sangat membantu saya di ulangan,dd4112b7-9810-4497-813d-33e66ea3fe20,netral,netral,True,sangat bantu ulang
+135,5,"MasyaAllah, bagus banget aplikasinya",7e7579b5-eca9-4411-9178-006cfa1a97b7,positif,positif,True,masyaallah bagus banget aplikasi
+2406,1,Dongo malah jadi fontnya malah jadi penyet bikin susah belajar aja,3a668290-d4e4-4836-88ec-3bbbbe653e47,negatif,negatif,True,dongo malah jadi fontnya malah jadi penyet buat susah ajar aja
+1606,5,Mantap sangat membantu dalam memberikan asesmen kepada murid murid saya🥰,2e569dcb-b84d-41ec-ae9d-01c3442bfe84,positif,positif,True,mantap sangat bantu beri asesmen murid murid
+1624,5,"Bagus, sangat membantu guru dalam penilaian di kelas",8a3996db-8920-4db4-9213-d96d7fd860b0,positif,positif,True,bagus sangat bantu guru nilai kelas
+2223,5,Bagus saya kelas 3sd sangat suka ini karena bisa membuat kemampuan belajar anak meningkat,5ff869bd-8fa3-4bb9-b5d7-3b72ef248ca9,positif,positif,True,bagus kelas sd sangat suka buat mampu ajar anak tingkat
+1909,5,Latihan soal sangat seruuuuu✨✨✨,c7f1fb71-730c-414b-8a14-4c18f98d80d0,negatif,netral,False,latih soal sangat seruuuuu
+2502,5,"Luar biasa, lengkap dan gratis",9535451d-ebf9-4b10-b026-3cc03bd16664,positif,positif,True,luar biasa lengkap gratis
+437,5,good good,c612fab6-81ec-4db5-b8f8-3a41befa0d95,positif,positif,True,good good
+2583,5,bagus :),cc80a4bd-cf30-4e20-b39f-319e11e9acf3,positif,positif,True,bagus
+400,5,"ya , aplikasi ini sangat bagus dan cocok untuk anak sekolah karena ini bisa membantu anak belajar dan. juga bisa mempersiapkan diri untuk ujian atau ulangan ini pengalaman saya .",9a2b3421-7935-4498-b1b9-13c15f5c65ef,positif,positif,True,aplikasi sangat bagus cocok untuk anak sekolah bantu anak ajar siap diri untuk uji ulang alam
+1591,5,Aplikasi yang bagus untuk belajar,e4cdb963-f122-4f25-9527-96a09379f244,positif,positif,True,aplikasi bagus untuk ajar
+2166,5,Bagus bangettttttttttttttttt,1da049b1-ab7a-47a4-9ef4-37db1866595f,positif,positif,True,bagus bangettttttttttttttttt
+250,1,sering eror,4c5dc06c-7364-4fc1-b2bd-e43d5e284666,negatif,negatif,True,sering error
+3050,5,Sippp bro buat belajar sekolah,b7ea9da5-bba0-421a-8961-7e2a839c38fa,positif,positif,True,sippp bro buat ajar sekolah
+3039,1,NGELAG TERUSS,adf51495-33f8-4bcd-b3ad-db62b3e89b0e,negatif,negatif,True,lag teruss
+970,5,"bangus ,,,tambah ilmu",c5a04198-0721-42da-8551-181523369624,positif,positif,True,bangus tambah ilmu
+2703,4,"Seru banget, selain menambah wawasan saya juga terhibur dengan adanya mim yang random",fc0bafb3-e76f-45f3-88d3-4e95d6422741,positif,positif,True,seru banget tambah wawas hibur ada mim acak
+2635,5,ppek,3bfbc315-d086-4673-9aed-f838bf8b5f0b,netral,netral,True,ppek
+1748,5,Bagus untuk media belajar anak,338b3898-5561-4758-8c4a-892700314acb,negatif,negatif,True,bagus untuk media ajar anak
+1986,5,Sangat bagus!,cea0aa11-c44f-4644-b5d2-2d3e60923e45,positif,positif,True,sangat bagus
+1228,5,Sangat bagusss cocok buat latihan terimakasih 💗🤍,27c9804c-2ebe-4cf1-8418-3f13d8a6f88f,positif,positif,True,sangat bagus cocok buat latih terimakasih
+2361,1,"aplikasi tak layak pakai bikin akun aja gagal bisa 10x , ga bisa bisa muter"" mulu",4d023486-83c6-4811-bae3-68ce25c3e8a0,negatif,negatif,True,aplikasi tidak_layak pakai buat akun aja gagal kali tidak_bisa muter mulu
+104,5,aku bisa belajar sepuasnya di sini,0419e052-3bae-4ec3-ae31-7008d5c318d2,positif,positif,True,aku ajar puas
+354,5,cukup bagus dan mudah dipahami 👍🏻👍🏻👍🏻,e5027851-6c75-40cf-8cfc-557ff936291e,positif,positif,True,cukup bagus mudah paham
+1847,5,hahahw,dc60ef53-c425-4610-ba02-184a53173092,netral,netral,True,hahahw
+399,1,"jelek saat masuk ke apk nya tiba² keluar sendiri dan itu bukan 1,2 kali udah ada 12 kali😑",956fc906-7811-48fb-9c1e-751b6ff46a44,negatif,negatif,True,jelek masuk aplikasi tiba keluar bukan_kali kali
+2750,5,Sangat memudahkan guru membuat soal,68f44bff-160c-4a39-894a-583ccdc353a0,positif,positif,True,sangat mudah guru buat soal
+487,5,Saya suka aplikasi ini! Tapi sayangnya untuk Guru Madrasah belum kebagian yang Gratis/Pro? yang di kasih hanya guru sekolah negeri saja!,79482c7a-9bd0-4125-9341-f2c727b631d0,netral,positif,False,suka aplikasi sayang untuk guru madrasah belum bagi gratis pro kasih guru sekolah negeri
+516,5,RESPEK YANG BIKIN INI💗💗💗💗💗🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩🤩🤩🤩🤩🤩🤩🤩🤩,7f47500c-6f9f-4563-957f-73857cd14701,positif,positif,True,respek buat
+223,4,sangat seruu,18ba3028-a152-4514-a39f-defcd076051f,netral,netral,True,sangat seruu
+162,1,Karena keren,4e82c500-daac-432c-bdae-c4e73d19b876,netral,netral,True,keren
+2607,3,Minimal ada ep ep lah,11ddc4e9-6037-44b3-985d-1f6c54179a45,negatif,negatif,True,minimal ep ep lah
+1587,1,Anjibg,9aad4a51-eb77-4d40-af9d-92df4a123bf5,netral,netral,True,anjibg
+2078,5,Dapat membantu siswa dalam kegiatan pembelajaran,ec9be54d-8c67-4e81-96e4-c42947457fb8,positif,positif,True,bantu siswa giat ajar
+1360,1,ga bisa dibuka aplikasinya 😡👎👎👎,bebc4bf1-344c-46fc-9a03-ead11ef0d701,negatif,negatif,True,tidak_bisa buka aplikasi
+626,1,banyak bugg ga bisa berjalan dgn baik,cbb29aa2-7f01-418e-b203-1e66fe05611a,positif,positif,True,banyak bugg tidak_bisa jalan baik
+2761,1,Aplikasi g 00 bbbb 1110. OGg,251d9621-ac50-43f8-9f7b-3659a311be76,netral,netral,True,aplikasi g bbbb ogg
+2058,5,Seru anjay,ed37d480-5ab3-4ffa-ae59-4537df94e5cb,positif,positif,True,seru anjay
+550,5,bagus banget.... muridku jd rajin latihan ulangan,cffd9d98-f70c-4f92-bc7f-b4a532a5eacd,positif,positif,True,bagus banget murid jadi rajin latih ulang
+2126,1,Jaringan bagus tp hanya di aplikasi ini yg disconnect. Aplikasi lemot ketika menjalankan kuis. Tidak user friendly.,e0cc30b1-a48e-4aef-9c89-8687ae61f1db,negatif,negatif,True,jaring bagus aplikasi disconnect aplikasi lot jalan kuis tidak_user friendly
+1058,5,"bagus banget soalnya banyak,kalo bisa di banyakin lagi ya materi nya sama di susahin soalnya",59e6f9e2-f88f-4f74-9c5b-7c20f9e23778,positif,positif,True,bagus banget soal banyak kalau banyakin materi sama susahin soal
+2589,5,Aplikasi sangat bermanfaat 😄,c2921955-358e-4294-944a-369c9d5fed95,positif,positif,True,aplikasi sangat manfaat
+2880,5,"Bagus. Coba kalau pembayaran bisa pakai gopay,ovo, dana, dll bukan hanya CC aja",f96d0281-eeab-48a4-831f-246b82d01900,positif,positif,True,bagus coba kalau bayar pakai gopay ovo dana bukan_hanya cc aja
+1753,5,Gooooooooddddd,cbb10618-d6ef-4329-956e-d7ccd291f455,netral,netral,True,gooooooooddddd
+2400,5,"Aplikasi nya bagus,jadi gampang belajar😁🙏🏻",cf414187-6483-44c3-bd24-e077eb3fa30a,positif,positif,True,aplikasi bagus jadi gampang ajar
+557,5,SENANG sekali saya bermain game iniiii,d857642a-9d87-44fa-9d25-72a9d1296f5c,positif,positif,True,senang sekali main game iniiii
+450,4,bagus sih di Adain aplikasinya tapi kalo main di aplikasinya gak dapet coin kalo main di situs dapet coin kan butuh buat beli skin update lagi biar bisa dapet coin,e78d672d-17cf-4ba0-a865-c1d65f6dc03a,negatif,negatif,True,bagus adain aplikasi kalau main aplikasi tidak_dapat coin kalau main situs coin kan butuh buat beli skin update biar coin
+2434,5,Aplikasi sangat 👍,51c35580-7de8-42bf-a5b3-da6b54dc1290,netral,netral,True,aplikasi sangat
+1169,5,Aplikasi nya bagus aku suka banget kalu kalian mau donlowt jangan ragu ragu tinggal pencet aja aplikasinya bagus banget ku kasih 5 bintang yang suka aplikasi nya tekan like ya teman teman.,5f9842d5-210a-4aaa-9b15-a41929b59a58,positif,positif,True,aplikasi bagus aku suka banget kalu kalian mau donlowt jangan_ragu ragu tinggal pencet aja aplikasi bagus banget ku kasih bintang suka aplikasi tekan like teman teman
+891,5,"love it, dpt ranking satu",7fe122ce-15e3-4991-be3c-39468a96cc78,netral,netral,True,love it ranking satu
+591,5,error bangettt,cd4c3e0c-9248-4e0e-867e-52b76f58b68a,negatif,negatif,True,error bangettt
+2178,5,Aplikasi mendukug pembalajaran,2cb033a9-f7cb-45a2-8b2e-2b7782825283,netral,netral,True,aplikasi mendukug pembalajaran
+2530,5,percobaan pertama langsung nagihh,47a934d1-bc9b-4c52-86c7-7f7de9db214e,positif,positif,True,coba pertama langsung nagihh
+853,5,Wah sangat bagus akibat itu saya suka gado gado,a6b1ba05-c3cd-401d-83e8-9d47a0c4958a,positif,positif,True,wah sangat bagus akibat suka gado gado
+1687,1,Nda bisa mulai dari awal,38f7525b-b8cf-4c2b-a28d-e06a47f4796c,negatif,negatif,True,tidak_bisa mulai awal
+1050,5,wau bagus ya,4706f1af-b75e-4f67-966e-58ff2943b7c7,positif,positif,True,wau bagus
+1260,5,Apikkkkk,0554c85a-286a-4f8c-9b1d-8405f72bc379,netral,netral,True,apikkkkk
+1074,5,mudah di gunakan,5ee33a0b-4a7a-4514-bbe3-c70561ee5495,positif,positif,True,mudah guna
+3,5,BAGUS BANGET KALO BUAT BELAJARR,8a9cd4cc-7bcb-4ccc-a592-dafca4561106,positif,positif,True,bagus banget kalau buat belajarr
+2232,5,Aplikasi ini cocok untuk mengerjakan tugas online,3675680e-9e9b-47e0-a2fc-02d0cd4f07af,positif,positif,True,aplikasi cocok untuk kerja tugas online
+2207,3,"Apk nya bagus, cuma waktu dipakai ada bug yang bermasalah sehingga apk tidak dapat dilanjutkan kembali, saya harap developer dapat memperbaiki bug nya, thanks °:3",1b27d901-453e-4ea4-a025-9deb5705d038,negatif,negatif,True,aplikasi bagus cuma waktu pakai bug masalah aplikasi tidak_dapat lanjut harap developer baik bug terima kasih
+1966,5,Game nya seru,1b0161da-9f91-4b6c-93ea-054ec6534953,positif,positif,True,game seru
+1759,5,"Thanks👍, it's good",93a19036-eb5d-4257-a9ea-a601bc8a4c49,positif,positif,True,terima kasih it s good
+645,5,hmm seru,02020e87-e987-488a-84a7-ae67d782ed42,positif,positif,True,hmm seru
+562,5,bagus untuk anak anak dini,f87a1e00-78c5-426e-a813-5125dc6a503e,negatif,negatif,True,bagus untuk anak anak dini
+2816,5,gila bagus banget pengen main quizz setiap hari:)))),9ac83a67-e482-49f2-9d0d-e9a337e5ddfb,positif,positif,True,gila bagus banget ken main quizz hari
+549,5,keren!,4b7feee0-03e5-41d8-910d-953b2de0a1a8,netral,netral,True,keren
+3014,3,lagging,86e96d29-8069-46bb-a8ed-bd951f480b3c,negatif,negatif,True,lag
+1138,5,Apk seru banget ngebuat jawab soalnya kayak sambil main geme,defd63c1-39f3-4e07-9b8e-0206496aff71,positif,positif,True,aplikasi seru banget ngebuat jawab soal kayak main geme
+2601,3,Sering banget lemot....masa lebih cepet dari web nyaa tapi so far sangat membantu belajar,7abab008-5b41-4cd5-8c6c-5077b05818f4,negatif,negatif,True,sering banget lot masa lebih cepet situs nyaa so far sangat bantu ajar
+2784,5,Sangat membantu untuk meningkatkan pengetahuan,803b3909-ae8d-47e7-86ef-fe0a6d02c597,positif,positif,True,sangat bantu untuk tingkat tahu
+93,5,Memakai Quizizz Aku menjadi lebih pintar,e41d5910-4a34-4734-93cf-217f42636134,positif,positif,True,pakai quizizz aku jadi lebih pintar
+2929,1,ini aplikasi gk mendukung banyak bug tadi saat mencoba pertanyannya nug dan tk dapa ngeload lagi,184a7720-aac2-441a-9208-1e89f0621d97,negatif,netral,False,aplikasi tidak_dukung banyak bug tadi coba pertanyannya nug tk dapa ngeload
+2311,1,Teman saya curang saat bermain,fac7a9d4-ce8b-41f7-b765-36473b5559d0,negatif,netral,False,teman curang main
+238,5,aplikasi ini bisa membuat ku memikir lebih mudah dari sebelumnya aku suka aplikasi ini😻,7bbcd04d-ced5-4dc5-969a-7304cdea29cf,positif,positif,True,aplikasi buat ku pikir lebih mudah belum aku suka aplikasi
+2534,5,Memberikan pengalaman menarik untuk guru dan peserta didik,0f43f005-ae70-4863-a824-032c38d1204f,positif,positif,True,beri alam tarik untuk guru serta didik
+2809,5,sangat bagus aplikasi ini 👍🏻,06b27f4e-c1fc-4f4b-9eef-80e03e7d3431,positif,positif,True,sangat bagus aplikasi
+1549,2,"Untuk aplikasi ini sangat bagus, cuma saya saat login itu sangat lama. Untuk developer perbaiki aplikasi ini ya. Terima kasih 🩷🩷",7e6040f6-52c9-4604-9fd7-b5f2aebd96f9,positif,positif,True,untuk aplikasi sangat bagus cuma login sangat untuk developer baik aplikasi terima kasih
+47,5,"kwren bangett,bisa akses dan kerjain beragam latihan soal pastinya ngebantu banget si",03d1fe86-5997-436c-aa7c-09a83a44b01a,positif,netral,False,kwren bangett akses kerjain agam latih soal pasti ngebantu banget
+3040,4,Di laptop guru tidak ada saya,b78ea9d9-3a8e-4930-9d9d-f21a11d60660,positif,positif,True,laptop guru tidak_ada
+2976,5,game,ee831691-9eab-4688-89af-f9a95f60d431,positif,positif,True,game
+2101,5,Membantu anak saya untuk belajar,5f6658cc-6357-4e6c-a61c-a3cbc4f1f437,negatif,negatif,True,bantu anak untuk ajar
+906,5,gila keren bet dah nih apk,5afb086f-6b34-4f6b-a65b-381981531952,negatif,negatif,True,gila keren bet dah aplikasi
+971,5,"bagus bangett skrng udh jarang banget bug atau lag, muluss lancar jaya, apalagi skrng lucuu gituu ditambahin karakter karakternyaa",50fdaaf4-03cc-4e0f-a0e8-b98ad00b5852,negatif,negatif,True,bagus bangett sekarang jarang banget bug lag muluss lancar jaya sekarang lucuu gituu ditambahin karakter karakternyaa
+2077,5,Mantap kern kern bagus,ceb194a1-d69e-4c07-8880-62fb5e4313ee,positif,positif,True,mantap kern kern bagus
+2038,5,membantu dalam belajar 🤍,e18875de-bf81-4565-8362-590970bcd471,netral,netral,True,bantu ajar
+1477,3,Its so fun with me😊,de822578-ffb3-4268-b8b2-f6ddf2ba0752,netral,netral,True,its so fun with me
+235,5,aplikasi sangat membantu agar belajar lebih giat lagi,a32a2852-378a-4acf-b987-174c1f93d1c5,positif,positif,True,aplikasi sangat bantu ajar lebih giat
+734,5,"seneng, bikin deg²an jd penasaran",96e4d4ba-dc9f-470c-9a7d-d9b6b08a94a9,negatif,positif,False,neng buat deg an jadi penasaran
+2800,4,Lama download nya,20b13f3c-dc15-4eb3-9e3c-547e03cce580,netral,netral,True,download
+668,5,sangat seru,1b830d81-df83-4f4c-9848-9c6b02ff8e0e,positif,positif,True,sangat seru
+1320,5,aplikasi yang bagus buat penilaian siswa,99a02b69-1f0a-4b6f-b2ed-9974ded47842,positif,positif,True,aplikasi bagus buat nilai siswa
+2216,1,"Ngelag, soal tidak keluar, jadi dapat nilai rendah, mau pencet keluar kuis pun dak bisa, terpaksa keluar aplikasi",9e848bac-67b1-4192-85f9-4635dbe2f41a,negatif,negatif,True,lag soal tidak_keluar jadi nilai rendah mau pencet keluar kuis dak paksa keluar aplikasi
+1637,5,Mantap jaya,e560e566-7e4e-41bc-8af2-9d8cb8ebb03a,positif,positif,True,mantap jaya
+440,5,Quizizz Menggunakan Kalkulasi Dan Nomor Matematika,b0a2c2fe-a90e-4fb2-84a5-fe115f3eeca3,positif,positif,True,quizizz guna kalkulasi nomor matematika
+2305,5,Aku pintar terima lasih ikwan,45337003-2c66-49e5-8104-c2f65e74df8f,positif,netral,False,aku pintar terima lasih ikwan
+2602,4,Udah bagus tapi masih banyak bug seperti koneksi internetku udah Bagus bagus tiba-tiba suruh koneksi ulang,b3e1033f-8b7c-4172-bfec-d20390aefdf4,negatif,negatif,True,bagus masih banyak bug koneksi internetku bagus bagus tiba tiba suruh koneksi ulang
+1188,5,bikin kuis menjadi sangat menyenangkan dan gak gitu gitu ajaa recommended banget buat didownload,68c8eaf3-23a1-45fd-90d7-93f3cc877330,netral,positif,False,buat kuis jadi sangat senang tidak_begitu ajaa anjur parah buat didownload
+2732,1,Gatau lah 🗿,136d379b-8b6b-47d6-8330-bbe6b991784b,netral,netral,True,gatau lah
+2975,5,Membantu proses pembelajaran,e554c816-dde4-4d35-8fd9-63a2e170c936,positif,positif,True,bantu proses ajar
+1711,5,Bagusss Miss ku juga waktu istirahat semua kelas mainin inii😻😻😻,fe7864b7-3e22-4706-ab16-16679c335f6a,negatif,negatif,True,bagus miss ku waktu istirahat semua kelas mainin ini
+1764,5,Cool ;),6e187282-844a-436f-810f-92316c4f814a,positif,positif,True,cool
+1535,5,"Ngebantu bgt buat belajar, saya sudah menggunakan quizizz dati 2019. Sangat membantu",749f23f4-4c76-48a3-ac6b-accba4a41768,positif,positif,True,ngebantu banget buat ajar selesai guna quizizz dati sangat bantu
+2494,5,Very helpfull,af96a5aa-fa33-47e7-94e2-cacb5c5cd2c1,netral,netral,True,very helpfull
+1526,5,Asikk,08d4376b-b0a0-4a37-a795-7dca802e5619,netral,positif,False,asikk
+1749,5,Sangat membantu menghidupkan kelas saya,94056df3-4d16-492f-aefb-38bec603de6a,negatif,netral,False,sangat bantu hidup kelas
+2488,5,Gooddes,938625e9-0715-4786-9daa-fab43290369e,netral,netral,True,gooddes
+1880,5,Bagussssss,853d8cb4-bdc0-4205-aaea-6721261a6df8,netral,netral,True,bagussssss
+2795,5,Sangat membantu dalam sayq belajar,94f7b966-e016-44d0-880c-1031918617fd,netral,netral,True,sangat bantu sayq ajar
+2525,5,Bermanfaat dan seru,f5cbe980-679d-40b6-9819-fb8d607eabb3,positif,positif,True,manfaat seru
+110,5,"mantap, i love quizizz, tiap ulangan pake ini gk pernah belajar buka buku, pasti liat latihan soal di quizizz biar cepet paham 😘",4bccb13f-701f-4265-b98a-5f7fe213aad2,positif,positif,True,mantap i love quizizz tiap ulang pake tidak_pernah ajar buka buku liat latih soal quizizz biar cepet paham
+1258,3,"aplikasi nya seru , tapi kurang menarik kurang simple gitu , kadang suka ngelag dam ngebug, tolong diperbaiki , intinya tolong ditingkatkan lagi",e90f2b44-fc92-46c4-8063-70a43cd6667d,negatif,positif,False,aplikasi seru kurang_tarik kurang_simple kadang suka lag dam ngebug tolong baik inti tolong tingkat
+2836,5,"Aplikasi nya bgs,, tiap ulangan pake hp pasti pake aplikasi ini,,, pokoknya bagus lahh",5ec0b787-0774-4df9-93ce-f5410db0f121,positif,positif,True,aplikasi bgs tiap ulang pake hp pake aplikasi pokok bagus lahh
+3016,5,"aplikasi ini bagus banget sih bisa membantu mempelajari ulang pelajaran yang ada disekolah, jadi kita lebih faham sama materi yang sudah dijelaskan guru saat disekolahan",e03e06d3-e431-48e7-a53d-ae9da59aedd5,positif,positif,True,aplikasi bagus banget bantu ajar ulang ajar seko jadi lebih faham sama materi selesai jelas guru sekolah
+2045,5,Bagus buat belajar saya sukaaa,5b31809a-e3e9-4b0b-a6c0-e923c28bffe5,positif,positif,True,bagus buat ajar sukaaa
+2543,5,bagus banget untuk belajar,3dd483ed-7e09-48e1-80b1-4a5001512045,positif,positif,True,bagus banget untuk ajar
+2410,5,"Mengerjakan soal menyenangkan bagi peserta didik,quizziz pastinya",44913937-b25a-4dfe-ad62-7fa64de0e678,positif,positif,True,kerja soal senang serta didik quizziz pasti
+1187,5,"Gila,sih keren banget sangat menunjang dalam hal pembelajaran praktis dan mudah digunakan dimana dan kapan saja",31a63f17-28c9-4348-9da1-ef1fb2d3678f,positif,positif,True,gila keren banget sangat tunjang ajar praktis mudah guna kapan
+672,5,bagus bgt dan seruuu,ef25b769-4be8-4bed-b9ac-f7e7a2e8dd14,positif,positif,True,bagus banget seruuu
+62,5,aplikasi ini bagus untuk belajar dan saat belajar menjadi tidak boring karena ada meme yang lucu,9080eaa5-f0cf-4627-ad93-6c77ecb26ed8,positif,positif,True,aplikasi bagus untuk ajar ajar jadi tidak_boring meme lucu
+2297,5,Great 💯,ab2c72f7-4afb-452a-806f-86e8f1c74338,positif,positif,True,great
+1189,5,Gacorrrrr menyala quziz,35b49d9c-f758-4af0-a29e-41e0122af631,negatif,netral,False,gacorrrrr nyala quziz
+569,5,"saya pengen pintar, makanya dolowoad aplikasi ini semoga bagus yaa",1b55d21e-5946-42ef-80a4-5f9b5ec5332c,positif,positif,True,ken pintar makanya dolowoad aplikasi moga bagus yaa
+1218,5,Membantu guru dalam pembelajaran hybrid,a8c3f92f-c134-40d3-a52d-a422f436958e,positif,positif,True,bantu guru ajar hybrid
+98,5,so excellent 👍,a70d34a2-10b8-4a41-aa11-2f1deb791621,netral,netral,True,so excellent
+1958,5,"Meskipun Jawabannya Salah Dan Pertanyaannya Membingungkan, Saya Merasa Aplikasinya Sangat Bagus",8d10c596-4bec-4480-bc85-34311b1b02fc,negatif,negatif,True,meski jawab salah tanya bingung rasa aplikasi sangat bagus
+1205,5,Bagus bgt,0e4f9f5f-b56d-4e2b-8381-c5eb67fffd1f,positif,positif,True,bagus banget
+1580,5,Kuis ini sangat menyenankan bagi ku aku dapat belajar tentang kuis guru kami juga menggunakan kuis jadi aku beri reting 1-100,faa4be03-ffcc-4ae3-8d33-c5f584210b9b,positif,positif,True,kuis sangat nan ku aku ajar kuis guru guna kuis jadi aku beri reting
+1874,5,Bagus kalau dipakai buat ulangan,d17eb2e6-ab93-4251-b1a4-a0efc8f6b96b,positif,positif,True,bagus kalau pakai buat ulang
+1304,5,Sangat bermanfaat untuk KBM,b2f81477-4fa7-484e-bd81-28c9b43c8897,positif,positif,True,sangat manfaat untuk kbm
+1100,5,Sangat mudah dan praktis cocok untuk KBM ( kegiatan belajar mengajar) kreatif menyenangkan,8db29e0b-eb2e-46fb-a0b7-23bbb6e68db7,positif,positif,True,sangat mudah praktis cocok untuk kbm giat ajar ajar kreatif senang
+1142,5,GG gw jadi pintar bgt,4866d068-2d2a-4451-85cc-a3395439d0e9,positif,positif,True,gg jadi pintar banget
+2614,5,Bisa membuat kita menjadi lebih pintar,383b7752-7f6b-40f8-a64b-f649f8c026b1,positif,positif,True,buat jadi lebih pintar
+1246,5,Bagusszssssssss,51e08c7b-f3ab-424f-a70a-08a511a08a76,netral,netral,True,bagusszssssssss
+1153,5,Terus ditingkatkan lagi ya. Agar ga ngebug,b3f70ccd-3a29-484c-80ff-7fa3c09b67a7,positif,negatif,False,terus tingkat tidak_ngebug
+875,5,bagus banget aplikasinya membantu banget kalau lagi nyari latihan soal,736c8f40-41ea-4e67-bf5a-ce4c03bc064f,positif,positif,True,bagus banget aplikasi bantu banget kalau nyari latih soal
+1505,5,Suka sama materi nya lengkap,7197f211-3bf5-497b-8e05-5cd5574bd8c2,positif,positif,True,suka sama materi lengkap
+934,5,super duper bagus buanget 😘😍..,fb73ceab-3d2d-4f02-acfa-ec68401e745b,positif,positif,True,super duper bagus buanget
+67,5,"bagus buat quiz mengasah kepintaran dan bagus, aplikasinya berkualitas wajib diterapkan di semua sekolah",88569653-ae75-46f3-be58-bc3057b03fbf,positif,positif,True,bagus buat quiz asah pintar bagus aplikasi kualitas terap semua sekolah
+1419,5,Karena sangat bagus,44568710-3985-4bc9-958a-1ce211833f85,positif,positif,True,sangat bagus
+1882,5,Dia ma! Gajarkanku ipas dan matematika,e9b2fef8-037d-4742-aa2c-5f2d5b3f2428,netral,netral,True,ma gajarkanku ipas matematika
+819,5,Sangat membantu proses belajar.,f53d2758-cc19-4dc7-82af-dc2588a5dbce,positif,positif,True,sangat bantu proses ajar
+1486,5,Bagusssss terimakasih quizzz,5262090c-ff88-4efb-9b57-56bb05851409,positif,positif,True,bagusssss terimakasih quizzz
+131,5,suka sekaliii,8a3591d0-db7a-430b-a0cb-602c25306b81,positif,positif,True,suka sekaliii
+2553,5,Aplikasi yang bagus dan saya suka dengan tema nya,1a3a7b27-c839-416b-8dfd-f96dc1f33cdf,positif,positif,True,aplikasi bagus suka tema
+2548,5,Sangat membantu dalam mengasah pengetahuan,9cc93a1f-9486-4994-8efe-5d5baba2ed0b,negatif,negatif,True,sangat bantu asah tahu
+2417,4,Leg,cde62242-e85e-4b75-a185-679019f3c3d7,negatif,netral,False,leg
+1889,5,Menyenangkan bagi murid,5cd70956-05d9-4bad-8e40-ee3859f5b6fa,positif,positif,True,senang murid
+65,5,membantu guru dalam membuat kuis dan soal dengan format lebih menarik. so useful,c67569c6-928a-45eb-8b18-60bed98cd504,positif,positif,True,bantu guru buat kuis soal format lebih tarik so useful
+1553,5,Bagus banget gambarnya jadi asik deh nggak malas belajar lagi cocok ini buat orang yang tidak suka belajar bagusss banget Quizizzz dan dapat juara 1 terusss!!!,d1b56d03-6ee3-492e-b297-f9e80c1754fb,positif,positif,True,bagus banget gambar jadi asik tidak_malas ajar cocok buat orang tidak_suka ajar bagus banget quizizzz juara terusss
+1219,5,Sangat bagus dan menyenangkan,49e0df12-ac38-4d46-8fb4-4317d2acc13b,positif,positif,True,sangat bagus senang
+2926,1,"Masih sering lag,jawaban gw ga ada yang kekirim",4397785c-f67a-4ada-b654-fc9dcce7844c,netral,negatif,False,masih sering lag jawab tidak_ada kirim
+792,2,"hai quiz, ak suka bgt vitur qbit-nya. tapi, kenapa skrang setiap selesai quiz, ga dapet koin? ¤~¤ kan jadi gabisa buat borong. terus, setiap buka aplikasi selalu disuruh login lagi login lagi. jadi, riwayat quiz juga banyak yang ilang ¤~¤ AYO QUIZ PERBAIKI ▪︎~▪︎ I!!",f999e48c-1910-4997-936e-7c89d708b733,negatif,positif,False,hai quiz ak suka banget vitur qbit skrang selesai quiz tidak_dapat koin kan jadi tidak_bisa buat borong terus buka aplikasi selalu suruh login login jadi riwayat quiz banyak ilang ayo quiz baik i
+1322,5,Aplikasi yang memudahkan guru👍,4ffd0184-135a-4457-abb3-2fe7bdc3f886,positif,positif,True,aplikasi mudah guru
+2757,5,"Pliss apk nya bagus bgt,setiap klok aku ujian tu membantu bgt....untk nambah² pengetahuan",67b43cbc-6a2b-4e55-9152-57ca023aba0f,positif,positif,True,tolong aplikasi bagus banget klok aku uji bantu banget untk nambah tahu
+598,1,"semenjak afiliasi sama wayground jadi ribet di perizinan, login, wifi, dll. ""harap matikan vpn.."", aku pake wifi dikira pake vpn, gimana solusinya?",4fc283d6-30c5-4bd9-828e-b8d74ce642fc,negatif,negatif,True,semenjak afiliasi sama wayground jadi ribet izin login wifi harap mati vpn aku pake wifi kira pake vpn bagaimana solusi
+2249,5,"bagus batttt deh,buat aku jadi dapat ranking 1💥💥",68f4d025-5225-4935-8776-6115e081dd8f,positif,positif,True,bagus batttt buat aku jadi ranking
+171,5,sangat bagus dan menyenangkan untuk belajar sampai sukses,9b00f661-d8b2-4313-bcd6-cd56e691a420,positif,positif,True,sangat bagus senang untuk ajar sukses
+1563,5,berguna bgt buat ngasah kemampuan,16a9afcb-b0d0-4068-a161-85e7baf8dc3a,positif,positif,True,guna banget buat ngasah mampu
+1607,5,dapatt beljarr lebih praktis,8363410d-1828-4cbd-bacb-9a84a7d25ba4,positif,positif,True,dapatt beljarr lebih praktis
+2347,5,Goodlah,cd198937-e753-491d-871b-fbe1cc50b546,netral,netral,True,goodlah
+579,5,membantu saya,7861cba8-13fe-4b1f-84f9-6bd8788e2617,netral,netral,True,bantu
+1741,1,Avatar yg bisa dibeli udh gaada,cd2f4977-d96c-4308-b4de-596c7ca03c82,negatif,netral,False,avatar beli gaada
+2358,5,Bagus pas update langsung jernih dan huruf huruf nya jelas,03811da7-8f8a-4bf4-a769-56ab4d9ee74b,positif,positif,True,bagus pas update langsung jernih huruf huruf jelas
+702,5,"sangat menyenangkan, membuat semangat dalam pembelajaran",8c231c21-a6fc-45a1-a486-b9536e89596e,positif,positif,True,sangat senang buat semangat ajar
+2897,5,Aplikasi ini sangat bagus dan mempermudah saya untuk belajar lebih luas lagi.,496d1f2f-4d18-4448-b8a9-8e33f533a264,positif,positif,True,aplikasi sangat bagus mudah untuk ajar lebih luas
+2992,5,Ini sangat berguna untuk mengetes pengetahuan ansat,2d867a5d-7d10-450b-addf-3c745e5b10d5,positif,positif,True,sangat guna untuk ketes tahu ansat
+950,5,nice to Learning English,9efdcd12-e60f-45f4-9637-f9d6ba807a2c,positif,positif,True,nice to learning english
+378,5,Sangat membantu belajar anak saya,4eb50b40-d2a8-45f2-8e12-9d5a9ba478af,negatif,negatif,True,sangat bantu ajar anak
+2881,5,"Penggunaannya efisien sekali, love",98302598-fab7-44b5-a5af-61b5851fc51f,positif,positif,True,guna efisien sekali love
+2937,5,Mantap bosku,ef86a3b0-11a4-4ac1-9202-ce00232f58c8,positif,positif,True,mantap bos
+1190,5,Aplikasi guna buat belajar di sekolah,bc0cb499-187b-4bca-89ac-9cfdaecef2ac,positif,positif,True,aplikasi buat ajar sekolah
+386,5,no komen sih,9b7e485e-1eb2-4558-a631-96930ae015f5,negatif,netral,False,no komen
+1461,1,Why i cant share my quiz...no start button when i share my quiz,98195c25-b8d6-406a-a53a-33cd0ec3779d,negatif,positif,False,why i cant my quiz no start button when i my quiz
+2215,5,Lebih asyik dan waktunya juga sangat cukup,ed9e6895-b061-4610-a98c-d9b54e6929ed,negatif,negatif,True,lebih asyik waktu sangat cukup
+2575,5,Sangat membantu kegiatan belajar,8db1ed3e-edb0-4dbf-a468-ce2a69e65be8,netral,netral,True,sangat bantu giat ajar
+675,5,wow game sangat keren,8868f0ec-ffc7-4cbc-9b8d-72615a1e0f0c,positif,positif,True,wow game sangat keren
+1945,5,seru banget 😀😀😀,c4234a92-f35b-41a1-a40d-ae189ad53545,positif,positif,True,seru banget
+1014,1,"gajelas quiziz, sering bgt eror udah cape cape buat 1 jam malah gbs di akses sama yang lain padahal udah coba cari solusi apa coba",bf1d6266-2148-4538-ba3b-939ec0987bfe,negatif,negatif,True,gajelas quiziz sering banget error cape cape buat jam malah tidak_bisa akses sama padahal coba cari solusi apa coba
+157,5,the greatest idea ever,a5d6cc42-0e31-415b-8089-602daaa9cb2d,netral,netral,True,the greatest idea ever
+1551,5,Sangat bagus quiz ini. Memudahkan guru dan siswa dalam membuat pertanyaan.,2d2b0631-6414-4c11-971c-faf317d531f6,positif,positif,True,sangat bagus quiz mudah guru siswa buat tanya
+815,5,sangat membantu untuk pembelajaran untuk asesmen dalam belajar,96b3d5b4-f5c6-44fd-afb0-6fc419cd666d,netral,positif,False,sangat bantu untuk ajar untuk asesmen ajar
+2118,5,Rawr,5e0fe17a-3f83-4f11-a7f9-51aea05f557e,negatif,netral,False,rawr
+460,1,sejak jadi wayground apk mya jadi gak bagus sistemnya lag parah... 😐 kecewa parah,7c6233b9-ee59-498a-9f93-240fd7949c09,negatif,negatif,True,sejak jadi wayground aplikasi mya jadi tidak_bagus sistem lag parah kecewa parah
+1172,5,Bagus sangat bermanfaat,aa74dd27-17cd-4d86-901b-a0eb2ffc631c,positif,positif,True,bagus sangat manfaat
+2690,5,pokoknya ini bagus bgt,82596d6d-99b7-437a-a630-37e243cc4e70,positif,positif,True,pokok bagus banget
+745,5,bagus gk ada kata/komentar ini sangat baguss!!,7f33def2-023c-4442-b756-62ef0d77fff0,netral,positif,False,bagus tidak_ada kata komentar sangat baguss
+2815,5,Soalnya bagus dan menarik,6c281836-8125-4df1-9ecd-e4dca4330c83,positif,positif,True,soal bagus tarik
+2687,4,Terimakasih semoga makin keren,8171c430-e962-4e55-bebf-590fdf363b68,positif,positif,True,terimakasih moga makin keren
+1893,5,Sangat asi,4917f002-d0ce-4366-8155-9e6977f9d2be,netral,netral,True,sangat asi
+1159,5,Bagus dan seru banget loh,a896321e-5a03-4824-add4-86e7e218f253,positif,positif,True,bagus seru banget loh
+2587,5,Kerennnn sangat membantu,7946feb8-8609-47a8-b5bb-da2afc8fd4b9,netral,netral,True,kerennnn sangat bantu
+922,5,"sangat bagus untuk dipelajari lengkap simpel gratis pula paket komplet dah satu pesan untuk quiziz tunjuk terus di tingkatkan, ya👍👍👍😎",40d23c9a-e511-4495-bf7f-f7856c5fb669,positif,positif,True,sangat bagus untuk ajar lengkap simpel gratis paket komplet dah satu pesan untuk quiziz tunjuk terus tingkat
+1961,4,bagus tapi sering error,f234cd42-9d2c-4922-9c01-b095531975b4,netral,negatif,False,bagus sering error
+879,5,epep itu bagus,fc12dfbd-531c-4a12-a873-3990da2bf0d8,positif,positif,True,epep bagus
+2985,5,Buat main dan belajar bagus bgt ada boster nya enak buat naik peringkat,83414915-041c-48b5-9e6e-234d9fa5fbf8,positif,positif,True,buat main ajar bagus banget boster enak buat naik peringkat
+548,5,yeee,5b497e4f-27cb-40ff-b5f6-1e650e12dfc5,netral,netral,True,yeee
+2773,5,"Cocok untuk mengasah otak dan kemampuan,animasinya juga keren,gak ngebosenin juga🫰🏻",8623c35c-f222-49c0-978a-e8a4d859853b,negatif,negatif,True,cocok untuk asah otak mampu animasi keren tidak_ngebosenin
+2554,5,Ini bagus banget untuk belajar aku ini udah memasuki akun Google dan ini bagus banget aplikasi bisa buat belajar dengan teman-teman bisa juga aku sendiri mainnya dan bisa juga ngebuat itu apa sih membuat soal biar bisa teman kita menjawab,d5ff8ef3-e940-430e-b7f8-0aef028fc034,positif,positif,True,bagus banget untuk ajar aku pasuk akun google bagus banget aplikasi buat ajar teman teman aku main ngebuat apa buat soal biar teman jawab
+2356,5,Mantap bisa mengembangkan bakat saya dalam bidang IPA 🤓,94c3f328-ea7b-4ba1-ad13-c3cd6d43e633,positif,positif,True,mantap kembang bakat bidang ipa
+680,5,sangat berguna utk pembelajaran,c9059fad-f3fd-4c6c-a8f8-d31ed43e2cae,positif,positif,True,sangat guna untuk ajar
+547,1,saya tidak bisa mendownload karna data saya habis,9c22b643-64b7-407a-b657-872658961f9e,negatif,negatif,True,tidak_bisa mendownload karna data habis
+2825,5,Bagus membantu saat belajar,bff387b5-7512-4545-88ca-b22faef32f16,positif,positif,True,bagus bantu ajar
+1060,5,"aplikasi ini sangat baik kepadaku. aku jadi bisa belajar meskipun mudik. Pergi ke pasar beli pepaya, Jangan lupa singgah sebentar. Ulasan terbaik takkan sia-sia, Ilmu bertambah, makin pintar terima kasih aplikasi kuis. tingkatkan kualitas aplikasi 🤩🤩",cc68dcfb-3631-4cee-aa97-cd6a6d0cd612,positif,positif,True,aplikasi sangat baik kepada aku jadi ajar meski mudik pergi pasar beli pepaya jangan_lupa singgah sebentar ulas baik tak sia sia ilmu tambah makin pintar terima kasih aplikasi kuis tingkat kualitas aplikasi
+2499,5,Sangat membantu proses evaluasi di kelas. Dan anak2 suka,6370079c-094c-4248-8cd3-5827b6a9624a,negatif,positif,False,sangat bantu proses evaluasi kelas anak suka
+71,1,aplikasi anehhhhh,84eafea8-fda4-4233-b5a4-c83090d8527a,netral,netral,True,aplikasi anehhhhh
+405,5,seru seru-seru bagus sekali,d1037322-aa52-49d5-907a-008721bd2db7,positif,positif,True,seru seru seru bagus sekali
+2577,5,Sangat membantu proses evaluasi,fd8b6b03-68c9-439f-ae02-612e6b323fdd,positif,positif,True,sangat bantu proses evaluasi
+206,5,aplikasi yang menarik,d553558b-7d22-4718-9ba5-f17ac4e8a86a,positif,positif,True,aplikasi tarik
+689,1,BUG PARAH GILAAAAA,069713f5-b996-46b4-8c27-65782d1960c3,negatif,negatif,True,bug parah gilaaaaa
+2364,5,bagus bangett suka banget buat belajar,f8ec5460-7c5c-4723-896d-43470c3ea607,positif,positif,True,bagus bangett suka banget buat ajar
+2416,5,Apk quizizz ini seru banget dan juga setiap kali jawab pertanyaan tu pasti ada lagu yang bikin santai ✨,1a095554-aaf4-4c94-8748-fa5d8cd8820f,positif,positif,True,aplikasi quizizz seru banget kali jawab tanya lagu buat santai
+2997,5,Menarik dan sangat membantu guru,379ec0cd-817d-4ea7-b109-18e5d9cd1fb5,positif,positif,True,tarik sangat bantu guru
+339,5,mantapppp,560aec7f-6b80-444a-91e2-b3fec9c6a512,netral,netral,True,mantapppp
+1629,5,"Bintang 10 nya mana,,bagus ni app",6c9443fa-d99f-4190-8aaa-895d5d1e8e5d,positif,positif,True,bintang mana bagus aplikasi
+95,1,"app jelek, masa bener di salahin. aneh",50208bff-fc72-42f3-babf-488cee72ad2a,negatif,negatif,True,aplikasi jelek masa benar salahin aneh
+551,5,sempurna,9b335254-aa58-43e2-9f8f-3133dad22f8e,positif,netral,False,sempurna
+2692,1,"APLIKASI LEMOT, GAMPANG KEPENCET, TOLOL BANGSAT",0b6e0e24-faa9-4661-8667-40ab7ffaeab8,negatif,negatif,True,aplikasi lot gampang pencet tolol bangsat
+2643,1,Bikin hp ngelek tidak ramah bintang satu,f5e3648b-cede-4769-83a8-9c028f39c793,negatif,negatif,True,buat hp ngelek tidak_ramah bintang satu
+1005,5,mengapa sekolah Madrasah tidak ada di daftar?,0af7a434-9b63-4f26-ad05-ca8ba8845acc,netral,negatif,False,sekolah madrasah tidak_ada daftar
+691,3,"a new name, a new price of yearly subscription, from Rp. 380.00 becomes more than Rp. 800.000 😭😭",186694e1-f29f-44c9-85a3-1487bc7ba47a,netral,netral,True,a new name a new price of yearly subscription from rp becomes more than rp
+1990,5,MANTAPPSSSSS 🤩🤩🤩🤩,5ea822d7-dce6-4c61-bcd1-67ec1aae51d2,netral,netral,True,mantappsssss
+3023,5,nice experience,ed14cc52-e09d-4e0d-8992-852f06b42988,positif,positif,True,nice experience
+2567,5,Saya suka bermain ini karena bisa belajar,e772e444-eb30-4fa6-ba3b-34965657510c,positif,positif,True,suka main ajar
+1770,5,Paling terbaik,52460528-a78f-49cb-8e34-0efbe106c43b,positif,positif,True,paling baik
+2832,5,"bagus bangett, latihan soalnya banyak masuk di ulangan harian maupun uas❤️❤️",3dabd2f9-b4c4-4224-b261-79e8ff4a756f,negatif,negatif,True,bagus bangett latih soal banyak masuk ulang hari maupun uas
+2739,5,Sya menggunakan aplikasi ini untuk belajar,356677ff-4242-4f6d-aac3-2238831e23d4,netral,netral,True,sya guna aplikasi untuk ajar
+1108,1,"gara"" quizizz saya harus hapus roblox! 😡 udah gitu apknya sering ngelag lg😡",998a4820-23ff-4596-b2ba-4b66c11c8048,negatif,negatif,True,gara quizizz harus hapus roblox apknya sering lag
+867,5,"JANGAN MAU KALAU KALIAN DI SURUH ULANGAN ATAU KERJAIN SESUATU YANG MENGHASILKAN NILAI DI APK ATAU WEB INI ,CAPE BANGET ASLI NGERJAIN SOAL DISINI LAMA LAMA ,PAS DAH RANK POSISINYA AGAK TINGGIAN BISA DI SPAM SERANGAN OLEH USER LAIN . UDAH GITU POWER UP GA JELAS. SAYA KASIH BINTANG 5 BIAR KALIAN BISA LIAT DAN BIAR KOMEN SAYA TIDAK TERPENDAM DI BAWAH .",abfe3c6d-6d16-4e86-bdb4-71cfcc4525c5,negatif,positif,False,jangan_mau kalau kalian suruh ulang kerjain hasil nilai aplikasi situs cape banget asli ngerjain soal sini pas dah rank posisi tinggi spam serang user power up tidak_jelas kasih bintang biar kalian liat biar komen tidak_pendam bawah
+2517,5,Sip mantap,0d5592bf-5ab3-429c-85d1-6ecc9a5e273c,positif,positif,True,sip mantap
+222,5,berguna banget ˃͈◡˂͈,d0fd7d55-6efd-4e23-98d4-191f17a8024b,positif,positif,True,guna banget
+2986,1,"Ulangan saya dapat nilai kecil,tidak mantap,tidak camkoha,tidak gacor,nanti kalo ada perbaikan saya kasih bintang 5",4a329cb3-cd19-4341-bd8e-98964512dd03,positif,positif,True,ulang nilai kecil tidak_mantap tidak_camkoha tidak_gacor kalau baik kasih bintang
+446,5,"membantu untuk belajar,download sekarang!",0c3afdc0-b3a3-444e-99cb-d6c734abba5e,netral,negatif,False,bantu untuk ajar download sekarang
+2120,5,bermanfaaat,db5d03c5-a33b-4436-a979-e6deab4b83b6,netral,netral,True,bermanfaaat
+975,5,"bagus bangettt sampai dipake disekolah ku🤭🤭, dimana mana juga sering pake ini😸😸",1a987c79-7d18-4ed9-93d8-61af9cc5d508,positif,positif,True,bagus bangettt dipake seko ku mana sering pake
+1250,5,bagussss,bd21d77e-ae12-4e99-ae7e-59712afb9e6d,positif,positif,True,bagus
+2940,3,lemot bettt,5ff47a8f-c2bc-4e2d-b741-0dab3c59ab36,negatif,negatif,True,lot bettt
+1412,5,sukaa,e6f3d40e-a02b-40ca-9c5f-8a63f02c848f,netral,netral,True,sukaa
+2558,5,Masih bisa di hack😄,09164a3a-95d7-4c2f-a26a-abc66f562ad8,negatif,netral,False,masih hack
+2573,5,mantap gamennya,1981d275-e365-4ca4-97a5-419f0cd15546,positif,positif,True,mantap gamennya
+1890,5,Seru banget tapi aku lebih suka yang 2023 Yang ini sudah update,79afa56e-d194-4f6a-9910-6e027ad14e17,positif,positif,True,seru banget aku lebih suka selesai update
+636,5,baguss bett buatt beljarr🥰,b76bac50-9a7d-4bfc-b049-ea09c8a3028b,netral,netral,True,baguss bett buatt beljarr
+1531,5,BAGUSSS BANGETT IDEAL BUAT ANAK KECIL ATAU BUAT ULANGANN,92250838-55e4-4607-bceb-1171fe943a10,negatif,negatif,True,bagus bangett ideal buat anak kecil buat ulangann
+1042,5,"Aplikasi nya keren banget, sangan membantu kalau ingin belajar hal baru",4d6eea25-cfd9-4426-819f-86ad4550fa27,positif,positif,True,aplikasi keren banget sangan bantu kalau ajar baru
+1331,5,Sangat bangus untuk belajar maupun latihan ulangan jadi kita bisa gampang untuk menghapalkan ulangan makasih♡,96bec84f-e381-443a-a0ac-182296516034,positif,positif,True,sangat bangus untuk ajar maupun latih ulang jadi gampang untuk menghapalkan ulang makasih
+349,5,aplikasi ini bagus karena bisa di pakai untuk ujian 👍,450e526a-cabe-4aeb-ad3e-7fb7a90b2173,positif,positif,True,aplikasi bagus pakai untuk uji
+1351,4,"Jujur ni aplikasi seru banget, cuman aku masih pake versi web nya karena di versi aplikasi nya ga bisa log in. Tolong diperbaiki ya",463e2f90-3f9a-4e86-b8fd-c1a109bcbb02,netral,positif,False,jujur aplikasi seru banget cuman aku masih pake versi situs versi aplikasi tidak_bisa log in tolong baik
+1300,1,"Bug, setiap buka/join kelas atau quiz baru selalu minta login ulang. bahkan login dengan akun yg sudah adapun tidak bisa. harus login menggunakan akun baru",d4a2f7cf-9f34-4b06-a062-4b57ea0fe998,negatif,negatif,True,bug buka join kelas quiz baru selalu minta login ulang bahkan login akun selesai adapun tidak_bisa harus login guna akun baru
+2648,1,Lelet,b7eaa347-7c0d-4cbe-809d-2ffa8ad9e967,negatif,negatif,True,lot
+431,5,Bagus untuk belajar,b1d57bce-5350-4f98-bc56-523da1a49ad6,positif,positif,True,bagus untuk ajar
+455,5,I am excited,5d816454-d44f-498f-bdf1-05ab373f7adf,negatif,netral,False,i am excited
+2699,1,"Aplikasi lelet jaringan wifi cepet, tetep aja lelet kayak keong.",6159deb7-6da4-4329-a0db-810cfd721b47,negatif,negatif,True,aplikasi lot jaring wifi cepet tetep aja lot kayak keong
+72,5,seru mainnya,0d0408e3-3a8f-4a99-8fa0-638057decf3f,positif,positif,True,seru main
+1307,5,Bagus banget lah pokok nya,09378c0a-87a3-43cc-9beb-81486157662f,positif,positif,True,bagus banget lah pokok
+1824,5,gatau males pen beli truk,0b266225-99b3-41d8-9f86-0dab1791b7c5,negatif,negatif,True,gatau malas pen beli truk
+2035,3,Seru Yes,3dbfc1fb-b430-42e9-8fdc-8917f3f56891,positif,positif,True,seru yes
+2255,5,Sangat berguna untuk penugasan dan pembelajaran siswa,899d56d2-db4b-43ce-84cf-59616f621647,positif,positif,True,sangat guna untuk tugas ajar siswa
+1335,5,Mantap mantap,aaa724c6-554b-40a3-a705-c52922752651,positif,positif,True,mantap mantap
+2205,3,"Saya sdh konekkan sama akun d laptop dan hp, ttp nggak mau tampil nggak konek d hp utk mode kertas",8112c1ae-7156-4316-8e6e-dc747ddf1406,positif,netral,False,konekkan sama akun d laptop hp ttp tidak_mau tampil tidak_konek d hp untuk mode kertas
+1745,5,Pe gaga ini dia bekeng tape nilai banyak mar jaha gara gara nyda ad ff kong nyda glowal,96b25492-15b3-4b03-85b4-df8f9adb889a,negatif,negatif,True,pe gaga bekeng tape nilai banyak mar jaha gara gara nyda ad ff kong nyda glowal
+1284,5,"Suka banget sama quiz ini, pertingkatkan",b9345e31-e644-4e12-ba2a-796e14610215,positif,positif,True,suka banget sama quiz tingkat
+1408,2,Di coba dulu,bb9e3c2f-194f-4ed1-aea0-9b52f51f4cdd,positif,positif,True,coba dulu
+504,5,bisa untuk belajar ulangan,21122df2-196d-4d3e-82eb-a69ce0cb155c,netral,positif,False,untuk ajar ulang
+1198,4,Buat belajar aja sih,71b866fe-d4f1-49df-af1b-7502c3db9bca,positif,positif,True,buat ajar aja
+2764,5,SERU SEKALII,08110251-89fa-4695-84d4-5298f70304db,positif,positif,True,seru sekali
+429,5,sangat membantu pelajaran saya dan aplikasi ini sangat bagus,109d756e-1ec8-4586-8b73-94a6ec63d765,positif,positif,True,sangat bantu ajar aplikasi sangat bagus
+2384,4,Saya membintang 4 karena saya suka quizizz,dc87052e-2ca6-4c8d-9632-86efe0d09f6a,positif,positif,True,bintang suka quizizz
+426,5,ngu,bf4ff521-3b8e-479d-b81a-8abcd954d4bf,netral,netral,True,ngu
+271,5,"bagus, dan menarik bagi siswa",1031173a-0706-4c57-a3f6-2f985e21bc05,positif,positif,True,bagus tarik siswa
+2566,5,Sangat bagus dan music soundnya ada yang tenang dan seru,f1818694-c050-4653-900f-c81ae7f69e7a,positif,positif,True,sangat bagus music soundnya tenang seru
+492,5,lufyu,4d816ae0-4aa0-4291-9293-bb41bd5fccab,netral,netral,True,lufyu
+2888,5,Ini berguna banget guys!! Aku lumayan bisa b.english setelah belajar menggunakan quizizz ini! Suka banget!! Buruan dowload ya,ed541d37-8649-4e72-969d-d111d9cb4bbc,positif,positif,True,guna banget guys aku lumayan b english ajar guna quizizz suka banget buru dowload
+38,1,"ko loginnya lama, sering ngebug jg",320be88d-ab0e-4890-9095-82f3fe67b30f,negatif,positif,False,ko loginnya sering ngebug

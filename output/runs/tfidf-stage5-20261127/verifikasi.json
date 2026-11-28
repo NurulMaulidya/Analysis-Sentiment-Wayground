@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "preprocessing_version": "skripsi-v3",
+  "matrix_shape": [
+    2216,
+    2396
+  ],
+  "matrix_non_zero": 12785,
+  "stage5_dataset_and_split_digests_unchanged": true,
+  "training_identity": {
+    "dataset_sha256": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "config_sha256": "046430281edccb3e11c6efc8488c85cbeebe8af6815128bede61aadd0854c4c2",
+    "development_sha256": "b5a3d53efbad5c4baa81401e6992bffa7a475b21356b7f864cb71cb20684fcee",
+    "holdout_sha256": "a51736b16cd60396e78274a386fd51036fdc78831bd201e97b4c0fa4c8e0b3c5"
+  },
+  "excel_data_rows": {
+    "Konfigurasi": 11,
+    "Fitur Teratas": 100,
+    "Istilah per Kelas": 45,
+    "Matriks TF-IDF": 2216,
+    "Bobot per Dokumen": 12091,
+    "TOP 10 SVM Global": 10,
+    "TOP 10 SVM per Kelas": 0
+  },
+  "output_sha256": {
+    "data/04_tfidf_analysis.xlsx": "8cbe8ee6a29b37b84232a78b54b50478427a50583fc602293a8d297aacf2120b",
+    "output/experiments/tfidf_analysis_results.json": "65f2c580673c92769296b20fc0e55758243eadacddebdc3348bc5524d82f7985",
+    "models/final/final_pipeline.joblib": "b313e01856d3fac1a4ec2b00207b82e0c076f452d1a406506e27b735cd33b672",
+    "models/final/metadata.json": "d7120488ae554f645c88668d6336da764f63372fe4d4da8fcfc9ba12b03b5cd2",
+    "output/experiments/best_config.json": "a13bbc2092b46328cd3a0b36bb027e328ec6d90ac18a8feedaf0ce804fd76dd1"
+  }
+}

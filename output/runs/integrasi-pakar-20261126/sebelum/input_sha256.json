@@ -1,0 +1,9 @@
+{
+  "data/pipeline_output/stage3_labeled.csv": "cb01ea4cb1ac853659a44bbbb6abeffd2dc7f2cbcdddc1a3677e25e2f29a77f8",
+  "dataset/Hasil_Validasi_Pakar.tsv": "1656a0fbfbaecf7f536b875c64107bd05acee5aebd5ff65143849e31467b8a59",
+  "data/03_data_audit_scraping.csv": "72422b99a84e325303fa7459b74b8ee12888b9801f0ac669e058efb3a139a90e",
+  "data/lexicon/lexicon_negative.tsv": "54b468d749ade036785eea4d226af752a7c056f1d1161f88225e4f95b6b65b8b",
+  "data/lexicon/lexicon_positive.tsv": "1e61193f2bf79d75bf7ce9452a68f469db79c52324c1fe7c84cffe2af92ef658",
+  "models/final/final_pipeline.joblib": "e23ed7532e113df9820533ef32c7a3ba5a8f6b99cb7462f6714a343c27f1db43",
+  "output/experiments/best_config.json": "d563ff4490ab895edb178d7f77b206f11a3f8c6c7ee3a22084e653fd01dba9e2"
+}

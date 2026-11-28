@@ -1,0 +1,34 @@
+{
+  "canonical_rows": 2772,
+  "expert_rows": 294,
+  "holdout_membership_preserved": true,
+  "development_rows": 2216,
+  "holdout_rows": 556,
+  "added_development_rows": 1,
+  "dropped_development_rows": 9,
+  "versioned_normalization_rules": {
+    "v2": 346,
+    "v3": 378
+  },
+  "lexicon": {
+    "mode": "TWO-LEXICON ONLY",
+    "positive_words": 523,
+    "negative_words": 523,
+    "neutral_words": 0,
+    "expanded_positive": 0,
+    "expanded_negative": 0,
+    "oov_auto_expansion": false,
+    "overlap": 0
+  },
+  "new_expert_development_error": [
+    183
+  ],
+  "output_sha256": {
+    "data/pipeline_output/stage2_manifest.json": "a654e1a7946537329abc470026f2bfce931ef8d7b64a6884d9490c20cc301693",
+    "data/pipeline_output/stage3_final_labeled.csv": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "data/pipeline_output/stage4_aspects.manifest.json": "67f4ea674e68ed5bd1490bfa7fbfd899f42786d856d036ebb9a61edb085f8207",
+    "data/pipeline_output/stage5_split/development.csv": "b5a3d53efbad5c4baa81401e6992bffa7a475b21356b7f864cb71cb20684fcee",
+    "data/pipeline_output/stage5_split/holdout.csv": "a51736b16cd60396e78274a386fd51036fdc78831bd201e97b4c0fa4c8e0b3c5",
+    "output/audit/expert_label_integration.csv": "255227971490d267bbc63da013ff5b408e98010ad8ad7a849893825d4906d690"
+  }
+}

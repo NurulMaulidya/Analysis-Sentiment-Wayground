@@ -1,0 +1,25 @@
+EKSPERIMEN 6 - PERBANDINGAN OvO DAN OvR
+====================================================================
+Sumber: D:\ACER\Library\Documents\Analysis Sentiment Wayground\output\experiments\runs\20261127_211741_973678\artifacts\experiment_6_ovo_ovr_results.json
+Model final: 20261127_213123
+Dataset: 2,772 ulasan
+Development untuk CV: 2,216 ulasan
+Holdout untuk evaluasi final: 556 ulasan
+CV: 5 fold, seed 42
+TF-IDF: max_features=2000, ngram_range=(1, 2), sublinear_tf=True, min_df=1, max_df=0.9
+SVM: kernel=linear, C=2, gamma=scale, class_weight=None
+Penanganan ketimpangan kelas: none
+
+OvO
+  Akurasi CV: 0.8903 +/- 0.0141
+  Macro F1 CV: 0.8501 +/- 0.0145
+  Netral out-of-fold (n=438): presisi=0.7273, recall=0.7854, F1=0.7552
+OvR
+  Akurasi CV: 0.8885 +/- 0.0137
+  Macro F1 CV: 0.8483 +/- 0.0168
+  Netral out-of-fold (n=438): presisi=0.7455, recall=0.7626, F1=0.7540
+
+Strategi final: OvO berdasarkan Macro F1 CV (selisih 0.18 poin persentase).
+Simpangan baku menunjukkan variasi skor antar-fold. Waktu pelatihan tidak dicatat di artefak.
+
+Evaluasi holdout model final OvO: akurasi=0.9083, Macro F1=0.8711.

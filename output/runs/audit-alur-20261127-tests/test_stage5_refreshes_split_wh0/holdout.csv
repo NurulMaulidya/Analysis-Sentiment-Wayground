@@ -1,0 +1,4 @@
+﻿dataset_index;reviewId;processed_text;sentiment_label_final
+11;id11;ulasan 11;Negatif
+6;id6;ulasan 6;Positif
+13;id13;ulasan 13;Netral

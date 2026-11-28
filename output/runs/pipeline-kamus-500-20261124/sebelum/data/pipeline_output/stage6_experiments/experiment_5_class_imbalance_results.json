@@ -1,0 +1,173 @@
+{
+  "experiment": "experiment_5_class_imbalance",
+  "version": "FINAL_V2_ARTIFACT_CHAIN_FIXED",
+  "dataset": {
+    "path": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+    "rows_total": 3060,
+    "rows_development_train": 2448,
+    "rows_holdout": 612,
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final",
+    "class_distribution": {
+      "positif": 1173,
+      "negatif": 1020,
+      "netral": 867
+    }
+  },
+  "fixed_split": {
+    "train_size": 2448,
+    "holdout_size": 612,
+    "train_ratio": 0.8,
+    "holdout_ratio": 0.2,
+    "random_state": 42,
+    "stratified": true,
+    "holdout_used_for_selection": false
+  },
+  "methodology": {
+    "cv": "StratifiedKFold",
+    "cv_folds": 5,
+    "random_state": 42,
+    "metric": "f1_macro",
+    "selection_rule": "highest CV Macro F1, then lower CV standard deviation",
+    "holdout_used_for_selection": false,
+    "tfidf_inside_cv_pipeline": true,
+    "resampling_inside_cv_pipeline": true
+  },
+  "artifact_chain": {
+    "experiment_3_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_3_tfidf_results_v4.json",
+    "experiment_4_source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_4_svm_results_v3.json",
+    "experiment_3_tfidf": {
+      "max_features": 2000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "experiment_4_svm": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale"
+    },
+    "artifact_validation": "PASS"
+  },
+  "results": [
+    {
+      "method": "none",
+      "cv_macro_f1_mean": 0.8433218080532562,
+      "cv_macro_f1_std": 0.013905977319839162,
+      "fold_scores": [
+        0.846002976972244,
+        0.8430029546065,
+        0.8201573433644785,
+        0.8562975046003302,
+        0.8511482607227289
+      ],
+      "runtime_seconds": 1.6016
+    },
+    {
+      "method": "class_weight_balanced",
+      "cv_macro_f1_mean": 0.8413138131018799,
+      "cv_macro_f1_std": 0.012271763954126205,
+      "fold_scores": [
+        0.8436044354944906,
+        0.8433909217431234,
+        0.8204059349609087,
+        0.852657632693246,
+        0.8465101406176304
+      ],
+      "runtime_seconds": 1.666
+    },
+    {
+      "method": "random_over",
+      "cv_macro_f1_mean": 0.8356807870427927,
+      "cv_macro_f1_std": 0.015482813694893337,
+      "fold_scores": [
+        0.8334833275441001,
+        0.843291919992951,
+        0.8096632430287669,
+        0.8441199865660298,
+        0.8478454580821161
+      ],
+      "runtime_seconds": 1.9679
+    },
+    {
+      "method": "random_under",
+      "cv_macro_f1_mean": 0.827505402762367,
+      "cv_macro_f1_std": 0.009848833830634021,
+      "fold_scores": [
+        0.839177286036116,
+        0.8188389026695363,
+        0.816475554184072,
+        0.8281409917012142,
+        0.8348942792208963
+      ],
+      "runtime_seconds": 1.3057
+    },
+    {
+      "method": "smote",
+      "cv_macro_f1_mean": 0.8401144162012741,
+      "cv_macro_f1_std": 0.014031591139418148,
+      "fold_scores": [
+        0.8464271376957045,
+        0.8350034594641801,
+        0.8179407334838608,
+        0.852834988287186,
+        0.8483657620754395
+      ],
+      "runtime_seconds": 2.1015
+    }
+  ],
+  "ranking": [
+    {
+      "rank": 1,
+      "method": "none",
+      "cv_macro_f1_mean": 0.8433218080532562,
+      "cv_macro_f1_std": 0.013905977319839162
+    },
+    {
+      "rank": 2,
+      "method": "class_weight_balanced",
+      "cv_macro_f1_mean": 0.8413138131018799,
+      "cv_macro_f1_std": 0.012271763954126205
+    },
+    {
+      "rank": 3,
+      "method": "smote",
+      "cv_macro_f1_mean": 0.8401144162012741,
+      "cv_macro_f1_std": 0.014031591139418148
+    },
+    {
+      "rank": 4,
+      "method": "random_over",
+      "cv_macro_f1_mean": 0.8356807870427927,
+      "cv_macro_f1_std": 0.015482813694893337
+    },
+    {
+      "rank": 5,
+      "method": "random_under",
+      "cv_macro_f1_mean": 0.827505402762367,
+      "cv_macro_f1_std": 0.009848833830634021
+    }
+  ],
+  "best": {
+    "method": "none",
+    "cv_macro_f1_mean": 0.8433218080532562,
+    "cv_macro_f1_std": 0.013905977319839162,
+    "fold_scores": [
+      0.846002976972244,
+      0.8430029546065,
+      0.8201573433644785,
+      0.8562975046003302,
+      0.8511482607227289
+    ],
+    "runtime_seconds": 1.6016
+  },
+  "locked_imbalance": {
+    "method": "none",
+    "cv_macro_f1_mean": 0.8433218080532562,
+    "cv_macro_f1_std": 0.013905977319839162
+  }
+}

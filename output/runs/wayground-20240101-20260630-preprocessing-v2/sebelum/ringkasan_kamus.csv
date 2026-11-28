@@ -1,0 +1,20 @@
+﻿sumber;jenis;baris_entri;entri_unik;entri_ditemukan;kunci_duplikat;bobot_tidak_sah;format_entri;polaritas_berlawanan_dengan_aktif
+slang_dict.json;normalisasi;361;359;127;2;0;0;0
+normalization_dict.json;normalisasi;546;532;80;13;0;0;0
+lexicon_positive.tsv;lexicon aktif;2511;2511;216;0;0;0;0
+lexicon_negative.tsv;lexicon aktif;5568;5568;403;0;0;0;0
+kamus_negatif.tsv;lexicon cadangan;110;110;92;0;0;0;0
+kamus_negative.tsv;lexicon cadangan;216;216;216;0;0;0;0
+kamus_positif.tsv;lexicon cadangan;191;191;172;0;0;0;6
+kamus_positive.tsv;lexicon cadangan;402;402;402;0;0;0;17
+Sastrawi kata dasar;daftar kata;29933;29933;808;0;0;1;0
+Sastrawi stopword;daftar kata;123;123;96;0;0;0;0
+Stopword tambahan;daftar kata;104;104;48;0;0;0;0
+Stopword efektif;daftar kata;177;177;105;0;0;0;0
+Negasi aktif;daftar kata;22;22;15;0;0;0;0
+Petunjuk bahasa Indonesia;daftar kata;53;53;53;0;0;0;0
+Petunjuk bahasa Inggris;daftar kata;35;35;20;0;0;0;0
+Aspek Kemudahan Akses;daftar kata;178;158;64;17;0;0;0
+Aspek Gamifikasi;daftar kata;122;108;32;14;0;0;0
+Aspek Materi/Konten;daftar kata;116;106;44;10;0;0;0
+Aspek Performa Teknis;daftar kata;118;107;22;10;0;0;0

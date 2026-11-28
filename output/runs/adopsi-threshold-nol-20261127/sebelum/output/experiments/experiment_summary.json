@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-10-26T23:11:46.004018+07:00",
+  "experiments": [
+    {
+      "experiment": 3,
+      "name": "TF-IDF",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\experiment_3_tfidf_results.json",
+          "size_bytes": 66322,
+          "cv_macro_f1": 0.8414587012679273,
+          "max_features": 3000,
+          "ngram_range": [
+            1,
+            1
+          ]
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 327.977
+    },
+    {
+      "experiment": 4,
+      "name": "SVM",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\experiment_4_svm_results.json",
+          "size_bytes": 46892,
+          "cv_macro_f1": 0.8489130667536283,
+          "C": 1.5,
+          "kernel": "linear"
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 297.941
+    },
+    {
+      "experiment": 5,
+      "name": "Class Imbalance",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\experiment_5_class_imbalance_results.json",
+          "size_bytes": 4627,
+          "cv_macro_f1": 0.8489130667536283,
+          "method": "none"
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 22.743
+    },
+    {
+      "experiment": 6,
+      "name": "Multiclass OvO vs OvR",
+      "artifacts": [
+        {
+          "file": "output\\experiments\\experiment_6_ovo_ovr_results.json",
+          "size_bytes": 9313
+        },
+        {
+          "file": "output\\experiments\\experiment_6_ovo_ovr_results.csv",
+          "size_bytes": 444
+        }
+      ],
+      "status": "success",
+      "elapsed_seconds": 17.52
+    }
+  ]
+}

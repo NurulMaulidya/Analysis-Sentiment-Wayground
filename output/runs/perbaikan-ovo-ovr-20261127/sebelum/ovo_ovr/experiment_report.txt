@@ -1,0 +1,59 @@
+================================================================================
+OVO vs OVR EXPERIMENT REPORT
+================================================================================
+
+Experiment Configuration:
+  Total Samples: 2936
+  CV Folds: 5
+  Total Experiments: 80
+
+----------------------------------------
+BEST CONFIGURATIONS
+----------------------------------------
+
+Best OvO Configuration:
+  Kernel: linear
+  C: 1
+  Class Weight: None
+  Accuracy: 0.9104 +/- 0.0106
+  F1-Macro: 0.8553 +/- 0.0197
+  Training Time: 2.01s
+
+Best OvR Configuration:
+  Kernel: linear
+  C: 1
+  Class Weight: None
+  Accuracy: 0.9135 +/- 0.0107
+  F1-Macro: 0.8583 +/- 0.0204
+  Training Time: 2.18s
+
+----------------------------------------
+COMPARISON ANALYSIS
+----------------------------------------
+
+OvO vs OvR (Positive = OvO better):
+  Accuracy Difference: -0.0031
+  F1-Macro Difference: -0.0030
+  Training Time Difference: -0.17s
+
+Conclusion: OvR performs better than OvO
+
+----------------------------------------
+NEUTRAL CLASS ANALYSIS
+----------------------------------------
+
+OvO:
+  Average Neutral F1: 0.0000
+
+OvR:
+  Average Neutral F1: 0.0000
+
+----------------------------------------
+OVERFITTING ANALYSIS
+----------------------------------------
+
+OvO: MODERATE (acceptable variance)
+  CV Std Dev: 0.0106
+
+OvR: MODERATE (acceptable variance)
+  CV Std Dev: 0.0107

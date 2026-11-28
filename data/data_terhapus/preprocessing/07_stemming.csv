@@ -1,0 +1,8 @@
+﻿source_row,tanggal,content,rating,appVersion,reviewId,processed_text,preprocessing_version,processed_clauses,1_cleaning,2_case_folding,3_tokenizing,4_normalization,5_negation,6_stopwords,7_stemming,tahap_pertama_kosong,status
+819,2025-06-19,素晴らしアップりです,5,8.13,c83b501b-8218-4d90-8fc6-b927a9545be8,,skripsi-v3,"[[""""]]",素晴らしアップりです,素晴らしアップりです,素晴らしアップりです,素晴らしアップりです,素晴らしアップりです,素晴らしアップりです,,7_stemming,CANDIDATE_EMPTY_AFTER_PREPROCESSING
+839,2025-06-11,本当にわくわく,5,8.13,4e89b0b2-2a20-40d9-8c53-c92547a875fc,,skripsi-v3,"[[""""]]",本当にわくわく,本当にわくわく,本当にわくわく,本当にわくわく,本当にわくわく,本当にわくわく,,7_stemming,CANDIDATE_EMPTY_AFTER_PREPROCESSING
+1497,2024-11-14,ᵕ̈,5,,b35890ed-d332-455f-85a8-3ac89ee56d19,,skripsi-v3,"[[""""]]",ᴗ,ᴗ,ᴗ,ᴗ,ᴗ,ᴗ,,7_stemming,CANDIDATE_EMPTY_AFTER_PREPROCESSING
+1736,2024-10-08,ᅠᅠᅠᅠ,5,,2873050c-c73b-4b8d-ba34-251dc8f04a07,,skripsi-v3,"[[""""]]",ᅠᅠᅠᅠ,ᅠᅠᅠᅠ,ᅠᅠᅠᅠ,ᅠᅠᅠᅠ,ᅠᅠᅠᅠ,ᅠᅠᅠᅠ,,7_stemming,CANDIDATE_EMPTY_AFTER_PREPROCESSING
+1867,2024-09-22,ナイス,5,8.00,2c7d21df-d80f-4388-b51c-2564f3f08274,,skripsi-v3,"[[""""]]",ナイス,ナイス,ナイス,ナイス,ナイス,ナイス,,7_stemming,CANDIDATE_EMPTY_AFTER_PREPROCESSING
+2046,2024-09-02,ばい,4,7.97,865ba8bd-c7cd-45b0-9696-b0e8858f18dd,,skripsi-v3,"[[""""]]",ばい,ばい,ばい,ばい,ばい,ばい,,7_stemming,CANDIDATE_EMPTY_AFTER_PREPROCESSING
+2550,2024-05-24,대박👍,5,7.89,a5b87a2b-dc65-45d4-97da-bd253e5a2b0d,,skripsi-v3,"[[""""]]",대박,대박,대박,대박,대박,대박,,7_stemming,CANDIDATE_EMPTY_AFTER_PREPROCESSING

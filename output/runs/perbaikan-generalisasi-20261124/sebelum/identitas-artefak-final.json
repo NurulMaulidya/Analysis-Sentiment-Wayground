@@ -1,0 +1,14 @@
+[
+  {
+    "Hash": "E23ED7532E113DF9820533EF32C7A3BA5A8F6B99CB7462F6714A343C27F1DB43",
+    "Path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib"
+  },
+  {
+    "Hash": "D563FF4490AB895EDB178D7F77B206F11A3F8C6C7EE3A22084E653FD01DBA9E2",
+    "Path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\best_config.json"
+  },
+  {
+    "Hash": "3C2481C1FACEF4D69C6DAF847C29BA6EF185DBF9A23D1C0BB598167877C0C147",
+    "Path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_model_evaluation.json"
+  }
+]

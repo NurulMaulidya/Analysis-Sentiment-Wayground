@@ -1,0 +1,1001 @@
+﻿entri	bobot_lama	bobot_baru	hasil_preprocessing_entri	bobot_baru_bentuk_preprocessing	dokumen_pengembangan_entri	dokumen_pengembangan_bentuk_preprocessing	contoh_reviewId_entri	contoh_reviewId_bentuk_preprocessing	bobot_referensi_positif_negatif	bobot_referensi_positive_negative	konflik_polaritas_setelah_normalisasi_lama	keputusan	alasan_kurasi
+absurd		-1.0	absurd		1	1	ae9a88f8-5325-44c6-902f-39e170d2f03b	ae9a88f8-5325-44c6-902f-39e170d2f03b			False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+abysmal		-1.0	abysmal		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+acau		-1.0	acau		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+accurate		1.0	accurate		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+admirable		1.0	admirable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+adore		1.0	adore		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+aduhai		1.0	aduhai		1	1	b4cf1b75-9190-4d85-8a6d-27131d23ee23	b4cf1b75-9190-4d85-8a6d-27131d23ee23			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+agreeable		1.0	agreeable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+ajar asa seru		2.0	ajar asa seru		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+ajar jadi senang		2.0	ajar jadi senang		1	1	e6171e1b-8be1-4ade-842d-8e282fa49558	e6171e1b-8be1-4ade-842d-8e282fa49558			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+ajar lancar		2.0	ajar lancar		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+akses cepat		1.5	akses cepat		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+akses lancar		2.0	akses lancar		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+akses masalah		-1.5	akses masalah		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+akses murah		1.5	akses murah		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+akses putus		-1.5	akses putus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+akses stabil		2.0	akses stabil		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+akses terlalu lambat		-2.0	akses terlalu lambat		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+akses tolak		-1.5	akses tolak		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aksesibilitas baik		1.5	aksesibilitas baik		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+akun blokir		-1.5	akun blokir		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+akun hilang		-1.5	akun hilang		1	1	3e0b9f6c-dfb6-466e-9fc5-3762bdda9917	3e0b9f6c-dfb6-466e-9fc5-3762bdda9917			False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+akun kunci		-1.5	akun kunci		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+akun masalah		-1.5	akun masalah		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+akun nonaktif		-1.5	akun nonaktif		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+amazing	3.0	3.0	amazing		6	6	07aa6449-5be1-4c27-9f56-2e5ffa15acff | 9701076e-8e53-42b7-9b38-171e0983f3d3 | 373aefe4-5e5d-4ea7-b439-ee39c7c6c543	07aa6449-5be1-4c27-9f56-2e5ffa15acff | 9701076e-8e53-42b7-9b38-171e0983f3d3 | 373aefe4-5e5d-4ea7-b439-ee39c7c6c543	2.0	2.0	False	dipertahankan	pujian kuat atau frasa penegasan
+amburadul		-1.0	amburadul		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+ampas	-2.0	-2.0	ampas		2	2	1e97fa58-ffd9-48b9-9d63-74457327bf70 | 023e95ce-fe55-41ff-8cc4-3d49663d5433	1e97fa58-ffd9-48b9-9d63-74457327bf70 | 023e95ce-fe55-41ff-8cc4-3d49663d5433		-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+angkuh		-1.0	angkuh		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+annoying		-1.0	annoying		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+antarmuka sederhana		1.5	antarmuka sederhana		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+antusias		1.0	antusias		3	3	51ca01d9-9c1f-4938-90cb-cf351cf30b0d | 5669a177-eb51-491b-8194-2eaca309707f | 295802b5-0035-4fad-a5aa-0d61a5ba6bc3	51ca01d9-9c1f-4938-90cb-cf351cf30b0d | 5669a177-eb51-491b-8194-2eaca309707f | 295802b5-0035-4fad-a5aa-0d61a5ba6bc3	1.5	2.0	False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+apik		1.0	apik		1	1	33835f89-6cd3-4caf-b42a-ac27e69f9400	33835f89-6cd3-4caf-b42a-ac27e69f9400			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+aplikasi beku		-1.5	aplikasi beku		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi berat	-3.0	-3.0	aplikasi berat		2	2	daa2a925-8429-4378-a557-b95ade285b4a | 2cc8879f-70ad-401b-b8d1-489dc7542c01	daa2a925-8429-4378-a557-b95ade285b4a | 2cc8879f-70ad-401b-b8d1-489dc7542c01			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+aplikasi buat kesal		-1.5	aplikasi buat kesal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi error		-2.0	aplikasi error		2	2	5c2b897d-174a-468b-b11c-826e4f38603a | c7be6915-cba8-4c8a-9274-51b2f5773237	5c2b897d-174a-468b-b11c-826e4f38603a | c7be6915-cba8-4c8a-9274-51b2f5773237			False	ditambahkan	gejala teknis yang berulang di dalam ulasan
+aplikasi gagal buka		-2.0	aplikasi gagal buka		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi gagal muat		-3.0	aplikasi gagal muat		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi hang		-1.5	aplikasi hang		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi henti sendiri		-1.5	aplikasi henti sendiri		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi jelek	-3.0	-3.0	aplikasi jelek		7	7	df1d1d17-9a67-4c24-9ae2-93f14be9b352 | 50208bff-fc72-42f3-babf-488cee72ad2a | 8b12313a-9cdd-482a-a8b7-f07f7b176199	df1d1d17-9a67-4c24-9ae2-93f14be9b352 | 50208bff-fc72-42f3-babf-488cee72ad2a | 8b12313a-9cdd-482a-a8b7-f07f7b176199	-2.0		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+aplikasi lambat	-3.0	-3.0	aplikasi lambat		3	3	37385649-1acd-4311-9d80-e7e0b6fa9436 | 22656f50-b1c2-40bf-8e5d-a1300496efdc | 2d885e68-bab5-4a69-84a3-1a8eeb2564b0	37385649-1acd-4311-9d80-e7e0b6fa9436 | 22656f50-b1c2-40bf-8e5d-a1300496efdc | 2d885e68-bab5-4a69-84a3-1a8eeb2564b0			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+aplikasi lancar		2.0	aplikasi lancar		1	1	cb05426f-3875-487f-b156-50c1fbefeca9	cb05426f-3875-487f-b156-50c1fbefeca9			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+aplikasi masalah		-1.5	aplikasi masalah		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi mati		-1.5	aplikasi mati		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi mati sendiri		-1.5	aplikasi mati sendiri		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi nge bug		-2.0	aplikasi nge bug		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi putus koneksi		-1.5	aplikasi putus koneksi		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi ringan		1.5	aplikasi ringan		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+aplikasi rusak total		-2.0	aplikasi rusak total		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi sering error		-3.0	aplikasi sering error		1	1	1e5fb619-3085-4693-b32c-fbe16efdb4ca	1e5fb619-3085-4693-b32c-fbe16efdb4ca			False	ditambahkan	gejala teknis yang berulang di dalam ulasan
+aplikasi sering keluar		-1.5	aplikasi sering keluar		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi stabil		2.0	aplikasi stabil		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+aplikasi terlalu berat		-1.5	aplikasi terlalu berat		1	1	7cf0df52-41e8-4be0-aea3-87e9299dc65f	7cf0df52-41e8-4be0-aea3-87e9299dc65f			False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi tidak_kompatibel		-1.5	aplikasi tidak_kompatibel		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi tidak_respons		-2.0	aplikasi tidak_respons		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi tidak_responsif		-1.5	aplikasi tidak_responsif		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+aplikasi tidak_stabil		-2.0	aplikasi tidak_stabil		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+appealing		1.0	appealing		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+appreciated		1.0	appreciated		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+asah mampu	2.0	2.0	asah mampu		1	1	765d245e-64ab-4205-841c-72d7c55ab8da	765d245e-64ab-4205-841c-72d7c55ab8da			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+asah otak	2.0	2.0	asah otak		23	23	71be265b-219c-4444-a002-e57b761cd6ed | a5610ef9-0683-4153-8cec-82bd7258adb8 | f6590dcb-ad01-4048-8793-ab5e69196608	71be265b-219c-4444-a002-e57b761cd6ed | a5610ef9-0683-4153-8cec-82bd7258adb8 | f6590dcb-ad01-4048-8793-ab5e69196608			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+asik	2.0	2.0	asik		20	20	2ff481a9-7250-4529-a3e1-19875eac3aaf | 738e9431-1b3d-47c8-8890-c0f503990bb7 | 3c9f9928-cde6-4920-a409-aa502846e576	2ff481a9-7250-4529-a3e1-19875eac3aaf | 738e9431-1b3d-47c8-8890-c0f503990bb7 | 3c9f9928-cde6-4920-a409-aa502846e576	1.5	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+asik banget		2.0	asik banget		2	2	d4965a71-2248-40af-a704-90d0a1e0e2d4 | ceaa2d99-c3d6-4d18-b265-1ab3ccad9a34	d4965a71-2248-40af-a704-90d0a1e0e2d4 | ceaa2d99-c3d6-4d18-b265-1ab3ccad9a34			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+asik seru		4.0	asik seru		2	2	6f69ba95-5ecb-4442-938d-fc2ecd99c14c | 119ffa85-7b26-43e6-b7df-a05a93946e94	6f69ba95-5ecb-4442-938d-fc2ecd99c14c | 119ffa85-7b26-43e6-b7df-a05a93946e94			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+asikk	2.0	2.0	asikk		3	3	5986defe-9691-4610-ac0d-1eda902df126 | 08d4376b-b0a0-4a37-a795-7dca802e5619 | 02261c8f-9ebc-44d1-ac81-80c3f774c056	5986defe-9691-4610-ac0d-1eda902df126 | 08d4376b-b0a0-4a37-a795-7dca802e5619 | 02261c8f-9ebc-44d1-ac81-80c3f774c056		2.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+astonishing		1.0	astonishing		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+asyik	2.0	2.0	asyik		14	14	67ca3821-cc0c-4b79-9ef6-cf223829eb09 | d58cec12-34f5-4d50-9276-0cca90a81847 | 067bce0d-177c-4f58-95fd-e39c772bf48a	67ca3821-cc0c-4b79-9ef6-cf223829eb09 | d58cec12-34f5-4d50-9276-0cca90a81847 | 067bce0d-177c-4f58-95fd-e39c772bf48a	1.5	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+asyik banget		2.0	asyik banget		0	0					False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+asyikk	2.0	2.0	asyikk		1	1	41984943-ac04-48f2-9637-ef324db449d7	41984943-ac04-48f2-9637-ef324db449d7	1.5		False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+atrocious		-1.0	atrocious		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+attractive		1.0	attractive		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+awesome	3.0	3.0	awesome		3	3	d3b8f2dc-162d-4131-bc04-ca49cbcc71f3 | 48d215a5-c62e-4207-92eb-034d896273c9 | 15463119-e719-4bcd-8d99-19ecd0b89d66	d3b8f2dc-162d-4131-bc04-ca49cbcc71f3 | 48d215a5-c62e-4207-92eb-034d896273c9 | 15463119-e719-4bcd-8d99-19ecd0b89d66	2.0	2.0	False	dipertahankan	pujian kuat atau frasa penegasan
+awful	-2.0	-2.0	awful		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+bad	-2.0	-2.0	bad		2	2	24f83a1b-1c22-4034-aa07-1a2f4a3159d1 | 3812310a-8467-4a7f-bc62-350f4d976058	24f83a1b-1c22-4034-aa07-1a2f4a3159d1 | 3812310a-8467-4a7f-bc62-350f4d976058		-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+bagus	2.0	2.0	bagus		562	562	ab0c3f1a-6f63-4829-aa0c-0aea2982e379 | 8a9cd4cc-7bcb-4ccc-a592-dafca4561106 | 488bab57-3285-496d-a4fd-aed96f725785	ab0c3f1a-6f63-4829-aa0c-0aea2982e379 | 8a9cd4cc-7bcb-4ccc-a592-dafca4561106 | 488bab57-3285-496d-a4fd-aed96f725785	1.0	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+bagus banget	3.0	3.0	bagus banget		95	95	ab0c3f1a-6f63-4829-aa0c-0aea2982e379 | 8a9cd4cc-7bcb-4ccc-a592-dafca4561106 | b92046c4-e35b-423b-bc72-b1512fa18238	ab0c3f1a-6f63-4829-aa0c-0aea2982e379 | 8a9cd4cc-7bcb-4ccc-a592-dafca4561106 | b92046c4-e35b-423b-bc72-b1512fa18238	2.0		False	dipertahankan	pujian kuat atau frasa penegasan
+bagus banget bantu		4.0	bagus banget bantu		2	2	ce58ce17-86e6-49b2-b6a1-d7d9cfff8ca8 | b40dc60e-a8bb-41e9-88db-10c33e4eda0b	ce58ce17-86e6-49b2-b6a1-d7d9cfff8ca8 | b40dc60e-a8bb-41e9-88db-10c33e4eda0b			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus bangett	3.0	3.0	bagus bangett		7	7	25f502a3-de91-45ee-a122-215409284006 | 40aef881-d73d-4825-a985-49bb72e96e28 | 50fdaaf4-03cc-4e0f-a0e8-b98ad00b5852	25f502a3-de91-45ee-a122-215409284006 | 40aef881-d73d-4825-a985-49bb72e96e28 | 50fdaaf4-03cc-4e0f-a0e8-b98ad00b5852			False	dipertahankan	pujian kuat atau frasa penegasan
+bagus bangettt		2.0	bagus bangettt		5	5	12361e87-23ca-48e4-95e4-2382509c3f51 | 1a987c79-7d18-4ed9-93d8-61af9cc5d508 | c1bd9a16-156e-48c1-a368-f2f19578b4ec	12361e87-23ca-48e4-95e4-2382509c3f51 | 1a987c79-7d18-4ed9-93d8-61af9cc5d508 | c1bd9a16-156e-48c1-a368-f2f19578b4ec			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+bagus buat ajar		2.0	bagus buat ajar		8	8	f7825460-8390-4819-bc5e-1b0c2166b570 | 997dd422-7b3d-4d92-b24a-0dbf8360a10b | b93c8604-5fcb-4ccc-b95e-248897d7a774	f7825460-8390-4819-bc5e-1b0c2166b570 | 997dd422-7b3d-4d92-b24a-0dbf8360a10b | b93c8604-5fcb-4ccc-b95e-248897d7a774			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus buat anak		2.0	bagus buat anak		5	5	890e1d91-9cd8-4c8a-81dc-4cede0c3eb9c | 6eea9cf1-4b72-4d8a-af76-abe3e84be0ad | 8e5570d5-756f-410b-9b95-982d81151a16	890e1d91-9cd8-4c8a-81dc-4cede0c3eb9c | 6eea9cf1-4b72-4d8a-af76-abe3e84be0ad | 8e5570d5-756f-410b-9b95-982d81151a16			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus buat latih		2.0	bagus buat latih		5	5	27bbf180-5fb9-4e63-a15f-2a5da8ae6c46 | 708d25fd-3456-4ed8-9f1a-e0db9346efe6 | 1e100ad1-c235-4780-b284-9b95873af35e	27bbf180-5fb9-4e63-a15f-2a5da8ae6c46 | 708d25fd-3456-4ed8-9f1a-e0db9346efe6 | 1e100ad1-c235-4780-b284-9b95873af35e			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus buat nilai		2.0	bagus buat nilai		2	2	99a02b69-1f0a-4b6f-b2ed-9974ded47842 | e0c4a839-d9b1-43a1-9454-a48c56404fdc	99a02b69-1f0a-4b6f-b2ed-9974ded47842 | e0c4a839-d9b1-43a1-9454-a48c56404fdc			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus buat tugas		2.0	bagus buat tugas		2	2	058c74ab-0124-4ef0-975a-f4cf1e466edf | 4c10c608-bc3e-4907-af34-fb45432815fe	058c74ab-0124-4ef0-975a-f4cf1e466edf | 4c10c608-bc3e-4907-af34-fb45432815fe			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus cocok		4.0	bagus cocok		4	4	27c9804c-2ebe-4cf1-8418-3f13d8a6f88f | 6227cd71-3382-4570-a573-a5ad824d42f4 | 19b02700-ebda-4f41-98a8-a01f5e99453a	27c9804c-2ebe-4cf1-8418-3f13d8a6f88f | 6227cd71-3382-4570-a573-a5ad824d42f4 | 19b02700-ebda-4f41-98a8-a01f5e99453a	1.5		False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus edukasi		2.0	bagus edukasi		2	2	cfc517ee-d47b-4073-9eca-2028efa6f548 | 5bfdf968-5983-4054-ba48-089c2acfd810	cfc517ee-d47b-4073-9eca-2028efa6f548 | 5bfdf968-5983-4054-ba48-089c2acfd810			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus inovatif		4.0	bagus inovatif		2	2	b9b57483-9d15-44d8-91c9-2f220b79d667 | 0f1909c4-ff70-420a-97b7-b48688398ee6	b9b57483-9d15-44d8-91c9-2f220b79d667 | 0f1909c4-ff70-420a-97b7-b48688398ee6			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus manfaat		4.0	bagus manfaat		2	2	84cbe4a0-1075-4709-b84d-e33f618fb659 | 89faf8e8-cec0-42d3-af90-3287a1c84930	84cbe4a0-1075-4709-b84d-e33f618fb659 | 89faf8e8-cec0-42d3-af90-3287a1c84930			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus menarik		5.0	bagus menarik		5	5	cd6f7c4d-766a-424a-bfb1-80f69bc36737 | 4c6a99ec-885d-44d9-b0e0-8d6e9ec8c0b1 | 49ba0753-e634-4bf1-bb80-b509e33c2830	cd6f7c4d-766a-424a-bfb1-80f69bc36737 | 4c6a99ec-885d-44d9-b0e0-8d6e9ec8c0b1 | 49ba0753-e634-4bf1-bb80-b509e33c2830			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus mudah		4.0	bagus mudah		5	5	29659094-d4f2-4e64-8b67-44a28eacafc8 | e5027851-6c75-40cf-8cfc-557ff936291e | ba7fcdda-5ed4-4310-8c7f-4ef22dc0f8e4	29659094-d4f2-4e64-8b67-44a28eacafc8 | e5027851-6c75-40cf-8cfc-557ff936291e | ba7fcdda-5ed4-4310-8c7f-4ef22dc0f8e4	1.5		False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus parah	3.0	3.0	bagus parah		0	0					False	dipertahankan	pujian kuat atau frasa penegasan
+bagus sekali	3.0	3.0	bagus sekali		28	28	40a9528d-bd8e-4f8d-b40e-c6d070378461 | 36165320-1cda-47a7-ba9b-1f6e3a42cb0c | fae57e08-4105-45c5-b4be-afdb9e51382f	40a9528d-bd8e-4f8d-b40e-c6d070378461 | 36165320-1cda-47a7-ba9b-1f6e3a42cb0c | fae57e08-4105-45c5-b4be-afdb9e51382f	1.5		False	dipertahankan	pujian kuat atau frasa penegasan
+bagus seru		4.0	bagus seru		7	7	e39a6391-e3d7-46f5-85e8-96cb38ff57d4 | a896321e-5a03-4824-add4-86e7e218f253 | 514f8623-1603-4d4e-b22e-7b06484ef6a7	e39a6391-e3d7-46f5-85e8-96cb38ff57d4 | a896321e-5a03-4824-add4-86e7e218f253 | 514f8623-1603-4d4e-b22e-7b06484ef6a7	1.5		False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus untuk ajar		2.0	bagus untuk ajar		23	23	1fbd13d4-0301-4cf3-896a-e0c14e10f3f8 | 9080eaa5-f0cf-4627-ad93-6c77ecb26ed8 | a312a4e9-5e56-44ed-9587-a9711eb53e56	1fbd13d4-0301-4cf3-896a-e0c14e10f3f8 | 9080eaa5-f0cf-4627-ad93-6c77ecb26ed8 | a312a4e9-5e56-44ed-9587-a9711eb53e56			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus untuk anak		2.0	bagus untuk anak		13	13	d9b659c9-7a80-4db9-9542-920a3d52583b | 1745149b-835e-4e5f-a1f5-cdf2fd422350 | f87a1e00-78c5-426e-a813-5125dc6a503e	d9b659c9-7a80-4db9-9542-920a3d52583b | 1745149b-835e-4e5f-a1f5-cdf2fd422350 | f87a1e00-78c5-426e-a813-5125dc6a503e			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus untuk didik		2.0	bagus untuk didik		2	2	37b985ee-537f-41c3-aa5f-fc9a721d0640 | 598b816f-f688-46e5-9535-6eb40c66da59	37b985ee-537f-41c3-aa5f-fc9a721d0640 | 598b816f-f688-46e5-9535-6eb40c66da59			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus untuk latih		2.0	bagus untuk latih		7	7	00dc75f3-afe9-42c1-a551-79e0e1f60894 | 866e2512-9457-4302-bbaf-0ae12ec90e27 | 5903a5d3-905d-489d-b8fb-6967de9b84a1	00dc75f3-afe9-42c1-a551-79e0e1f60894 | 866e2512-9457-4302-bbaf-0ae12ec90e27 | 5903a5d3-905d-489d-b8fb-6967de9b84a1			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagus untuk tes		2.0	bagus untuk tes		2	2	3efa369f-8e5b-40f4-b4ee-13dc7ec99c6b | ba0b378a-a48c-4e50-81a8-00fe7385ddfe	3efa369f-8e5b-40f4-b4ee-13dc7ec99c6b | ba0b378a-a48c-4e50-81a8-00fe7385ddfe			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bagusa	2.0	2.0	bagusa		2	2	62ad70c8-67ed-4f01-91a9-514644f2dcc1 | 0a1aaeb2-5d5b-4c3f-a3a1-fca57f61f6ae	62ad70c8-67ed-4f01-91a9-514644f2dcc1 | 0a1aaeb2-5d5b-4c3f-a3a1-fca57f61f6ae	1.0	2.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+baguss	2.0	2.0	baguss		32	32	d68a0acd-461a-4409-979d-f20145681818 | aea1bea1-dfbb-439b-afc2-6f253c060da6 | 661bd07c-29c5-41e6-8dac-0a803df18397	d68a0acd-461a-4409-979d-f20145681818 | aea1bea1-dfbb-439b-afc2-6f253c060da6 | 661bd07c-29c5-41e6-8dac-0a803df18397			False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+bagusssss	2.0	2.0	bagusssss		3	3	2d2e49c8-0dc9-4e6a-8409-977dcf288abf | 5262090c-ff88-4efb-9b57-56bb05851409 | 3215ae2a-a048-498d-9794-2fad2aeebba4	2d2e49c8-0dc9-4e6a-8409-977dcf288abf | 5262090c-ff88-4efb-9b57-56bb05851409 | 3215ae2a-a048-498d-9794-2fad2aeebba4	1.5		False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+bahagia		1.0	bahagia		1	1	a1ae0106-a368-43db-9b19-1061414e0de2	a1ae0106-a368-43db-9b19-1061414e0de2			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+bahasa bingung		-2.0	bahasa bingung		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+bahasa sulit paham		-2.0	bahasa sulit paham		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+baik	1.0	1.0	baik		41	41	fe515809-b13b-4ec9-899b-66319c078906 | 89ae06f5-577e-4049-b5ab-f98481ddabec | 074998e7-0bbe-4e1e-8eff-5f0197bf7a47	fe515809-b13b-4ec9-899b-66319c078906 | 89ae06f5-577e-4049-b5ab-f98481ddabec | 074998e7-0bbe-4e1e-8eff-5f0197bf7a47	1.0	1.0	False	dipertahankan	apresiasi ringan atau manfaat umum
+baik banget	2.0	2.0	baik banget		0	0					False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+baik untuk ajar		1.5	baik untuk ajar		2	2	32858ba0-ec40-48a9-87f7-ce716830eb2e | c45d12c9-6956-483a-a529-b4a6c675e3d0	32858ba0-ec40-48a9-87f7-ce716830eb2e | c45d12c9-6956-483a-a529-b4a6c675e3d0			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bangga		1.0	bangga		1	1	3bdfdc5c-9f7f-4de6-b0a3-ccf4e44e5ef8	3bdfdc5c-9f7f-4de6-b0a3-ccf4e44e5ef8			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+bangus	2.0	2.0	bangus		4	4	c5a04198-0721-42da-8551-181523369624 | 96bec84f-e381-443a-a0ac-182296516034 | 0cfe05ee-0b8c-411d-8fef-86e16679d490	c5a04198-0721-42da-8551-181523369624 | 96bec84f-e381-443a-a0ac-182296516034 | 0cfe05ee-0b8c-411d-8fef-86e16679d490	1.0	2.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+bantu	1.0	1.0	bantu		251	251	2837e110-e5bc-4126-82e2-4298c493b814 | ed37d91c-240e-4c15-a143-658d0d09f257 | c8997ba5-247b-4078-b2c0-5139b9601aea	2837e110-e5bc-4126-82e2-4298c493b814 | ed37d91c-240e-4c15-a143-658d0d09f257 | c8997ba5-247b-4078-b2c0-5139b9601aea		4.0	False	dipertahankan	apresiasi ringan atau manfaat umum
+bantu ajar	2.0	2.0	bantu ajar		25	25	c8997ba5-247b-4078-b2c0-5139b9601aea | a32a2852-378a-4acf-b987-174c1f93d1c5 | d0eb9a9e-6970-448c-a5fe-8ea304d6fd87	c8997ba5-247b-4078-b2c0-5139b9601aea | a32a2852-378a-4acf-b987-174c1f93d1c5 | d0eb9a9e-6970-448c-a5fe-8ea304d6fd87			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+bantu anak		1.5	bantu anak		12	12	b525cd3e-7199-42de-9241-de542f447b40 | a00dfd5d-269f-4f5f-9627-ba5ffac5b688 | be058146-200e-4c2c-aad7-1fc75803a491	b525cd3e-7199-42de-9241-de542f447b40 | a00dfd5d-269f-4f5f-9627-ba5ffac5b688 | be058146-200e-4c2c-aad7-1fc75803a491			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu anak ajar		1.5	bantu anak ajar		6	6	a00dfd5d-269f-4f5f-9627-ba5ffac5b688 | be058146-200e-4c2c-aad7-1fc75803a491 | 4b6e4487-d54e-44b5-9b19-ca63fbce57de	a00dfd5d-269f-4f5f-9627-ba5ffac5b688 | be058146-200e-4c2c-aad7-1fc75803a491 | 4b6e4487-d54e-44b5-9b19-ca63fbce57de			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu asah		1.5	bantu asah		2	2	9cc93a1f-9486-4994-8efe-5d5baba2ed0b | 307f4655-9f91-4008-93ef-910bc0d5a254	9cc93a1f-9486-4994-8efe-5d5baba2ed0b | 307f4655-9f91-4008-93ef-910bc0d5a254			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu banget	2.0	2.0	bantu banget		11	11	aae72f14-4430-4983-8640-5e7af547f8cb | 1b9c7258-473f-4655-8b12-30805ac8c245 | 679cf685-2683-4e44-9482-fd84611f8527	aae72f14-4430-4983-8640-5e7af547f8cb | 1b9c7258-473f-4655-8b12-30805ac8c245 | 679cf685-2683-4e44-9482-fd84611f8527	2.0		False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+bantu beri asesmen		1.5	bantu beri asesmen		2	2	2e569dcb-b84d-41ec-ae9d-01c3442bfe84 | 7f53d9ce-d67c-4042-9392-09bc1986f018	2e569dcb-b84d-41ec-ae9d-01c3442bfe84 | 7f53d9ce-d67c-4042-9392-09bc1986f018			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu beri tugas		1.5	bantu beri tugas		3	3	8dc45c34-b330-4f2a-a77e-42b34d52c3ef | 50bbdffc-47bb-42ec-851e-758d49af9812 | 47323e82-3154-4303-a153-62796870fbf3	8dc45c34-b330-4f2a-a77e-42b34d52c3ef | 50bbdffc-47bb-42ec-851e-758d49af9812 | 47323e82-3154-4303-a153-62796870fbf3			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu buat soal		1.5	bantu buat soal		3	3	e84c0fe5-b618-4c6a-b4ef-5eb4d3e511b1 | 335434e4-0c97-4e29-8575-d344dafb05a4 | e62754da-aae9-4f41-bd56-1f4c3401b02e	e84c0fe5-b618-4c6a-b4ef-5eb4d3e511b1 | 335434e4-0c97-4e29-8575-d344dafb05a4 | e62754da-aae9-4f41-bd56-1f4c3401b02e			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu evaluasi		1.5	bantu evaluasi		2	2	6788747c-77c7-402b-92db-ebe9c8b13cc7 | bdfc648d-78a1-4c48-b139-3e971c2a7380	6788747c-77c7-402b-92db-ebe9c8b13cc7 | bdfc648d-78a1-4c48-b139-3e971c2a7380			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu guru		1.5	bantu guru		22	22	c67569c6-928a-45eb-8b18-60bed98cd504 | e749f85a-960c-40fa-b9f2-aad68bd7f6cd | 6c491583-9661-4099-86ba-d115ad14df8a	c67569c6-928a-45eb-8b18-60bed98cd504 | e749f85a-960c-40fa-b9f2-aad68bd7f6cd | 6c491583-9661-4099-86ba-d115ad14df8a			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu guru ajar		1.5	bantu guru ajar		2	2	a8c3f92f-c134-40d3-a52d-a422f436958e | 62d3ad35-2220-4c92-984f-a2ad967138dd	a8c3f92f-c134-40d3-a52d-a422f436958e | 62d3ad35-2220-4c92-984f-a2ad967138dd			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu guru beri		1.5	bantu guru beri		3	3	dfab9167-b188-4d3e-9669-c2d356d46d51 | d882416e-731a-4970-ae3d-1e66b71376ef | 7d3429d4-a6b5-4336-8d8c-cdc95785acb8	dfab9167-b188-4d3e-9669-c2d356d46d51 | d882416e-731a-4970-ae3d-1e66b71376ef | 7d3429d4-a6b5-4336-8d8c-cdc95785acb8			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu guru buat soal		1.5	bantu guru buat soal		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu guru nilai		1.5	bantu guru nilai		2	2	8a3996db-8920-4db4-9213-d96d7fd860b0 | 74dd2804-b95c-4ba5-bd6a-c9a05aff0c72	8a3996db-8920-4db4-9213-d96d7fd860b0 | 74dd2804-b95c-4ba5-bd6a-c9a05aff0c72			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu ingat materi		1.5	bantu ingat materi		1	1	4b30cd08-6449-42e9-8987-290a123584f8	4b30cd08-6449-42e9-8987-290a123584f8			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu latih	2.0	2.0	bantu latih		5	5	2ac7c79d-ab88-44e4-aa9f-74db0fda3c9f | 2d9a2620-4673-4e16-b471-e87e25034048 | af456b9b-5b42-4c99-b4b6-fd25dc11cd1b	2ac7c79d-ab88-44e4-aa9f-74db0fda3c9f | 2d9a2620-4673-4e16-b471-e87e25034048 | af456b9b-5b42-4c99-b4b6-fd25dc11cd1b			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+bantu latih soal		2.0	bantu latih soal		1	1	2ac7c79d-ab88-44e4-aa9f-74db0fda3c9f	2ac7c79d-ab88-44e4-aa9f-74db0fda3c9f			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu otak		1.5	bantu otak		2	2	5eb478b6-f020-4949-9077-965c8792a656 | d2cc1ac0-9069-4c70-bb63-acd39c88067d	5eb478b6-f020-4949-9077-965c8792a656 | d2cc1ac0-9069-4c70-bb63-acd39c88067d			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu paham	2.0	2.0	bantu paham		1	1	c7347ffd-c0b3-4f91-9535-8f33c2eddd3d	c7347ffd-c0b3-4f91-9535-8f33c2eddd3d			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+bantu paham materi		2.0	bantu paham materi		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu proses ajar		1.5	bantu proses ajar		9	9	e8e43993-4ccb-43a7-8c70-656d5e5cf8b7 | 410ab08f-984d-4b8d-8a71-d1f582372821 | dcc72caa-0d30-40f0-ada3-63ef1d7bf600	e8e43993-4ccb-43a7-8c70-656d5e5cf8b7 | 410ab08f-984d-4b8d-8a71-d1f582372821 | dcc72caa-0d30-40f0-ada3-63ef1d7bf600			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu proses evaluasi		1.5	bantu proses evaluasi		2	2	6370079c-094c-4248-8cd3-5827b6a9624a | fd8b6b03-68c9-439f-ae02-612e6b323fdd	6370079c-094c-4248-8cd3-5827b6a9624a | fd8b6b03-68c9-439f-ae02-612e6b323fdd			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu sekali	2.0	2.0	bantu sekali		7	7	efe8756b-a54f-4ca1-90a4-c1714b49f282 | d438041b-0897-4cc5-853c-3d6e2539db0c | d585ef47-cad2-4e64-91db-5a6911d0cc1d	efe8756b-a54f-4ca1-90a4-c1714b49f282 | d438041b-0897-4cc5-853c-3d6e2539db0c | d585ef47-cad2-4e64-91db-5a6911d0cc1d			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+bantu siswa		1.5	bantu siswa		5	5	57072d89-8270-48b0-bf12-ca73c529dcb0 | b7eeaae4-d9c3-4e28-afcc-54295f77945a | ec9be54d-8c67-4e81-96e4-c42947457fb8	57072d89-8270-48b0-bf12-ca73c529dcb0 | b7eeaae4-d9c3-4e28-afcc-54295f77945a | ec9be54d-8c67-4e81-96e4-c42947457fb8			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantu ulang		1.5	bantu ulang		3	3	dd4112b7-9810-4497-813d-33e66ea3fe20 | c1bd9a16-156e-48c1-a368-f2f19578b4ec | 5c80fa65-8257-4ebb-9562-4ca01ce7be88	dd4112b7-9810-4497-813d-33e66ea3fe20 | c1bd9a16-156e-48c1-a368-f2f19578b4ec | 5c80fa65-8257-4ebb-9562-4ca01ce7be88			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+bantuin	1.0	1.0	bantuin		1	1	d73d57ac-9def-42c6-b5f5-c91d420a883a	d73d57ac-9def-42c6-b5f5-c91d420a883a			False	dipertahankan	apresiasi ringan atau manfaat umum
+banyak bug	-3.0	-3.0	banyak bug		13	13	37385649-1acd-4311-9d80-e7e0b6fa9436 | 5944dcfa-b793-4bc9-8ec2-91c98d5eea59 | ccec9838-52ba-415a-8c66-661b93619e15	37385649-1acd-4311-9d80-e7e0b6fa9436 | 5944dcfa-b793-4bc9-8ec2-91c98d5eea59 | ccec9838-52ba-415a-8c66-661b93619e15	-2.5		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+banyak iklan	-3.0	-3.0	banyak iklan		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+baterai cepat habis		-1.5	baterai cepat habis		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+bayar gagal		-2.0	bayar gagal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+bayar tahan		-1.5	bayar tahan		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+bayar tolak		-1.5	bayar tolak		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+bebas iklan		1.5	bebas iklan		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+beli gagal		-2.0	beli gagal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+beneficial		1.0	beneficial		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+bengkalai		-1.0	bengkalai		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+beranta		-1.0	beranta		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+berat banget	-3.0	-3.0	berat banget		1	1	5b53e33c-2014-4207-86da-49d92a8eac41	5b53e33c-2014-4207-86da-49d92a8eac41	-1.5		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+berat ponsel		-1.5	berat ponsel		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+bersih		1.0	bersih		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+best	2.0	2.0	best		13	13	a108262e-9ae2-4d68-acf7-6cb7952746df | 93e10f6b-601d-43e9-b0d0-2e3b4b47c7d7 | 9aa740a0-6867-4af8-9b49-a46c3c81f03b	a108262e-9ae2-4d68-acf7-6cb7952746df | 93e10f6b-601d-43e9-b0d0-2e3b4b47c7d7 | 9aa740a0-6867-4af8-9b49-a46c3c81f03b	2.0	3.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+bestt	2.0	2.0	bestt		3	3	51282c01-09ed-48fa-a22d-6ca91cc8dc1b | b28d40e6-48b3-4084-afa3-3d422d0f082a | b987e2d3-c606-43fe-9316-257be9511f9e	51282c01-09ed-48fa-a22d-6ca91cc8dc1b | b28d40e6-48b3-4084-afa3-3d422d0f082a | b987e2d3-c606-43fe-9316-257be9511f9e	2.0	2.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+bgs	2.0	2.0	bgs		7	7	2fe1a092-5210-4db8-96db-61623fb12cec | 9fef09ab-8399-4b2e-8d19-f92394ee6b68 | 8b26d0a6-13db-4314-a90b-7a2f182a8bfd	2fe1a092-5210-4db8-96db-61623fb12cec | 9fef09ab-8399-4b2e-8d19-f92394ee6b68 | 8b26d0a6-13db-4314-a90b-7a2f182a8bfd		3.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+bgs banget		2.0	bgs banget		1	1	8b26d0a6-13db-4314-a90b-7a2f182a8bfd	8b26d0a6-13db-4314-a90b-7a2f182a8bfd			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+bgus	2.0	2.0	bgus		10	10	2545d670-e073-4b5a-b5a7-fe27db732001 | e608fc22-4370-4eef-8935-e8d1c795ec00 | 55b6792e-60b1-477b-b724-aebfc387e6b1	2545d670-e073-4b5a-b5a7-fe27db732001 | e608fc22-4370-4eef-8935-e8d1c795ec00 | 55b6792e-60b1-477b-b724-aebfc387e6b1	1.0	3.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+biaya terlalu mahal		-1.5	biaya terlalu mahal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+bingung	-2.0	-2.0	bingung		4	4	5c7c62bb-d798-45aa-87ea-10612b1dfbd3 | b0dd02de-fcb7-4bfe-9ac6-286113d0efab | 8d10c596-4bec-4480-bc85-34311b1b02fc	5c7c62bb-d798-45aa-87ea-10612b1dfbd3 | b0dd02de-fcb7-4bfe-9ac6-286113d0efab | 8d10c596-4bec-4480-bc85-34311b1b02fc	-1.5		False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+bobrok		-1.0	bobrok		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+bohong		-1.0	bohong		1	1	9a6c09e1-07bd-428c-b210-cff02f7ace92	9a6c09e1-07bd-428c-b210-cff02f7ace92			False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+boring	-2.0	-2.0	boring		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+boros baterai		-1.5	boros baterai		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+boros data		-1.5	boros data		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+boros kuota		-1.5	boros kuota		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+bosan	-2.0	-2.0	bosan		4	4	c039741c-8b69-4fa4-8a8a-63aa66cf19db | e555f430-d0a6-443e-ac96-50f030d8cfe0 | aab1b5c4-a18e-44e6-adb2-480dbf64e31c	c039741c-8b69-4fa4-8a8a-63aa66cf19db | e555f430-d0a6-443e-ac96-50f030d8cfe0 | aab1b5c4-a18e-44e6-adb2-480dbf64e31c	-1.5		False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+bosen	-2.0	-2.0	bosen		4	4	e3f1e24a-60ca-4b18-9b95-a3ee1e9f7285 | 845d33c8-181a-43c9-8a28-25eeff4f0925 | 75e35c56-2322-40d6-8101-81cfc23d558a	e3f1e24a-60ca-4b18-9b95-a3ee1e9f7285 | 845d33c8-181a-43c9-8a28-25eeff4f0925 | 75e35c56-2322-40d6-8101-81cfc23d558a	-1.5		False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+bravo		1.0	bravo		1	1	01fcd576-624f-425c-9e6b-fbf54b05d629	01fcd576-624f-425c-9e6b-fbf54b05d629	1.5		False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+brilian		1.0	brilian		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+brilliant		1.0	brilliant		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+broken		-1.0	broken		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+buat bingung		-2.0	buat bingung		1	1	8284fa7d-1cfb-494a-969d-3cbcb5b7c449	8284fa7d-1cfb-494a-969d-3cbcb5b7c449			False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+buat capek		-1.5	buat capek		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+buat frustasi		-1.5	buat frustasi		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+buat jengkel		-2.0	buat jengkel		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+buat kesel		-2.0	buat kesel		1	1	3ca19172-1984-4cdb-b678-a3ad35b89462	3ca19172-1984-4cdb-b678-a3ad35b89462			False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+buat lambat		-2.0	buat lambat		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+buat pusing		-2.0	buat pusing		1	1	8cea4e6e-4146-4763-b94a-73868dad4ec0	8cea4e6e-4146-4763-b94a-73868dad4ec0			False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+buat repot		-2.0	buat repot		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+buat rusak		-2.0	buat rusak		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+buat sulit		-2.0	buat sulit		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+bug	-2.0	-2.0	bug		52	52	718f29f9-c591-4cc2-9743-bf91c56e486d | 320be88d-ab0e-4890-9095-82f3fe67b30f | 5f402d83-7001-4166-854c-25cec7ed3841	718f29f9-c591-4cc2-9743-bf91c56e486d | 320be88d-ab0e-4890-9095-82f3fe67b30f | 5f402d83-7001-4166-854c-25cec7ed3841	-2.0	-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+bug parah	-3.0	-3.0	bug parah		3	3	069713f5-b996-46b4-8c27-65782d1960c3 | 4f03a8d3-2b9a-42a8-9709-d4342fb19566 | d5b7a865-6df1-419a-8847-fe331ef723de	069713f5-b996-46b4-8c27-65782d1960c3 | 4f03a8d3-2b9a-42a8-9709-d4342fb19566 | d5b7a865-6df1-419a-8847-fe331ef723de	-2.5		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+bug terus	-3.0	-3.0	bug terus		1	1	5f6572a8-584e-4bde-b7ee-b03b170534b6	5f6572a8-584e-4bde-b7ee-b03b170534b6	-2.0		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+buggy		-1.0	buggy		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+bugnya	-2.0	-2.0	bugnya		3	3	98d15d4b-9eef-4547-b688-e9b50e3a72a4 | c6d6d2b3-8aea-4ecc-a6eb-04655e8129eb | 0204574f-c4ac-4c7e-8c8b-dfb6bab20350	98d15d4b-9eef-4547-b688-e9b50e3a72a4 | c6d6d2b3-8aea-4ecc-a6eb-04655e8129eb | 0204574f-c4ac-4c7e-8c8b-dfb6bab20350		-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+buka cepat		1.5	buka cepat		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+buka lama	-3.0	-3.0	buka lama		1	1	435e449e-4b66-42f7-a1f4-b19378c726e5	435e449e-4b66-42f7-a1f4-b19378c726e5			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+buka ulang gagal		-2.0	buka ulang gagal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+buntu		-1.0	buntu		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+burik	-2.0	-2.0	burik		4	4	d657b7fa-9a64-4ffd-bcd3-03636ea16b5c | 95f8d878-800c-4406-ba20-09e9dc128e99 | 47013f6e-e073-4ab0-9b44-681a309f4117	d657b7fa-9a64-4ffd-bcd3-03636ea16b5c | 95f8d878-800c-4406-ba20-09e9dc128e99 | 47013f6e-e073-4ab0-9b44-681a309f4117	-1.5	-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+buruk	-2.0	-2.0	buruk		2	2	912ff23c-17bd-482f-8cdc-5347cfa2762d | c41eb652-4c4f-439b-bff2-ce82a0087cd2	912ff23c-17bd-482f-8cdc-5347cfa2762d | c41eb652-4c4f-439b-bff2-ce82a0087cd2	-1.5	-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+buruk kualitas		-2.0	buruk kualitas		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+cacat		-1.0	cacat		1	1	c27e0823-c496-4f1f-9451-45f888b0312c	c27e0823-c496-4f1f-9451-45f888b0312c			False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+cakap		1.0	cakap		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+capek		-1.0	capek		1	1	233bc390-c016-4736-bb96-6b22a25a3023	233bc390-c016-4736-bb96-6b22a25a3023		-2.0	False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+captcha ulang		-1.5	captcha ulang		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+captivating		1.0	captivating		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+cek terus gagal		-2.0	cek terus gagal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+cela		-1.0	cela		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+cemas		-1.0	cemas		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+cemerlang		1.0	cemerlang		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+cepat proses		1.5	cepat proses		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+cerdas		1.0	cerdas		8	8	92febe36-b6dc-4f73-9f55-dd059fa1dae6 | e8b2f23a-71a2-4621-b399-69bdd93a62fc | ec502522-ec19-4465-8e4d-5d4f0e3006c1	92febe36-b6dc-4f73-9f55-dd059fa1dae6 | e8b2f23a-71a2-4621-b399-69bdd93a62fc | ec502522-ec19-4465-8e4d-5d4f0e3006c1	1.0	4.0	False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+cerdik		1.0	cerdik		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+ceria		1.0	ceria		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+charming		1.0	charming		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+cheerful		1.0	cheerful		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+clean		1.0	clean		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+clever		1.0	clever		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+clunky		-1.0	clunky		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+cocok	2.0	2.0	cocok		50	50	c4b3e811-7ac8-449e-af18-9d80418a5752 | 58baa79a-b231-4723-b5de-de78835eb901 | c49b0cc5-e48a-462a-a70c-f69025d4de86	c4b3e811-7ac8-449e-af18-9d80418a5752 | 58baa79a-b231-4723-b5de-de78835eb901 | c49b0cc5-e48a-462a-a70c-f69025d4de86	1.0	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+cocok banget		2.0	cocok banget		3	3	7fc6c016-2cb0-42d9-98f3-b4c6ea1000b9 | 0b80ef24-27cd-44c4-bcdd-a2ea2959cfb0 | 815246b9-76fc-40b7-ae59-0de4c742a4bb	7fc6c016-2cb0-42d9-98f3-b4c6ea1000b9 | 0b80ef24-27cd-44c4-bcdd-a2ea2959cfb0 | 815246b9-76fc-40b7-ae59-0de4c742a4bb			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+cocok buat ajar		2.0	cocok buat ajar		4	4	6227cd71-3382-4570-a573-a5ad824d42f4 | 51c3eba5-c238-4e85-a2c3-310529d79a18 | 76545cd1-6de6-4b49-a591-d9ab3acef7db	6227cd71-3382-4570-a573-a5ad824d42f4 | 51c3eba5-c238-4e85-a2c3-310529d79a18 | 76545cd1-6de6-4b49-a591-d9ab3acef7db			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+cocok buat latih		2.0	cocok buat latih		3	3	27c9804c-2ebe-4cf1-8418-3f13d8a6f88f | 987ef158-93c3-4f52-a815-3b3783976c92 | 1c60074a-24af-4fd8-a4c6-df9145ed34e4	27c9804c-2ebe-4cf1-8418-3f13d8a6f88f | 987ef158-93c3-4f52-a815-3b3783976c92 | 1c60074a-24af-4fd8-a4c6-df9145ed34e4			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+cocok untuk anak		2.0	cocok untuk anak		3	3	c4b3e811-7ac8-449e-af18-9d80418a5752 | 46c4c635-a906-41ff-99df-087d0f6bdc63 | abd7e637-535a-49eb-8187-b0f24ec0c8d6	c4b3e811-7ac8-449e-af18-9d80418a5752 | 46c4c635-a906-41ff-99df-087d0f6bdc63 | abd7e637-535a-49eb-8187-b0f24ec0c8d6			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+cocok untuk asah		2.0	cocok untuk asah		2	2	940d9abc-0abe-458e-b2bd-89b42767d11c | 8623c35c-f222-49c0-978a-e8a4d859853b	940d9abc-0abe-458e-b2bd-89b42767d11c | 8623c35c-f222-49c0-978a-e8a4d859853b			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+cocok untuk latih	2.0	2.0	cocok untuk latih		1	1	8b26d0a6-13db-4314-a90b-7a2f182a8bfd	8b26d0a6-13db-4314-a90b-7a2f182a8bfd			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+cocok untuk sekolah		2.0	cocok untuk sekolah		2	2	e8a13198-ce37-4144-a1da-c7a3d3c77d65 | 2dd9adb1-2c40-421e-9f9c-8f3374dcd600	e8a13198-ce37-4144-a1da-c7a3d3c77d65 | 2dd9adb1-2c40-421e-9f9c-8f3374dcd600			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+cocok untuk uji		2.0	cocok untuk uji		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+comfortable		1.0	comfortable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+commendable		1.0	commendable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+confounding		-1.0	confounding		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+confusing		-1.0	confusing		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+convenient		1.0	convenient		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+cool		1.0	cool		2	2	1c3cdfee-e8bc-4c6b-8210-87cd64c54e3b | ceb9c958-8005-4dce-928e-4b8aed1ae904	1c3cdfee-e8bc-4c6b-8210-87cd64c54e3b | ceb9c958-8005-4dce-928e-4b8aed1ae904		2.0	False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+corrupt		-1.0	corrupt		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+corrupted		-1.0	corrupted		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+crappy		-1.0	crappy		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+crash	-3.0	-3.0	crash		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+curang		-1.0	curang		2	2	805896e3-e6b8-4162-a6bd-f4f4524f2364 | fac7a9d4-ce8b-41f7-b765-36473b5559d0	805896e3-e6b8-4162-a6bd-f4f4524f2364 | fac7a9d4-ce8b-41f7-b765-36473b5559d0		-2.0	False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+dangkal		-1.0	dangkal		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+data corrupt		-1.5	data corrupt		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+data hapus		-1.5	data hapus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+data hilang	-3.0	-3.0	data hilang		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+data tidak_simpan		-1.5	data tidak_simpan		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+defective		-1.0	defective		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+degraded		-1.0	degraded		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+delay	-2.0	-2.0	delay		4	4	a2ee109f-2211-4a74-8a75-0f07d0cfafff | 4e196e83-3466-4560-acba-cc81bb09e4c7 | 6e23beff-47f9-4c1a-b2bc-44cb21b6dd6e	a2ee109f-2211-4a74-8a75-0f07d0cfafff | 4e196e83-3466-4560-acba-cc81bb09e4c7 | 6e23beff-47f9-4c1a-b2bc-44cb21b6dd6e	-1.5	-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+delayed		-1.0	delayed		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+delightful		1.0	delightful		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+denda tidak_wajar		-1.5	denda tidak_wajar		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+dependable		1.0	dependable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+desain bingung		-2.0	desain bingung		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+desain menarik		3.0	desain menarik		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+desain ramah anak		1.5	desain ramah anak		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+desain rapi		1.5	desain rapi		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+desain responsif		1.5	desain responsif		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+desirable		1.0	desirable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+disappoint		-1.0	disappoint		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+disappointing		-1.0	disappointing		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+disfungsi		-1.0	disfungsi		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+disgusting		-1.0	disgusting		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+diskriminasi		-1.0	diskriminasi		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+dismal		-1.0	dismal		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+disruptive		-1.0	disruptive		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+downgraded		-1.0	downgraded		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+download error		-2.0	download error		1	1	f3ca74ac-6ac3-4810-a6d6-40ca4a6fa012	f3ca74ac-6ac3-4810-a6d6-40ca4a6fa012			False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+download gagal		-2.0	download gagal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+dreadful		-1.0	dreadful		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+dysfunctional		-1.0	dysfunctional		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+edukatif		1.0	edukatif		2	2	06e8560c-c079-4f5d-a1ae-528fb03fe597 | 3a3aa7f1-e58b-40e3-8967-14ef1d166d24	06e8560c-c079-4f5d-a1ae-528fb03fe597 | 3a3aa7f1-e58b-40e3-8967-14ef1d166d24		2.0	False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+efektif		1.0	efektif		0	0			1.5	2.0	False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+effective		1.0	effective		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+efficient		1.0	efficient		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+effortless		1.0	effortless		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+efisien	2.0	2.0	efisien		3	3	e7d25dbc-098c-483f-b7c1-74a9d448930a | 295802b5-0035-4fad-a5aa-0d61a5ba6bc3 | 98302598-fab7-44b5-a5af-61b5851fc51f	e7d25dbc-098c-483f-b7c1-74a9d448930a | 295802b5-0035-4fad-a5aa-0d61a5ba6bc3 | 98302598-fab7-44b5-a5af-61b5851fc51f		2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+egois		-1.0	egois		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+elegant		1.0	elegant		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+enak	2.0	2.0	enak		12	12	ff789f5b-d3ca-40bb-8a66-d4a41e11abc2 | c20168d8-a532-42cc-9fa8-9fdc01d5c787 | 3ca19172-1984-4cdb-b678-a3ad35b89462	ff789f5b-d3ca-40bb-8a66-d4a41e11abc2 | c20168d8-a532-42cc-9fa8-9fdc01d5c787 | 3ca19172-1984-4cdb-b678-a3ad35b89462	1.0	1.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+enak banget		2.0	enak banget		2	2	c20168d8-a532-42cc-9fa8-9fdc01d5c787 | 14ece45e-b70e-4050-87e0-012b1167c363	c20168d8-a532-42cc-9fa8-9fdc01d5c787 | 14ece45e-b70e-4050-87e0-012b1167c363	1.5		False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+energik		1.0	energik		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+engaging		1.0	engaging		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+enjoy	2.0	2.0	enjoy		2	2	77554460-9548-4399-82a4-ba9e9ac42b7f | 5b096199-7f09-461b-a66e-220aced0c5bd	77554460-9548-4399-82a4-ba9e9ac42b7f | 5b096199-7f09-461b-a66e-220aced0c5bd	1.5	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+enjoyable		1.0	enjoyable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+entertaining		1.0	entertaining		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+epic		1.0	epic		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+error	-2.0	-2.0	error		31	31	8d3db64c-365e-4562-a555-93ad4420e5ff | 639b2aaf-52b4-4e46-aa9f-d3359f763abe | ec2fad22-cdef-4246-a709-cd3d17b9aaf0	8d3db64c-365e-4562-a555-93ad4420e5ff | 639b2aaf-52b4-4e46-aa9f-d3359f763abe | ec2fad22-cdef-4246-a709-cd3d17b9aaf0	-2.0	-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+error mulu	-3.0	-3.0	error mulu		4	4	639b2aaf-52b4-4e46-aa9f-d3359f763abe | 2493f68c-1556-4348-adfc-ede6f696f4b3 | c1bec9fe-9bb0-4413-86de-9c9233077ca7	639b2aaf-52b4-4e46-aa9f-d3359f763abe | 2493f68c-1556-4348-adfc-ede6f696f4b3 | c1bec9fe-9bb0-4413-86de-9c9233077ca7	-2.0		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+error terus	-3.0	-3.0	error terus		3	3	4e882f97-a78f-4289-96d2-f4c8a067adcb | 8264ed0c-095a-4a7d-a2c6-9764c7a57e55 | bb245aaf-f794-4601-91eb-4da40b55a064	4e882f97-a78f-4289-96d2-f4c8a067adcb | 8264ed0c-095a-4a7d-a2c6-9764c7a57e55 | bb245aaf-f794-4601-91eb-4da40b55a064			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+evaluasi praktis		2.0	evaluasi praktis		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+excellent	3.0	3.0	excellent		2	2	a70d34a2-10b8-4a41-aa11-2f1deb791621 | fa9d10f5-0cbe-4f54-9d12-d5765300f931	a70d34a2-10b8-4a41-aa11-2f1deb791621 | fa9d10f5-0cbe-4f54-9d12-d5765300f931	2.0	2.0	False	dipertahankan	pujian kuat atau frasa penegasan
+exceptional		1.0	exceptional		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+excessive		-1.0	excessive		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+exemplary		1.0	exemplary		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+exhausting		-1.0	exhausting		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+fabulous		1.0	fabulous		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+faedah		1.0	faedah		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+failed		-1.0	failed		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+failing		-1.0	failing		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+fantastic	3.0	3.0	fantastic		1	1	7fc09ecf-3f4c-420d-b1ad-b15c7c0722ab	7fc09ecf-3f4c-420d-b1ad-b15c7c0722ab	2.0		False	dipertahankan	pujian kuat atau frasa penegasan
+fantastis		1.0	fantastis		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+fascinating		1.0	fascinating		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+fatal		-1.0	fatal		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+faulty		-1.0	faulty		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+favorit	2.0	2.0	favorit		2	2	845d33c8-181a-43c9-8a28-25eeff4f0925 | 50e2ef7c-a7a4-4458-8b25-9b77d24f3499	845d33c8-181a-43c9-8a28-25eeff4f0925 | 50e2ef7c-a7a4-4458-8b25-9b77d24f3499	1.5	1.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+fenomenal		1.0	fenomenal		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+file corrupt		-1.5	file corrupt		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+file hilang		-1.5	file hilang		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+file tidak_baca		-1.5	file tidak_baca		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+file tidak_simpan		-1.5	file tidak_simpan		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+fitur hilang		-1.5	fitur hilang		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+fitur kunci		-1.5	fitur kunci		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+fitur manfaat		2.0	fitur manfaat		1	1	c4139aad-36a7-4e5d-a324-e27a9e68fa8f	c4139aad-36a7-4e5d-a324-e27a9e68fa8f			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+fitur menarik		3.0	fitur menarik		1	1	dad779c0-f082-480e-b369-719f34d629b7	dad779c0-f082-480e-b369-719f34d629b7			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+fitur tidak_dapat akses		-1.5	fitur tidak_dapat akses		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+fitur tidak_fungsi		-1.5	fitur tidak_fungsi		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+flawless		1.0	flawless		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+fleksibel		1.0	fleksibel		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+flimsy		-1.0	flimsy		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+fluent		1.0	fluent		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+font jelas		2.0	font jelas		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+font terlalu kecil		-1.5	font terlalu kecil		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+force close	-3.0	-3.0	force close		1	1	ae9a88f8-5325-44c6-902f-39e170d2f03b	ae9a88f8-5325-44c6-902f-39e170d2f03b	-2.5		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+friendly		1.0	friendly		1	1	22b78d8a-c3f0-437d-ad86-13f2bb62a121	22b78d8a-c3f0-437d-ad86-13f2bb62a121		-2.0	False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+frozen		-1.0	frozen		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+frustrasi		-1.0	frustrasi		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+frustrating		-1.0	frustrating		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+fun	2.0	2.0	fun		8	8	4369d492-7900-4746-bcdb-919e263751c5 | 5d0a0c37-a584-4289-baf3-bfcbd04e98c9 | 80374d88-7db1-4101-a5d5-b7399bc3707d	4369d492-7900-4746-bcdb-919e263751c5 | 5d0a0c37-a584-4289-baf3-bfcbd04e98c9 | 80374d88-7db1-4101-a5d5-b7399bc3707d	1.5	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+fungsional		1.0	fungsional		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+gacor	2.0	2.0	gacor		4	4	7dbbf6e6-6815-41d5-9389-88855f67eb8f | 44b6ae23-76d2-4f19-acd5-936803a5f5d4 | c729be6b-dc9b-41ba-85aa-b7a3dcb432be	7dbbf6e6-6815-41d5-9389-88855f67eb8f | 44b6ae23-76d2-4f19-acd5-936803a5f5d4 | c729be6b-dc9b-41ba-85aa-b7a3dcb432be	1.5	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+gagal	-2.0	-2.0	gagal		2	2	4d023486-83c6-4811-bae3-68ce25c3e8a0 | 0abe7bb3-e083-442c-afab-150f0256db17	4d023486-83c6-4811-bae3-68ce25c3e8a0 | 0abe7bb3-e083-442c-afab-150f0256db17	-1.5	-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+gagal daftar		-2.0	gagal daftar		0	0					False	ditambahkan	hambatan eksplisit pada tindakan tertentu di aplikasi
+gagal login	-3.0	-3.0	gagal login		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+gagal masuk	-3.0	-3.0	gagal masuk		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+gagal muat	-3.0	-3.0	gagal muat		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+gaje	-2.0	-2.0	gaje		1	1	15bd247e-bc4a-4606-87b2-3a46575c352c	15bd247e-bc4a-4606-87b2-3a46575c352c		-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+gajelas	-2.0	-2.0	gajelas		5	5	4329c440-e436-4137-a690-13d17ef95f0f | bf1d6266-2148-4538-ba3b-939ec0987bfe | c1e0a1d5-856a-4e75-9f6f-c29dff26f6da	4329c440-e436-4137-a690-13d17ef95f0f | bf1d6266-2148-4538-ba3b-939ec0987bfe | c1e0a1d5-856a-4e75-9f6f-c29dff26f6da	-1.5	-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+gambar buram		-1.5	gambar buram		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+gambar jernih		1.5	gambar jernih		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+gambar tidak_muncul		-2.0	gambar tidak_muncul		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+game lancar		2.0	game lancar		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+game menarik		3.0	game menarik		1	1	67886f7c-1e7a-4a0d-a124-03e10d600f7c	67886f7c-1e7a-4a0d-a124-03e10d600f7c			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+gampang	2.0	2.0	gampang		12	12	ff789f5b-d3ca-40bb-8a66-d4a41e11abc2 | 37f310f1-fe66-4c78-add2-6b774621af1e | 5986defe-9691-4610-ac0d-1eda902df126	ff789f5b-d3ca-40bb-8a66-d4a41e11abc2 | 37f310f1-fe66-4c78-add2-6b774621af1e | 5986defe-9691-4610-ac0d-1eda902df126	1.0		False	dipertahankan	penilaian positif atau ekspresi kepuasan
+gandos		1.0	gandos		1	1	f4a8e9d6-9cad-420f-b881-ea4e2e6448bf	f4a8e9d6-9cad-420f-b881-ea4e2e6448bf	1.5		False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+ganggu	-2.0	-2.0	ganggu		1	1	bd05aa6b-5958-4326-96fa-f32422e2874a	bd05aa6b-5958-4326-96fa-f32422e2874a		-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+ganggu akses		-2.0	ganggu akses		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+ganggu koneksi		-2.0	ganggu koneksi		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+ganggu sistem		-2.0	ganggu sistem		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+ganggu teknis		-2.0	ganggu teknis		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+ganggu ulang		-2.0	ganggu ulang		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+gelisah		-1.0	gelisah		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+gemar		1.0	gemar		0	0					False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+gembira		1.0	gembira		2	2	036b9564-5239-4894-9e8a-e7f524877534 | 4579a165-e593-4f78-bec2-1921d3b5f381	036b9564-5239-4894-9e8a-e7f524877534 | 4579a165-e593-4f78-bec2-1921d3b5f381		2.0	False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+gemilang		1.0	gemilang		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+gesit		1.0	gesit		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+glitch		-1.0	glitch		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+glitchy		-1.0	glitchy		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+good	2.0	2.0	good		30	30	e6133ea1-6ee3-4e85-84d5-7b1034ff843d | 42502372-1ada-4605-bd72-cd77ce92d227 | 140c5a7b-eb04-46d0-a2f8-9ff8d130bc3c	e6133ea1-6ee3-4e85-84d5-7b1034ff843d | 42502372-1ada-4605-bd72-cd77ce92d227 | 140c5a7b-eb04-46d0-a2f8-9ff8d130bc3c	1.5	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+good job		2.0	good job		2	2	e6133ea1-6ee3-4e85-84d5-7b1034ff843d | a252c8f3-422a-4b75-b62c-f1c94ac913f9	e6133ea1-6ee3-4e85-84d5-7b1034ff843d | a252c8f3-422a-4b75-b62c-f1c94ac913f9	1.5		False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+goodd		1.0	goodd		3	3	d478148c-c228-42e0-ab75-5bf4197d6685 | 43a1940d-ce5e-4022-9b4c-eb88d11a541c | fb9715fd-0340-41b7-b24e-ec377fd958cc	d478148c-c228-42e0-ab75-5bf4197d6685 | 43a1940d-ce5e-4022-9b4c-eb88d11a541c | fb9715fd-0340-41b7-b24e-ec377fd958cc		2.0	False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+grateful		1.0	grateful		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+gratis		1.0	gratis		12	12	8fda7769-b9eb-4c24-9f91-d1546a8da816 | 8dc45c34-b330-4f2a-a77e-42b34d52c3ef | 120af7ff-b0f4-4677-b8f0-e291de8f877f	8fda7769-b9eb-4c24-9f91-d1546a8da816 | 8dc45c34-b330-4f2a-a77e-42b34d52c3ef | 120af7ff-b0f4-4677-b8f0-e291de8f877f		3.0	False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+great	2.0	2.0	great		5	5	9aa740a0-6867-4af8-9b49-a46c3c81f03b | 3618dcde-44ce-41f4-a335-6bf387aa8d84 | d3e47fbc-4a9f-4cf5-ab58-4788315d9055	9aa740a0-6867-4af8-9b49-a46c3c81f03b | 3618dcde-44ce-41f4-a335-6bf387aa8d84 | d3e47fbc-4a9f-4cf5-ab58-4788315d9055	2.0	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+gud		1.0	gud		2	2	394e23d2-9296-4355-9bfe-31c85183104f | d4381c5f-8759-4b44-9047-b4c19445e458	394e23d2-9296-4355-9bfe-31c85183104f | d4381c5f-8759-4b44-9047-b4c19445e458		2.0	False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+halted		-1.0	halted		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+hambat		-1.0	hambat		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+hancur		-1.0	hancur		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+handy		1.0	handy		1	1	53828aed-5c35-4f2a-82ff-da7378f07935	53828aed-5c35-4f2a-82ff-da7378f07935			False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+hang		-1.0	hang		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+happy	2.0	2.0	happy		5	5	e2cdaeba-5278-417a-8c08-6bfc13f21079 | cb6f8902-b5e6-4a0e-937c-38746ee3c4e7 | dbc73bbc-17a9-4659-a26a-c9b2d21baf32	e2cdaeba-5278-417a-8c08-6bfc13f21079 | cb6f8902-b5e6-4a0e-937c-38746ee3c4e7 | dbc73bbc-17a9-4659-a26a-c9b2d21baf32	1.5	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+harga terlalu mahal		-1.5	harga terlalu mahal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+harga tidak_masuk_akal		-1.5	harga tidak_masuk_akal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+harmful		-1.0	harmful		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+hasil cepat		1.5	hasil cepat		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+hasil hilang		-1.5	hasil hilang		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+hasil tidak_akurat		-2.0	hasil tidak_akurat		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+hasil tidak_muncul		-2.0	hasil tidak_muncul		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+hasil tidak_simpan		-1.5	hasil tidak_simpan		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+hebat	2.0	2.0	hebat		4	4	ca0094fc-689b-407b-ab68-95ad1ea486ae | 5cc1a9c7-9268-4cd9-b134-6359e120070b | f2450689-40f0-4ddf-987c-a71a115529d9	ca0094fc-689b-407b-ab68-95ad1ea486ae | 5cc1a9c7-9268-4cd9-b134-6359e120070b | f2450689-40f0-4ddf-987c-a71a115529d9	1.5	3.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+helpful		1.0	helpful		0	0			1.5		False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+helpfull	2.0	2.0	helpfull		4	4	0530f2b2-1b51-4e6b-a0d8-37df7ba60dbf | 1e87f6ce-c034-4102-bad3-c569fa85b581 | 9667214d-5f41-48cf-882d-24360acd8e57	0530f2b2-1b51-4e6b-a0d8-37df7ba60dbf | 1e87f6ce-c034-4102-bad3-c569fa85b581 | 9667214d-5f41-48cf-882d-24360acd8e57	1.5	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+hemat baterai		1.5	hemat baterai		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+hemat biaya		1.5	hemat biaya		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+hemat daya		1.5	hemat daya		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+hemat kuota		1.5	hemat kuota		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+hemat waktu		1.5	hemat waktu		1	1	1fdb4646-cf22-4b23-bdb9-588163b6ca8a	1fdb4646-cf22-4b23-bdb9-588163b6ca8a			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+hibur	2.0	2.0	hibur		3	3	21ee0bbe-b05f-447f-ad8c-10247801a161 | cf2b98d6-8d4c-40a3-b4d5-d9d0bc0c700e | fc0bafb3-e76f-45f3-88d3-4e95d6422741	21ee0bbe-b05f-447f-ad8c-10247801a161 | cf2b98d6-8d4c-40a3-b4d5-d9d0bc0c700e | fc0bafb3-e76f-45f3-88d3-4e95d6422741	1.0	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+hina		-1.0	hina		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+horrible		-1.0	horrible		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+horrid		-1.0	horrid		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+ideal		1.0	ideal		1	1	92250838-55e4-4607-bceb-1171fe943a10	92250838-55e4-4607-bceb-1171fe943a10			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+iklan ganggu	-3.0	-3.0	iklan ganggu		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+iklan lebih		-1.5	iklan lebih		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+iklan muncul terus		-1.5	iklan muncul terus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+iklan terlalu banyak		-1.5	iklan terlalu banyak		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+iklan terus	-3.0	-3.0	iklan terus		1	1	baa7b537-ebc0-42a8-b621-3c6edb6c2a6b	baa7b537-ebc0-42a8-b621-3c6edb6c2a6b			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+iklan tidak_bisa tutup		-2.0	iklan tidak_bisa tutup		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+ilegal		-1.0	ilegal		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+impresif		1.0	impresif		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+impressive		1.0	impressive		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+incompatible		-1.0	incompatible		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+inconsistent		-1.0	inconsistent		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+inconvenient		-1.0	inconvenient		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+incredible		1.0	incredible		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+inefficient		-1.0	inefficient		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+informatif		1.0	informatif		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+ingenious		1.0	ingenious		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+inkompatibel		-1.0	inkompatibel		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+inovatif	2.0	2.0	inovatif		5	5	b9b57483-9d15-44d8-91c9-2f220b79d667 | 0f1909c4-ff70-420a-97b7-b48688398ee6 | f4cb1a80-aa69-45dc-bd17-d451d5b58f6c	b9b57483-9d15-44d8-91c9-2f220b79d667 | 0f1909c4-ff70-420a-97b7-b48688398ee6 | f4cb1a80-aa69-45dc-bd17-d451d5b58f6c		2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+input tidak_baca		-1.5	input tidak_baca		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+insightful		1.0	insightful		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+inspiratif		1.0	inspiratif		1	1	5680a43d-e4c5-4a64-877b-f2a84e2491e6	5680a43d-e4c5-4a64-877b-f2a84e2491e6			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+inspiring		1.0	inspiring		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+interaktif	2.0	2.0	interaktif		12	12	f0e0aed6-7018-4026-bbba-2765e65e873f | 335434e4-0c97-4e29-8575-d344dafb05a4 | 5523ad0c-962d-4b6e-b668-8e76eaa5b168	f0e0aed6-7018-4026-bbba-2765e65e873f | 335434e4-0c97-4e29-8575-d344dafb05a4 | 5523ad0c-962d-4b6e-b668-8e76eaa5b168	1.5	3.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+interesting		1.0	interesting		2	2	44a9a635-5bc1-40bb-afad-ad942c248e7b | 47efb13c-b977-416f-9bcb-211417b23a0c	44a9a635-5bc1-40bb-afad-ad942c248e7b | 47efb13c-b977-416f-9bcb-211417b23a0c		2.0	False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+intuitif		1.0	intuitif		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+intuitive		1.0	intuitive		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+invalid	-2.0	-2.0	invalid		1	1	ec20e15b-7dcb-467e-aabb-d519840489af	ec20e15b-7dcb-467e-aabb-d519840489af			False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+irritating		-1.0	irritating		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+istimewa		1.0	istimewa		1	1	42516f9a-0b46-4b21-b070-5d7f40751b9c	42516f9a-0b46-4b21-b070-5d7f40751b9c			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+jadi pintar	2.0	2.0	jadi pintar		9	9	a9f3ec44-18ca-4a9b-b63d-4949f1e91205 | 4866d068-2d2a-4451-85cc-a3395439d0e9 | da943514-5278-43cc-aadd-5307deec8bdb	a9f3ec44-18ca-4a9b-b63d-4949f1e91205 | 4866d068-2d2a-4451-85cc-a3395439d0e9 | da943514-5278-43cc-aadd-5307deec8bdb			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+jadul		-1.0	jadul		1	1	a81ddeb4-fb51-4265-ab8c-067ef24efb27	a81ddeb4-fb51-4265-ab8c-067ef24efb27			False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+jago		1.0	jago		1	1	bd19f4a2-9de2-4f91-a694-6d40e3e17218	bd19f4a2-9de2-4f91-a694-6d40e3e17218		2.0	False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+jarang crash		1.5	jarang crash		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+jarang error		1.5	jarang error		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+jawab akurat		1.5	jawab akurat		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+jawab benar anggap salah	-3.0	-3.0	jawab benar anggap salah		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+jawab hilang	-3.0	-3.0	jawab hilang		1	1	18bfc8fe-fb41-40db-ac32-601128f2f9eb	18bfc8fe-fb41-40db-ac32-601128f2f9eb			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+jawab tidak_catat		-1.5	jawab tidak_catat		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+jawab tidak_kirim		-1.5	jawab tidak_kirim		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+jawab tidak_simpan		-1.5	jawab tidak_simpan		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+jawab ubah sendiri		-1.5	jawab ubah sendiri		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+jebak		-1.0	jebak		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+jebol		-1.0	jebol		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+jelas	2.0	2.0	jelas		4	4	33a9e9a7-e1b0-4321-960b-d5e11952abfd | 9d817252-7bdb-4dea-af4c-8f96319f7509 | 4a0bb112-363a-4a7d-97ae-99553497be08	33a9e9a7-e1b0-4321-960b-d5e11952abfd | 9d817252-7bdb-4dea-af4c-8f96319f7509 | 4a0bb112-363a-4a7d-97ae-99553497be08	1.0		False	dipertahankan	penilaian positif atau ekspresi kepuasan
+jelas informatif		2.0	jelas informatif		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+jelek	-2.0	-2.0	jelek		26	26	e140bf0b-e452-43a5-a3ac-f683570e8392 | df1d1d17-9a67-4c24-9ae2-93f14be9b352 | 50208bff-fc72-42f3-babf-488cee72ad2a	e140bf0b-e452-43a5-a3ac-f683570e8392 | df1d1d17-9a67-4c24-9ae2-93f14be9b352 | 50208bff-fc72-42f3-babf-488cee72ad2a	-1.5	-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+jelek banget	-3.0	-3.0	jelek banget		2	2	b13e2764-ec9d-4d8b-a559-5a7764c39c0f | de0f019b-239b-4478-9072-649923e0e650	b13e2764-ec9d-4d8b-a559-5a7764c39c0f | de0f019b-239b-4478-9072-649923e0e650	-2.0		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+jempol		1.0	jempol		1	1	7537ed8b-8350-479c-943a-bbf47f94ed6a	7537ed8b-8350-479c-943a-bbf47f94ed6a			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+jemu		-1.0	jemu		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+jenaka		1.0	jenaka		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+jengkel	-2.0	-2.0	jengkel		1	1	11d18aee-09ef-4751-9724-5c22965749bf	11d18aee-09ef-4751-9724-5c22965749bf			False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+jitu		1.0	jitu		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+jlek	-2.0	-2.0	jlek		2	2	ff875cd6-543f-4bc2-b9ab-07a5730ec9f8 | 1ea887fb-237e-488d-8468-820670115c02	ff875cd6-543f-4bc2-b9ab-07a5730ec9f8 | 1ea887fb-237e-488d-8468-820670115c02	-1.5	-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+jorok		-1.0	jorok		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+jos		1.0	jos		3	3	81da83c1-1d37-481c-a2fb-9a222c422c70 | f2ef0dbc-a156-4475-8d26-539f6463b4cd | 510e94b7-8330-40e9-b40b-c6d3366fc1ab	81da83c1-1d37-481c-a2fb-9a222c422c70 | f2ef0dbc-a156-4475-8d26-539f6463b4cd | 510e94b7-8330-40e9-b40b-c6d3366fc1ab	1.5	2.0	False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+joyful		1.0	joyful		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+joyous		1.0	joyous		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+juara		1.0	juara		4	4	21edaea5-eef8-4dc0-8cd9-722c288e8a36 | aaa89bc1-56fc-4fe5-85d3-8855ed367daf | dd9a54fb-3393-4537-b3e3-fb99a282866a	21edaea5-eef8-4dc0-8cd9-722c288e8a36 | aaa89bc1-56fc-4fe5-85d3-8855ed367daf | dd9a54fb-3393-4537-b3e3-fb99a282866a	1.5	2.0	False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+kacau		-1.0	kacau		1	1	1d8b1d5b-3f7b-4635-be73-0298aebd016e	1d8b1d5b-3f7b-4635-be73-0298aebd016e			False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+kadaluarsa		-1.0	kadaluarsa		1	1	d8ec55ab-a0f6-4f85-90d5-d03ef32a6454	d8ec55ab-a0f6-4f85-90d5-d03ef32a6454			False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+kagum		1.0	kagum		0	0					False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+kaku		-1.0	kaku		2	2	4302ae22-1f73-448a-885d-1e94c3aba492 | 5eb478b6-f020-4949-9077-965c8792a656	4302ae22-1f73-448a-885d-1e94c3aba492 | 5eb478b6-f020-4949-9077-965c8792a656			False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+kalut		-1.0	kalut		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+kapok		-1.0	kapok		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+kasar		-1.0	kasar		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+kece		1.0	kece		1	1	d44b4c62-9ef4-427c-b00a-98edae0bb723	d44b4c62-9ef4-427c-b00a-98edae0bb723	1.5		False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+kecewa	-2.0	-2.0	kecewa		4	4	7c6233b9-ee59-498a-9f93-240fd7949c09 | ebc1e497-2c3c-4b31-acb9-03172c05aa64 | cd5b2571-ab37-44ab-a870-82944f3f94f2	7c6233b9-ee59-498a-9f93-240fd7949c09 | ebc1e497-2c3c-4b31-acb9-03172c05aa64 | cd5b2571-ab37-44ab-a870-82944f3f94f2	-2.0	-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+kecewa parah	-3.0	-3.0	kecewa parah		1	1	7c6233b9-ee59-498a-9f93-240fd7949c09	7c6233b9-ee59-498a-9f93-240fd7949c09	-2.5		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+keliru		-1.0	keliru		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+keluar sendiri	-3.0	-3.0	keluar sendiri		8	8	956fc906-7811-48fb-9c1e-751b6ff46a44 | fed82c04-d1da-4e76-9120-c31bb476b5fb | 8ee1164d-d0b5-48d3-9265-a18f56aeb0b9	956fc906-7811-48fb-9c1e-751b6ff46a44 | fed82c04-d1da-4e76-9120-c31bb476b5fb | 8ee1164d-d0b5-48d3-9265-a18f56aeb0b9	-2.0		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+keluar terus	-3.0	-3.0	keluar terus		1	1	2fb705ed-8bb7-4369-8573-d28774c298f3	2fb705ed-8bb7-4369-8573-d28774c298f3			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+keluar tiba tiba	-3.0	-3.0	keluar tiba tiba		0	0			-2.0		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+kendala	-2.0	-2.0	kendala		2	2	5efcc9b8-afbe-4e50-9fb6-fd6290292bb4 | 92ea2719-5c2b-47a3-a4eb-91e196d9a65d	5efcc9b8-afbe-4e50-9fb6-fd6290292bb4 | 92ea2719-5c2b-47a3-a4eb-91e196d9a65d	-1.0	-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+kereeen		1.0	kereeen		2	2	f6f9e238-767e-42ad-9637-9da2e2aff929 | 2dcb2b7a-c6e8-40d7-bcb0-9ccecfb3215b	f6f9e238-767e-42ad-9637-9da2e2aff929 | 2dcb2b7a-c6e8-40d7-bcb0-9ccecfb3215b			False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+kereen	2.0	2.0	kereen		3	3	a1cccb4a-d4c3-47eb-a956-18f98b9ec7fc | f8aa78af-b23b-4b70-bc21-622114d40ccb | d9c63409-2baf-4f35-a2db-f7d7746b4a33	a1cccb4a-d4c3-47eb-a956-18f98b9ec7fc | f8aa78af-b23b-4b70-bc21-622114d40ccb | d9c63409-2baf-4f35-a2db-f7d7746b4a33	1.5	2.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+keren	2.0	2.0	keren		71	71	94168918-0078-4d48-998d-18228faea163 | e44ed08b-4871-4a82-b202-f1ae6a2e552e | ff789f5b-d3ca-40bb-8a66-d4a41e11abc2	94168918-0078-4d48-998d-18228faea163 | e44ed08b-4871-4a82-b202-f1ae6a2e552e | ff789f5b-d3ca-40bb-8a66-d4a41e11abc2	2.0	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+keren abis		2.0	keren abis		1	1	81a741a6-2252-4b31-b8e7-d70b2f4354d6	81a741a6-2252-4b31-b8e7-d70b2f4354d6	2.0		False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+keren banget	3.0	3.0	keren banget		10	10	9aa3d850-98bf-4793-8a71-6eece15e63f0 | 0d366417-b450-4638-8e50-80ab73463526 | f9a920c0-cb40-4048-bf64-8a54a33a4efa	9aa3d850-98bf-4793-8a71-6eece15e63f0 | 0d366417-b450-4638-8e50-80ab73463526 | f9a920c0-cb40-4048-bf64-8a54a33a4efa	2.0		False	dipertahankan	pujian kuat atau frasa penegasan
+keren parah	3.0	3.0	keren parah		0	0					False	dipertahankan	pujian kuat atau frasa penegasan
+kerenn	2.0	2.0	kerenn		4	4	2f169ca9-c149-46b2-b60d-5ca0957a4b8f | d7079d3c-b401-4ca4-9992-b91976e47605 | 6404b465-78a1-414d-9dbe-579f668260df	2f169ca9-c149-46b2-b60d-5ca0957a4b8f | d7079d3c-b401-4ca4-9992-b91976e47605 | 6404b465-78a1-414d-9dbe-579f668260df	1.5	2.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+kerennn	2.0	2.0	kerennn		2	2	d85ac69f-9a7c-412c-8d53-c88680f9eb7b | ac82c711-45d3-4efa-839b-d64137fe6cc0	d85ac69f-9a7c-412c-8d53-c88680f9eb7b | ac82c711-45d3-4efa-839b-d64137fe6cc0	1.5	2.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+kerennnn	2.0	2.0	kerennnn		2	2	5c862e94-e219-49c9-b017-ed5ecf1ba199 | 7946feb8-8609-47a8-b5bb-da2afc8fd4b9	5c862e94-e219-49c9-b017-ed5ecf1ba199 | 7946feb8-8609-47a8-b5bb-da2afc8fd4b9	1.5		False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+kerennnnn	2.0	2.0	kerennnnn		2	2	af70591d-296c-4677-a668-383d863278d9 | 2004c4e0-059d-4d7e-9693-9578d12c7996	af70591d-296c-4677-a668-383d863278d9 | 2004c4e0-059d-4d7e-9693-9578d12c7996	1.5		False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+kerja stabil		2.0	kerja stabil		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+kesal		-1.0	kesal		0	0			-1.5		False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+kesel	-2.0	-2.0	kesel		1	1	3ca19172-1984-4cdb-b678-a3ad35b89462	3ca19172-1984-4cdb-b678-a3ad35b89462	-1.5		False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+kode kadaluarsa		-1.5	kode kadaluarsa		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+kode masalah		-1.5	kode masalah		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+kode mudah pakai		2.0	kode mudah pakai		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+kode tidak_baca		-1.5	kode tidak_baca		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+kode tidak_cocok		-2.0	kode tidak_cocok		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+kode tidak_kirim		-1.5	kode tidak_kirim		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+kode tidak_muncul		-2.0	kode tidak_muncul		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+kode tidak_terima		-1.5	kode tidak_terima		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+kode tidak_valid		-1.5	kode tidak_valid		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+kode verifikasi salah		-1.5	kode verifikasi salah		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+komplet		1.0	komplet		1	1	40d23c9a-e511-4495-bf7f-f7856c5fb669	40d23c9a-e511-4495-bf7f-f7856c5fb669			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+komprehensif		1.0	komprehensif		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+komunikatif		1.0	komunikatif		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+koneksi putus	-3.0	-3.0	koneksi putus		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+koneksi stabil		2.0	koneksi stabil		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+konsisten		1.0	konsisten		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+konten buruk		-2.0	konten buruk		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+konten interaktif		2.0	konten interaktif		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+konten keliru		-1.5	konten keliru		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+konten tidak_akurat		-2.0	konten tidak_akurat		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+konten tidak_relevan		-1.5	konten tidak_relevan		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+konten tidak_sesuai		-2.0	konten tidak_sesuai		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+kooperatif		1.0	kooperatif		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+kreatif	2.0	2.0	kreatif		5	5	6ede98fb-9446-468f-84a3-2ec416920ba0 | 8db29e0b-eb2e-46fb-a0b7-23bbb6e68db7 | 50bbdffc-47bb-42ec-851e-758d49af9812	6ede98fb-9446-468f-84a3-2ec416920ba0 | 8db29e0b-eb2e-46fb-a0b7-23bbb6e68db7 | 50bbdffc-47bb-42ec-851e-758d49af9812		2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+kredibel		1.0	kredibel		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+kualitas buruk		-2.0	kualitas buruk		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+kuat ingat		1.5	kuat ingat		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+kuis menarik		3.0	kuis menarik		3	3	2b8a3937-d78e-4532-a600-4119ed3ce8e6 | f554878c-69df-45a7-ab0b-a45ae4125479 | 00bc253d-09f3-4133-b103-8ed3b107dd9c	2b8a3937-d78e-4532-a600-4119ed3ce8e6 | f554878c-69df-45a7-ab0b-a45ae4125479 | 00bc253d-09f3-4133-b103-8ed3b107dd9c			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+kuota boros	-3.0	-3.0	kuota boros		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+kuota irit		1.5	kuota irit		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+kurang_jelas	-1.0	-1.0	kurang_jelas		0	0					False	dipertahankan	hambatan ringan yang dinyatakan langsung
+kurang_puas	-1.0	-1.0	kurang_puas		0	0					False	dipertahankan	hambatan ringan yang dinyatakan langsung
+lag	-2.0	-2.0	lag		54	54	9eb967c2-e12a-4f68-85ce-750c3dae799f | 3153b916-2390-4de3-abb8-57dbb5a67076 | 7c6233b9-ee59-498a-9f93-240fd7949c09	9eb967c2-e12a-4f68-85ce-750c3dae799f | 3153b916-2390-4de3-abb8-57dbb5a67076 | 7c6233b9-ee59-498a-9f93-240fd7949c09	-2.0	-3.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+lag banget	-3.0	-3.0	lag banget		5	5	8f385b2e-6d2e-4d79-ab55-77993f75758b | cb05426f-3875-487f-b156-50c1fbefeca9 | 476363b7-d8d2-436a-89d3-17a5c25c352a	8f385b2e-6d2e-4d79-ab55-77993f75758b | cb05426f-3875-487f-b156-50c1fbefeca9 | 476363b7-d8d2-436a-89d3-17a5c25c352a			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+lag kali		-2.0	lag kali		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+lag parah	-3.0	-3.0	lag parah		4	4	7c6233b9-ee59-498a-9f93-240fd7949c09 | 476363b7-d8d2-436a-89d3-17a5c25c352a | 2e17627f-5e4e-46be-990b-b0e42e3a5f3e	7c6233b9-ee59-498a-9f93-240fd7949c09 | 476363b7-d8d2-436a-89d3-17a5c25c352a | 2e17627f-5e4e-46be-990b-b0e42e3a5f3e	-2.5		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+lag terus		-2.0	lag terus		1	1	47013f6e-e073-4ab0-9b44-681a309f4117	47013f6e-e073-4ab0-9b44-681a309f4117			False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+lagged		-1.0	lagged		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+laggy		-1.0	laggy		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+lalai		-1.0	lalai		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+lamban sekali		-1.5	lamban sekali		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+lambat	-2.0	-2.0	lambat		9	9	299cdbb3-aadf-4497-865d-7716354fcd60 | 37385649-1acd-4311-9d80-e7e0b6fa9436 | a9809efd-cff7-4a42-9076-e44a8c4470ab	299cdbb3-aadf-4497-865d-7716354fcd60 | 37385649-1acd-4311-9d80-e7e0b6fa9436 | a9809efd-cff7-4a42-9076-e44a8c4470ab	-1.5	-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+lambat banget	-3.0	-3.0	lambat banget		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+lancar	2.0	2.0	lancar		11	11	7cc9bd67-6de9-4043-bd5e-c95deaba4322 | 50fdaaf4-03cc-4e0f-a0e8-b98ad00b5852 | d175a5f8-5398-4783-81f9-8fd147c3e250	7cc9bd67-6de9-4043-bd5e-c95deaba4322 | 50fdaaf4-03cc-4e0f-a0e8-b98ad00b5852 | d175a5f8-5398-4783-81f9-8fd147c3e250	0.5		False	dipertahankan	penilaian positif atau ekspresi kepuasan
+lancar buka		2.0	lancar buka		1	1	0dfcd7ba-6e02-4c62-b0c7-1db42b865248	0dfcd7ba-6e02-4c62-b0c7-1db42b865248			False	ditambahkan	performa positif pada aktivitas tertentu
+latih menarik		3.0	latih menarik		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+laudable		1.0	laudable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+layan buruk		-2.0	layan buruk		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+layan kecewa		-2.0	layan kecewa		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+layar beku		-1.5	layar beku		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+layar blank		-1.5	layar blank		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+layar hitam terus		-1.5	layar hitam terus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+layar kosong terus		-1.5	layar kosong terus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+layar tidak_respons		-2.0	layar tidak_respons		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+legendary		1.0	legendary		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+lemott	-2.0	-2.0	lemott		2	2	8dee73f9-5c48-4851-82e7-81f2c1c96202 | e6521e87-604b-4eff-988d-9bed9a0e8fca	8dee73f9-5c48-4851-82e7-81f2c1c96202 | e6521e87-604b-4eff-988d-9bed9a0e8fca	-2.0	-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+lengkap	2.0	2.0	lengkap		10	10	2ee0717a-7d09-4c3d-a1ee-0874e0a6172e | 1e268437-b3d4-4738-aaeb-5821f1a8275a | 120af7ff-b0f4-4677-b8f0-e291de8f877f	2ee0717a-7d09-4c3d-a1ee-0874e0a6172e | 1e268437-b3d4-4738-aaeb-5821f1a8275a | 120af7ff-b0f4-4677-b8f0-e291de8f877f	1.0	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+licik		-1.0	licik		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+likeable		1.0	likeable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+loading lama	-3.0	-3.0	loading lama		2	2	e239ac0d-40fe-4171-8282-0a817e383ac8 | 9921441f-1da4-4a78-af5c-a043cb2a975f	e239ac0d-40fe-4171-8282-0a817e383ac8 | 9921441f-1da4-4a78-af5c-a043cb2a975f	-2.0		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+loading lama banget	-3.0	-3.0	loading lama banget		2	2	e239ac0d-40fe-4171-8282-0a817e383ac8 | 9921441f-1da4-4a78-af5c-a043cb2a975f	e239ac0d-40fe-4171-8282-0a817e383ac8 | 9921441f-1da4-4a78-af5c-a043cb2a975f			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+loading terus	-3.0	-3.0	loading terus		4	4	4329c440-e436-4137-a690-13d17ef95f0f | c230a08c-e790-4d41-9589-45581e06beb2 | 2be583c5-37a0-413a-9d3f-3b0586e4fedf	4329c440-e436-4137-a690-13d17ef95f0f | c230a08c-e790-4d41-9589-45581e06beb2 | 2be583c5-37a0-413a-9d3f-3b0586e4fedf	-2.0		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+login error		-2.0	login error		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+login gagal terus		-2.0	login gagal terus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+login kecewa		-2.0	login kecewa		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+login lancar		2.0	login lancar		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+login masalah		-1.5	login masalah		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+login putus		-1.5	login putus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+lot	-2.0	-2.0	lot		32	32	0394d74f-cd38-4a94-b4d4-80a971e64b20 | 600e1006-7995-4f74-bcc0-e6ed647f5872 | 4e882f97-a78f-4289-96d2-f4c8a067adcb	0394d74f-cd38-4a94-b4d4-80a971e64b20 | 600e1006-7995-4f74-bcc0-e6ed647f5872 | 4e882f97-a78f-4289-96d2-f4c8a067adcb	-2.0	-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+lousy		-1.0	lousy		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+lovable		1.0	lovable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+love	2.0	2.0	love		12	12	13e069e3-4da4-469c-aece-65fa1b351130 | c9171b20-1ebc-40b2-a28f-4f4b92ad7208 | 7fe122ce-15e3-4991-be3c-39468a96cc78	13e069e3-4da4-469c-aece-65fa1b351130 | c9171b20-1ebc-40b2-a28f-4f4b92ad7208 | 7fe122ce-15e3-4991-be3c-39468a96cc78	2.0	3.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+loved		1.0	loved		0	0					False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+lovely	2.0	2.0	lovely		1	1	89bc29e7-9fe0-4d2d-8abe-1b2aca2e62a6	89bc29e7-9fe0-4d2d-8abe-1b2aca2e62a6	1.5		False	dipertahankan	penilaian positif atau ekspresi kepuasan
+loving		1.0	loving		0	0					False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+luar biasa	3.0	3.0	luar biasa		17	17	cfdfb36a-b42e-409d-a765-bca7d14861ce | 9a00f2a5-07a7-4167-954d-8a6d0f7f27e3 | 79bdb6f7-be98-4fc6-8429-3cf09c37d8e7	cfdfb36a-b42e-409d-a765-bca7d14861ce | 9a00f2a5-07a7-4167-954d-8a6d0f7f27e3 | 79bdb6f7-be98-4fc6-8429-3cf09c37d8e7	2.0		False	dipertahankan	pujian kuat atau frasa penegasan
+luas wawas		1.5	luas wawas		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+lucuu		1.0	lucuu		3	3	50fdaaf4-03cc-4e0f-a0e8-b98ad00b5852 | 40f68bfd-fcce-49c5-a41b-93659633276b | 3a473329-d82a-431d-bd67-c38d3a8754c5	50fdaaf4-03cc-4e0f-a0e8-b98ad00b5852 | 40f68bfd-fcce-49c5-a41b-93659633276b | 3a473329-d82a-431d-bd67-c38d3a8754c5		2.0	False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+lumpuh		-1.0	lumpuh		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+macet	-2.0	-2.0	macet		3	3	b8185040-4f05-4b6a-ad07-37dcb1e94e16 | cff933a2-a7d7-4c23-b6d2-cb222a5b28ab | c8184139-f6c3-4377-bfab-52d4604ed884	b8185040-4f05-4b6a-ad07-37dcb1e94e16 | cff933a2-a7d7-4c23-b6d2-cb222a5b28ab | c8184139-f6c3-4377-bfab-52d4604ed884	-1.5	-1.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+macet terus		-2.0	macet terus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+main senang		2.0	main senang		1	1	1bcead33-bdc8-4731-8371-42ad1b528bd8	1bcead33-bdc8-4731-8371-42ad1b528bd8			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+malfunction		-1.0	malfunction		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+malu		-1.0	malu		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+mandek		-1.0	mandek		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+manfaat	2.0	2.0	manfaat		58	58	9cf9c470-7536-49f1-a6ec-96200f95bc7a | 9a092512-73a8-40f7-bfef-5a7523b8e9a9 | 27e0acdc-e186-47c4-a27d-3613c7d053fe	9cf9c470-7536-49f1-a6ec-96200f95bc7a | 9a092512-73a8-40f7-bfef-5a7523b8e9a9 | 27e0acdc-e186-47c4-a27d-3613c7d053fe	1.5	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+manfaat banget		2.0	manfaat banget		2	2	9a092512-73a8-40f7-bfef-5a7523b8e9a9 | 3f838aed-ea47-42a1-9799-a7ef622fe86f	9a092512-73a8-40f7-bfef-5a7523b8e9a9 | 3f838aed-ea47-42a1-9799-a7ef622fe86f			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+manfaat guru		2.0	manfaat guru		2	2	ffeb804a-a6fb-4570-9d99-81b2247d5144 | c30241f5-3891-4672-9690-0968dbf566c3	ffeb804a-a6fb-4570-9d99-81b2247d5144 | c30241f5-3891-4672-9690-0968dbf566c3			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+manfaat sekali		2.0	manfaat sekali		5	5	fe01cb7b-c97b-42ac-bdbb-bc0b170a937d | ed2d2039-5427-46c0-b131-76d326b45db0 | 8d38fa21-9a7d-489e-9a8a-182aa20791c3	fe01cb7b-c97b-42ac-bdbb-bc0b170a937d | ed2d2039-5427-46c0-b131-76d326b45db0 | 8d38fa21-9a7d-489e-9a8a-182aa20791c3			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+manfaat untuk ajar		2.0	manfaat untuk ajar		4	4	21ee0bbe-b05f-447f-ad8c-10247801a161 | ce84dea4-acd4-4589-9e8e-a4245a18a425 | 3952fbdb-be52-47f7-a0e0-a40c3486bae5	21ee0bbe-b05f-447f-ad8c-10247801a161 | ce84dea4-acd4-4589-9e8e-a4245a18a425 | 3952fbdb-be52-47f7-a0e0-a40c3486bae5			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+manfaat untuk anak		2.0	manfaat untuk anak		2	2	ec32e9ee-73e7-476c-9f67-5a966d40b6be | 8460f95c-4c46-463f-8d13-b608c4e93302	ec32e9ee-73e7-476c-9f67-5a966d40b6be | 8460f95c-4c46-463f-8d13-b608c4e93302			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mantaaap		1.0	mantaaap		0	0					False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+mantap	2.0	2.0	mantap		51	51	8da45ce8-344d-422f-9395-90a82c5ff896 | 94168918-0078-4d48-998d-18228faea163 | 43eb9049-fa5c-47d1-80b9-dd9767d6d44e	8da45ce8-344d-422f-9395-90a82c5ff896 | 94168918-0078-4d48-998d-18228faea163 | 43eb9049-fa5c-47d1-80b9-dd9767d6d44e	1.5	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+mantap banget		2.0	mantap banget		3	3	1f64be33-d778-4f10-b0e3-26e1347648f0 | c6cd0680-0e66-4807-988e-d833a6fbfe59 | 98c18eaa-ffd7-488a-aefd-740ce68021bd	1f64be33-d778-4f10-b0e3-26e1347648f0 | c6cd0680-0e66-4807-988e-d833a6fbfe59 | 98c18eaa-ffd7-488a-aefd-740ce68021bd			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+mantap jiwa		2.0	mantap jiwa		2	2	94168918-0078-4d48-998d-18228faea163 | c270b02b-aa13-48d3-bc3e-684942828c6b	94168918-0078-4d48-998d-18228faea163 | c270b02b-aa13-48d3-bc3e-684942828c6b			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+mantap sekali		2.0	mantap sekali		2	2	120af7ff-b0f4-4677-b8f0-e291de8f877f | b2f6dfcc-995d-4225-b8b0-d84b95cd171a	120af7ff-b0f4-4677-b8f0-e291de8f877f | b2f6dfcc-995d-4225-b8b0-d84b95cd171a			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+mantapp	2.0	2.0	mantapp		1	1	188d8417-0cfa-4e61-8d4e-edcd2fb21bc8	188d8417-0cfa-4e61-8d4e-edcd2fb21bc8	1.5	2.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+mantappp	2.0	2.0	mantappp		1	1	d067cbc1-3f95-4f7b-b7ec-f30131221c49	d067cbc1-3f95-4f7b-b7ec-f30131221c49	1.5		False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+marah		-1.0	marah		2	2	718f29f9-c591-4cc2-9743-bf91c56e486d | 8f385b2e-6d2e-4d79-ab55-77993f75758b	718f29f9-c591-4cc2-9743-bf91c56e486d | 8f385b2e-6d2e-4d79-ab55-77993f75758b	-1.5	-3.0	False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+markotop		1.0	markotop		2	2	72247ebf-9d84-4212-8ba6-4a8f421bebc0 | 17509bac-3ee7-4d33-8ea6-cf303371c796	72247ebf-9d84-4212-8ba6-4a8f421bebc0 | 17509bac-3ee7-4d33-8ea6-cf303371c796	2.0	2.0	False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+marvelous		1.0	marvelous		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+materi akurat		1.5	materi akurat		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+materi beranta		-1.5	materi beranta		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+materi bingung		-2.0	materi bingung		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+materi interaktif		2.0	materi interaktif		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+materi keliru		-1.5	materi keliru		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+materi menarik		3.0	materi menarik		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+materi tidak_lengkap		-2.0	materi tidak_lengkap		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+materi tidak_relevan		-1.5	materi tidak_relevan		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+materi tidak_sedia		-1.5	materi tidak_sedia		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+media interaktif		2.0	media interaktif		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+memorable		1.0	memorable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+mempermudah	2.0	2.0	mempermudah		8	8	54c4ccaf-d02b-4e3f-95ba-5b62aca96129 | 99d29f20-2aca-4e4a-82fc-98bd4a4ce4bf | 23528458-52fc-47a1-8df8-850eed29ff43	54c4ccaf-d02b-4e3f-95ba-5b62aca96129 | 99d29f20-2aca-4e4a-82fc-98bd4a4ce4bf | 23528458-52fc-47a1-8df8-850eed29ff43	1.5		False	dipertahankan	penilaian positif atau ekspresi kepuasan
+menarik	3.0	3.0	menarik		70	70	c67569c6-928a-45eb-8b18-60bed98cd504 | 732cd8b2-cd92-456a-8693-f28e5f4d447b | 5742d992-8748-44fd-9d3b-3c5239c10d20	c67569c6-928a-45eb-8b18-60bed98cd504 | 732cd8b2-cd92-456a-8693-f28e5f4d447b | 5742d992-8748-44fd-9d3b-3c5239c10d20			False	dipertahankan	pujian kuat atau frasa penegasan
+menarik bantu		4.0	menarik bantu		6	6	bd4eda5a-ada3-4015-aa36-fcdee13a0c89 | e9caa96f-6f2d-46f1-b57c-020ec5386e54 | bdfc648d-78a1-4c48-b139-3e971c2a7380	bd4eda5a-ada3-4015-aa36-fcdee13a0c89 | e9caa96f-6f2d-46f1-b57c-020ec5386e54 | bdfc648d-78a1-4c48-b139-3e971c2a7380			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+menarik mudah		5.0	menarik mudah		2	2	88c7cdac-a409-4647-8edb-f871dd653191 | 26e7e86c-13f0-4038-8a19-9921180a5e48	88c7cdac-a409-4647-8edb-f871dd653191 | 26e7e86c-13f0-4038-8a19-9921180a5e48			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+menarik perhati		3.0	menarik perhati		1	1	4c6a99ec-885d-44d9-b0e0-8d6e9ec8c0b1	4c6a99ec-885d-44d9-b0e0-8d6e9ec8c0b1			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+menu hilang		-1.5	menu hilang		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+menu susah cari		-2.0	menu susah cari		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+menu tidak_fungsi		-1.5	menu tidak_fungsi		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+menyenangkann		1.0	menyenangkann		2	2	5b66764f-b27c-48c6-aabf-44aa0e2706f0 | 35a6557a-1222-475f-b942-7135515cf660	5b66764f-b27c-48c6-aabf-44aa0e2706f0 | 35a6557a-1222-475f-b942-7135515cf660	1.5	2.0	False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+messy		-1.0	messy		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+mikat		1.0	mikat		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+minim bug		1.5	minim bug		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+minim ganggu		1.5	minim ganggu		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+miserable		-1.0	miserable		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+misleading		-1.0	misleading		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+mntap	2.0	2.0	mntap		2	2	72a8a687-6c8a-4e3a-819b-5be5b7283f39 | ae935886-4fcc-420b-ace4-170892578742	72a8a687-6c8a-4e3a-819b-5be5b7283f39 | ae935886-4fcc-420b-ace4-170892578742	1.5	2.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+mode kreatif		2.0	mode kreatif		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mohon diperbaiki	-2.5	-2.5	mohon diperbaiki		2	2	7ca2ae7d-bcbd-4073-80f9-49b91d3aeda2 | f9ae6ce8-9bae-4af6-9d8e-00d34cc35174	7ca2ae7d-bcbd-4073-80f9-49b91d3aeda2 | f9ae6ce8-9bae-4af6-9d8e-00d34cc35174	-2.5		False	dipertahankan	permintaan perbaikan yang menyebut tindakan
+motivasi siswa		1.5	motivasi siswa		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+muas	2.0	2.0	muas		6	6	f9d36e97-77f1-419b-b31c-fc499d061312 | 9aae5cdf-66dd-4b1d-b8d4-6e69ef4d4525 | 3553da6c-2a47-47ca-a9a4-22487838ce2e	f9d36e97-77f1-419b-b31c-fc499d061312 | 9aae5cdf-66dd-4b1d-b8d4-6e69ef4d4525 | 3553da6c-2a47-47ca-a9a4-22487838ce2e		2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+muat cepat		1.5	muat cepat		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+muat lama	-3.0	-3.0	muat lama		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+mudah	2.0	2.0	mudah		75	75	0205f6cd-9709-4308-b9c1-8bdea8cf9f9d | b254b8ff-09a8-48fe-9bb9-7d710c541049 | 683fe5ac-93db-41e5-afb4-0b32b1b0bcd7	0205f6cd-9709-4308-b9c1-8bdea8cf9f9d | b254b8ff-09a8-48fe-9bb9-7d710c541049 | 683fe5ac-93db-41e5-afb4-0b32b1b0bcd7	1.0	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+mudah ajar		2.0	mudah ajar		4	4	4a0bb112-363a-4a7d-97ae-99553497be08 | 12451f71-f460-47b2-9276-ce460ce341f5 | 924902ba-d307-4215-b4ea-47955dd1b1a7	4a0bb112-363a-4a7d-97ae-99553497be08 | 12451f71-f460-47b2-9276-ce460ce341f5 | 924902ba-d307-4215-b4ea-47955dd1b1a7			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah akses	2.0	2.0	mudah akses		1	1	ca8093e3-da3c-4ee7-8b45-2073ac184582	ca8093e3-da3c-4ee7-8b45-2073ac184582			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+mudah banget		2.0	mudah banget		1	1	f7faee76-72a3-47bc-846b-61d347a026c3	f7faee76-72a3-47bc-846b-61d347a026c3			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah buat		2.0	mudah buat		1	1	369d324e-0823-41c4-bb61-27034dc32861	369d324e-0823-41c4-bb61-27034dc32861			False	ditambahkan	kemudahan penggunaan pada tindakan tertentu
+mudah buat kuis		2.0	mudah buat kuis		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah buka		2.0	mudah buka		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah cari		2.0	mudah cari		1	1	c6978a65-fae5-4088-a715-eb21fd008575	c6978a65-fae5-4088-a715-eb21fd008575			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah daftar		2.0	mudah daftar		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah eksplorasi		2.0	mudah eksplorasi		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah erti		2.0	mudah erti		3	3	9d817252-7bdb-4dea-af4c-8f96319f7509 | 8dc45c34-b330-4f2a-a77e-42b34d52c3ef | 3ea9dc4d-cd6f-45a2-a520-ba7381a0a102	9d817252-7bdb-4dea-af4c-8f96319f7509 | 8dc45c34-b330-4f2a-a77e-42b34d52c3ef | 3ea9dc4d-cd6f-45a2-a520-ba7381a0a102			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah guna	2.0	2.0	mudah	2.0	8	75	07b49cf4-26e2-440e-99bf-a71262f59b49 | 5ee33a0b-4a7a-4514-bbe3-c70561ee5495 | ba7fcdda-5ed4-4310-8c7f-4ef22dc0f8e4	0205f6cd-9709-4308-b9c1-8bdea8cf9f9d | b254b8ff-09a8-48fe-9bb9-7d710c541049 | 683fe5ac-93db-41e5-afb4-0b32b1b0bcd7			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+mudah guru beri soal		2.0	mudah guru beri soal		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah jawab		2.0	mudah jawab		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah jelas		4.0	mudah jelas		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah login		2.0	mudah login		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah masuk akun		2.0	mudah masuk akun		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah navigasi		2.0	mudah navigasi		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah nilai		2.0	mudah nilai		2	2	56f2928d-eca3-4dd2-86fc-9b5b67fdd011 | e51c2713-0b9e-4dac-a623-bfbcd2594560	56f2928d-eca3-4dd2-86fc-9b5b67fdd011 | e51c2713-0b9e-4dac-a623-bfbcd2594560			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah paham	2.0	2.0	mudah paham		4	4	b254b8ff-09a8-48fe-9bb9-7d710c541049 | ff789f5b-d3ca-40bb-8a66-d4a41e11abc2 | e5027851-6c75-40cf-8cfc-557ff936291e	b254b8ff-09a8-48fe-9bb9-7d710c541049 | ff789f5b-d3ca-40bb-8a66-d4a41e11abc2 | e5027851-6c75-40cf-8cfc-557ff936291e			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+mudah proses ajar		2.0	mudah proses ajar		3	3	c82131ca-0020-4d4a-8913-3d497b32b3a4 | 1278d530-b035-4f0b-975b-b7bf227b7971 | 3305e49e-7303-4214-9bb2-ee9190722cbf	c82131ca-0020-4d4a-8913-3d497b32b3a4 | 1278d530-b035-4f0b-975b-b7bf227b7971 | 3305e49e-7303-4214-9bb2-ee9190722cbf			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah salin		2.0	mudah salin		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah sekali		2.0	mudah sekali		2	2	e6769a76-249d-46e5-ad94-21a01bb92f78 | 65e768f7-9e57-4cd4-a0bf-b4c92226574f	e6769a76-249d-46e5-ad94-21a01bb92f78 | 65e768f7-9e57-4cd4-a0bf-b4c92226574f			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah simpan		2.0	mudah simpan		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah unduh		2.0	mudah unduh		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah untuk guna		2.0	mudah untuk		1	5	0205f6cd-9709-4308-b9c1-8bdea8cf9f9d	0205f6cd-9709-4308-b9c1-8bdea8cf9f9d | 5e57fbc4-8309-4185-916b-ff11f61fa926 | 3dd62302-dab9-4e67-afb1-a53889337cd9			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah untuk paham		2.0	mudah untuk paham		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+mudah upload		2.0	mudah upload		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+naas		-1.0	naas		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+navigasi intuitif		1.5	navigasi intuitif		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+neat		1.0	neat		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+ngaco		-1.0	ngaco		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+ngadat		-1.0	ngadat		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+ngakak		1.0	ngakak		0	0					False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+nge lag	-2.0	-2.0	nge lag		3	3	ceaa2d99-c3d6-4d18-b265-1ab3ccad9a34 | 4f5467fc-0ad4-4753-b813-0344a2346313 | ed2f73ff-b782-4296-88a2-532b2aba1573	ceaa2d99-c3d6-4d18-b265-1ab3ccad9a34 | 4f5467fc-0ad4-4753-b813-0344a2346313 | ed2f73ff-b782-4296-88a2-532b2aba1573	-2.0		False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+ngebantu	1.0	1.0	ngebantu		5	5	03d1fe86-5997-436c-aa7c-09a83a44b01a | 0d7513da-3554-4bd6-8276-0e2b6b2f8a6f | 749f23f4-4c76-48a3-ac6b-accba4a41768	03d1fe86-5997-436c-aa7c-09a83a44b01a | 0d7513da-3554-4bd6-8276-0e2b6b2f8a6f | 749f23f4-4c76-48a3-ac6b-accba4a41768	1.5	2.0	False	dipertahankan	apresiasi ringan atau manfaat umum
+ngelegg parah	-3.0	-3.0	ngelegg parah		1	1	089cfeb3-8b07-4fce-89c4-d54f06a3a61b	089cfeb3-8b07-4fce-89c4-d54f06a3a61b	-2.5		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+ngelek	-2.0	-2.0	ngelek		12	12	b47c3a81-a7c6-4dd4-ad2b-5643bf092e96 | c4c928bd-4d7a-4a08-b5f3-7ef53d0061d4 | d9af180c-665e-43e5-81c2-9ee9897e7a7a	b47c3a81-a7c6-4dd4-ad2b-5643bf092e96 | c4c928bd-4d7a-4a08-b5f3-7ef53d0061d4 | d9af180c-665e-43e5-81c2-9ee9897e7a7a	-1.5	-3.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+ngelekan		-1.0	ngelekan		2	2	a81ddeb4-fb51-4265-ab8c-067ef24efb27 | f95c05b0-5adf-487d-a41a-301b6a6be07a	a81ddeb4-fb51-4265-ab8c-067ef24efb27 | f95c05b0-5adf-487d-a41a-301b6a6be07a		-2.0	False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+ngerusak		-1.0	ngerusak		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+ngeselin	-2.0	-2.0	ngeselin		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+nice	2.0	2.0	nice		19	19	6e01abaf-f5a3-40ae-96d0-50f583e541ab | 02125d42-8eff-4ba1-b1ee-5a0f191dacbb | 87a6b2d8-587b-4b2c-9989-c644607ee955	6e01abaf-f5a3-40ae-96d0-50f583e541ab | 02125d42-8eff-4ba1-b1ee-5a0f191dacbb | 87a6b2d8-587b-4b2c-9989-c644607ee955	1.5	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+nikmat		1.0	nikmat		0	0			1.0		False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+nilai gagal rekam		-2.0	nilai gagal rekam		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+nilai hapus		-1.5	nilai hapus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+nilai hilang	-3.0	-3.0	nilai hilang		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+nilai tidak_catat		-1.5	nilai tidak_catat		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+nilai tidak_masuk	-3.0	-3.0	nilai tidak_masuk		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+nilai tidak_sesuai		-2.0	nilai tidak_sesuai		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+nilai tidak_simpan		-1.5	nilai tidak_simpan		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+nilai ubah sendiri		-1.5	nilai ubah sendiri		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+notifikasi ganggu		-2.0	notifikasi ganggu		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+notifikasi terlalu sering		-1.5	notifikasi terlalu sering		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+nyaman	2.0	2.0	nyaman		2	2	67e3ed04-cc47-4e40-a910-f1cf608b28af | d0fd27e2-7e75-4ae1-89aa-3ccb639c10e3	67e3ed04-cc47-4e40-a910-f1cf608b28af | d0fd27e2-7e75-4ae1-89aa-3ccb639c10e3		3.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+nyebelin		-1.0	nyebelin		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+nyesel	-2.0	-2.0	nyesel		1	1	e6521e87-604b-4eff-988d-9bed9a0e8fca	e6521e87-604b-4eff-988d-9bed9a0e8fca		-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+nyusahin		-1.0	nyusahin		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+offensive		-1.0	offensive		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+optimal		1.0	optimal		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+outstanding		1.0	outstanding		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+overpriced		-1.0	overpriced		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+paksa		-1.0	paksa		1	1	64a7743f-2f40-4dc7-89d1-477a08af5694	64a7743f-2f40-4dc7-89d1-477a08af5694		-2.0	False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+pandu bingung		-2.0	pandu bingung		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+pandu jelas		2.0	pandu jelas		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+panik		-1.0	panik		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+paripurna		1.0	paripurna		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+pathetic		-1.0	pathetic		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+payah		-1.0	payah		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+perfect	3.0	3.0	perfect		2	2	eb2beafc-6f21-4463-8507-e8607cb8495f | 87b7abea-7caf-4b8a-8921-40a9774de30b	eb2beafc-6f21-4463-8507-e8607cb8495f | 87b7abea-7caf-4b8a-8921-40a9774de30b	2.0	2.0	False	dipertahankan	pujian kuat atau frasa penegasan
+performa buruk		-2.0	performa buruk		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+performa stabil		2.0	performa stabil		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+performa tidak_stabil		-2.0	performa tidak_stabil		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+perplexing		-1.0	perplexing		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+pesimis		-1.0	pesimis		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+pleasant		1.0	pleasant		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+pleasing		1.0	pleasing		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+poin hilang		-1.5	poin hilang		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+poin tidak_masuk		-1.5	poin tidak_masuk		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+poin tidak_simpan		-1.5	poin tidak_simpan		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+polished		1.0	polished		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+poor		-1.0	poor		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+pop up ganggu		-2.0	pop up ganggu		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+positif		1.0	positif		1	1	514f8623-1603-4d4e-b22e-7b06484ef6a7	514f8623-1603-4d4e-b22e-7b06484ef6a7			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+practical		1.0	practical		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+praktis	2.0	2.0	praktis		3	3	8db29e0b-eb2e-46fb-a0b7-23bbb6e68db7 | 31a63f17-28c9-4348-9da1-ef1fb2d3678f | 8363410d-1828-4cbd-bacb-9a84a7d25ba4	8db29e0b-eb2e-46fb-a0b7-23bbb6e68db7 | 31a63f17-28c9-4348-9da1-ef1fb2d3678f | 8363410d-1828-4cbd-bacb-9a84a7d25ba4	1.0	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+praktis akses		2.0	praktis akses		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+praktis pakai		2.0	praktis pakai		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+problem		-1.0	problem		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+problematic		-1.0	problematic		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+problematik		-1.0	problematik		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+productive		1.0	productive		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+produktif		1.0	produktif		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+profesional		1.0	profesional		2	2	6c491583-9661-4099-86ba-d115ad14df8a | 5f2f4c8c-3daa-4d72-ae85-0fe4902b626a	6c491583-9661-4099-86ba-d115ad14df8a | 5f2f4c8c-3daa-4d72-ae85-0fe4902b626a		2.0	False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+proficient		1.0	proficient		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+progresif		1.0	progresif		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+proses henti		-1.5	proses henti		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+proses terlalu lama		-1.5	proses terlalu lama		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+puas	2.0	2.0	puas		6	6	0419e052-3bae-4ec3-ae31-7008d5c318d2 | 4f88ad2f-3f51-48f4-a33d-84c3914a81c5 | ed5b8747-c253-4a85-9fdf-51832bfa0045	0419e052-3bae-4ec3-ae31-7008d5c318d2 | 4f88ad2f-3f51-48f4-a33d-84c3914a81c5 | ed5b8747-c253-4a85-9fdf-51832bfa0045	1.5	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+puas banget		2.0	puas banget		0	0					False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+puji		1.0	puji		0	0					False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+pulih akun gagal		-2.0	pulih akun gagal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+pusing	-2.0	-2.0	pusing		3	3	f0268b4a-f2ef-4bb0-a5d6-575aeb838344 | 8cea4e6e-4146-4763-b94a-73868dad4ec0 | 90d8233c-e8e1-4de8-a3d4-84c5dd7f09dc	f0268b4a-f2ef-4bb0-a5d6-575aeb838344 | 8cea4e6e-4146-4763-b94a-73868dad4ec0 | 90d8233c-e8e1-4de8-a3d4-84c5dd7f09dc	-1.5	-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+quick		1.0	quick		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+ragu		-1.0	ragu		2	2	5f9842d5-210a-4aaa-9b15-a41929b59a58 | 8a631ae3-6779-4b05-98a5-88c6f2e3c3d8	5f9842d5-210a-4aaa-9b15-a41929b59a58 | 8a631ae3-6779-4b05-98a5-88c6f2e3c3d8		2.0	False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+rancu		-1.0	rancu		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+rapi		1.0	rapi		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+recomended	3.0	3.0	recomended		1	1	9931276e-4264-4cd4-8cfa-e1fb3c692306	9931276e-4264-4cd4-8cfa-e1fb3c692306	2.0	2.0	False	dipertahankan	pujian kuat atau frasa penegasan
+recommended	3.0	3.0	recommended		5	5	ca58efef-a8cc-4ad5-97c7-d728d564afce | 68c8eaf3-23a1-45fd-90d7-93f3cc877330 | ea3c3e8e-8471-4c20-8402-cc63d9cde5a2	ca58efef-a8cc-4ad5-97c7-d728d564afce | 68c8eaf3-23a1-45fd-90d7-93f3cc877330 | ea3c3e8e-8471-4c20-8402-cc63d9cde5a2	2.0	2.0	False	dipertahankan	pujian kuat atau frasa penegasan
+rejected		-1.0	rejected		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+reliabel		1.0	reliabel		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+reliable		1.0	reliable		1	1	651facc2-b01d-48f4-b2dc-94ec65834fba	651facc2-b01d-48f4-b2dc-94ec65834fba			False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+remarkable		1.0	remarkable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+repot	-2.0	-2.0	repot		3	3	be6dbaf1-33fa-4872-9f4b-1006bdbeb999 | eb473dc4-b00d-4f8d-9a4b-439f3aec047d | 629c71b4-e63e-41b1-8251-b21b6c12d07e	be6dbaf1-33fa-4872-9f4b-1006bdbeb999 | eb473dc4-b00d-4f8d-9a4b-439f3aec047d | 629c71b4-e63e-41b1-8251-b21b6c12d07e		-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+resah		-1.0	resah		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+respon responsif		1.5	respon responsif		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+respons cepat		1.5	respons cepat		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+respons lambat		-2.0	respons lambat		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+rewarding		1.0	rewarding		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+ribet	-2.0	-2.0	ribet		6	6	e140bf0b-e452-43a5-a3ac-f683570e8392 | aa4a3be0-d9e0-40c2-8151-69d732949cbf | cfc4b4be-1839-4340-bf2f-88632fdde47e	e140bf0b-e452-43a5-a3ac-f683570e8392 | aa4a3be0-d9e0-40c2-8151-69d732949cbf | cfc4b4be-1839-4340-bf2f-88632fdde47e	-1.5	-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+ridiculous		-1.0	ridiculous		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+ringan pakai		1.5	ringan pakai		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+risi		-1.0	risi		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+robust		1.0	robust		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+rugi		-1.0	rugi		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+rumit		-1.0	rumit		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+rusak	-2.0	-2.0	rusak		4	4	d65a2d94-08cb-4540-a100-5efc6450ad1c | 805896e3-e6b8-4162-a6bd-f4f4524f2364 | d4c38d61-5c5b-42fe-a563-5068946de016	d65a2d94-08cb-4540-a100-5efc6450ad1c | 805896e3-e6b8-4162-a6bd-f4f4524f2364 | d4c38d61-5c5b-42fe-a563-5068946de016	-2.0	-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+ruwet		-1.0	ruwet		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+sakit hati	-2.0	-2.0	sakit hati		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+salah hitung nilai		-1.5	salah hitung nilai		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+salut		1.0	salut		1	1	4b5bbe53-a40b-498c-a01d-33aa49fcd2c7	4b5bbe53-a40b-498c-a01d-33aa49fcd2c7			False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+sampah	-2.0	-2.0	sampah		4	4	89f4cd18-1174-4401-abff-279997f1c62d | e3f1e24a-60ca-4b18-9b95-a3ee1e9f7285 | 19db0b1d-4160-43a7-a198-05049815d5f5	89f4cd18-1174-4401-abff-279997f1c62d | e3f1e24a-60ca-4b18-9b95-a3ee1e9f7285 | 19db0b1d-4160-43a7-a198-05049815d5f5		-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+sandi tidak_bisa direset		-2.0	sandi tidak_bisa direset		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+satisfying		1.0	satisfying		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+scam		-1.0	scam		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+seamless		1.0	seamless		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+sebal	-2.0	-2.0	sebal		1	1	99cd5033-cffb-4004-a19d-a216a85395fc	99cd5033-cffb-4004-a19d-a216a85395fc		-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+sedih		-1.0	sedih		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+sembrono		-1.0	sembrono		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+sempurna	3.0	3.0	sempurna		3	3	9b335254-aa58-43e2-9f8f-3133dad22f8e | 7bed3c0e-6bd9-47b9-a1c7-9e3ff3ca7c76 | 7caa0025-4cf8-4d71-b36e-bf02ee53183d	9b335254-aa58-43e2-9f8f-3133dad22f8e | 7bed3c0e-6bd9-47b9-a1c7-9e3ff3ca7c76 | 7caa0025-4cf8-4d71-b36e-bf02ee53183d	2.0	1.0	False	dipertahankan	pujian kuat atau frasa penegasan
+semringah		1.0	semringah		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+senang	2.0	2.0	senang		100	100	a21b2744-5fa0-43c1-b674-cbfceeb7ecd0 | 995ee713-f2b8-4dcf-8546-8e69d75d4db7 | 4e8a4548-19eb-48cb-9df8-1642225f9b44	a21b2744-5fa0-43c1-b674-cbfceeb7ecd0 | 995ee713-f2b8-4dcf-8546-8e69d75d4db7 | 4e8a4548-19eb-48cb-9df8-1642225f9b44	1.5	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+senang banget		2.0	senang banget		0	0					False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+senang sekali		2.0	senang sekali		7	7	a21b2744-5fa0-43c1-b674-cbfceeb7ecd0 | aceb8c8c-5a11-4c94-b5da-d67d0e0807a0 | d857642a-9d87-44fa-9d25-72a9d1296f5c	a21b2744-5fa0-43c1-b674-cbfceeb7ecd0 | aceb8c8c-5a11-4c94-b5da-d67d0e0807a0 | d857642a-9d87-44fa-9d25-72a9d1296f5c			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+sendat		-1.0	sendat		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+sensible		1.0	sensible		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+sering error	-3.0	-3.0	sering error		6	6	600e1006-7995-4f74-bcc0-e6ed647f5872 | 4c5dc06c-7364-4fc1-b2bd-e43d5e284666 | 1e5fb619-3085-4693-b32c-fbe16efdb4ca	600e1006-7995-4f74-bcc0-e6ed647f5872 | 4c5dc06c-7364-4fc1-b2bd-e43d5e284666 | 1e5fb619-3085-4693-b32c-fbe16efdb4ca	-2.0		False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+seru	2.0	2.0	seru		226	226	f93ccbc5-2eb3-4b7b-a612-da2bea0a71e6 | d1fe268d-35cf-4524-ab45-45cfddfd865d | c039741c-8b69-4fa4-8a8a-63aa66cf19db	f93ccbc5-2eb3-4b7b-a612-da2bea0a71e6 | d1fe268d-35cf-4524-ab45-45cfddfd865d | c039741c-8b69-4fa4-8a8a-63aa66cf19db	1.5	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+seru ajar	2.0	2.0	seru ajar		3	3	38fede40-e333-4174-a155-251632ccd826 | f01fb744-e0d2-4e26-bd7b-700cc517bd9f | cb1ec88b-5c90-4f18-b128-5f6744d4b214	38fede40-e333-4174-a155-251632ccd826 | f01fb744-e0d2-4e26-bd7b-700cc517bd9f | cb1ec88b-5c90-4f18-b128-5f6744d4b214			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+seru ajar matematika		2.0	seru ajar matematika		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+seru asyik		4.0	seru asyik		2	2	d58cec12-34f5-4d50-9276-0cca90a81847 | ed238481-a051-465c-90db-fc887617fded	d58cec12-34f5-4d50-9276-0cca90a81847 | ed238481-a051-465c-90db-fc887617fded			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+seru banget	3.0	3.0	seru banget		50	50	f93ccbc5-2eb3-4b7b-a612-da2bea0a71e6 | d1fe268d-35cf-4524-ab45-45cfddfd865d | a06bb2e9-b4ec-4813-a4ba-3ec1c460d2a7	f93ccbc5-2eb3-4b7b-a612-da2bea0a71e6 | d1fe268d-35cf-4524-ab45-45cfddfd865d | a06bb2e9-b4ec-4813-a4ba-3ec1c460d2a7	2.0		False	dipertahankan	pujian kuat atau frasa penegasan
+seru banget ajar		3.0	seru banget ajar		2	2	3c9f9928-cde6-4920-a409-aa502846e576 | 4b5bbe53-a40b-498c-a01d-33aa49fcd2c7	3c9f9928-cde6-4920-a409-aa502846e576 | 4b5bbe53-a40b-498c-a01d-33aa49fcd2c7			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+seru banget main		3.0	seru banget main		4	4	0c1d5763-0581-4868-9363-ab89381fb04e | 03c8b538-96aa-42f2-8f13-1a7a9eeb38b7 | ea519286-98a0-453a-8d18-bccb1d88f0a5	0c1d5763-0581-4868-9363-ab89381fb04e | 03c8b538-96aa-42f2-8f13-1a7a9eeb38b7 | ea519286-98a0-453a-8d18-bccb1d88f0a5			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+seru bangett		2.0	seru bangett		2	2	1082e0be-0089-4c28-bf33-db72924d8d58 | 3f44321d-2723-4f90-be9a-b746bcdb18b7	1082e0be-0089-4c28-bf33-db72924d8d58 | 3f44321d-2723-4f90-be9a-b746bcdb18b7			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+seru bangettt		2.0	seru bangettt		3	3	8aa6015e-b876-4b7f-b136-52f7df508bf6 | 8a631ae3-6779-4b05-98a5-88c6f2e3c3d8 | 5934b1f9-e22e-4b8b-a937-0092feda6493	8aa6015e-b876-4b7f-b136-52f7df508bf6 | 8a631ae3-6779-4b05-98a5-88c6f2e3c3d8 | 5934b1f9-e22e-4b8b-a937-0092feda6493			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+seru bisa ajar		2.0	seru bisa ajar		2	2	e427242e-5727-4685-b3b4-1ffdacbe10a0 | 2b29cd3e-95f6-4b3a-b148-e939c5646aec	e427242e-5727-4685-b3b4-1ffdacbe10a0 | 2b29cd3e-95f6-4b3a-b148-e939c5646aec			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+seru cuy		2.0	seru cuy		2	2	d26638e7-3cca-47c7-bb8a-c6e0953d56ae | 6e513ea1-6955-41dd-a594-368f16cfe0e9	d26638e7-3cca-47c7-bb8a-c6e0953d56ae | 6e513ea1-6955-41dd-a594-368f16cfe0e9			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+seru euy		2.0	seru euy		2	2	87d32e36-cf84-4bb3-8ba1-49c6ef01cf2b | b1efda92-30d8-432b-8da8-c8ae861b5b91	87d32e36-cf84-4bb3-8ba1-49c6ef01cf2b | b1efda92-30d8-432b-8da8-c8ae861b5b91			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+seru jawab		2.0	seru jawab		2	2	a1ae0106-a368-43db-9b19-1061414e0de2 | d31d1007-d4fd-4be6-b805-9177ffcc7f82	a1ae0106-a368-43db-9b19-1061414e0de2 | d31d1007-d4fd-4be6-b805-9177ffcc7f82			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+seru main		2.0	seru main		4	4	0d0408e3-3a8f-4a99-8fa0-638057decf3f | 363a1163-3c33-45af-8334-2150fedda989 | c1bb5c8a-fcb9-41f6-a570-e5128549ce36	0d0408e3-3a8f-4a99-8fa0-638057decf3f | 363a1163-3c33-45af-8334-2150fedda989 | c1bb5c8a-fcb9-41f6-a570-e5128549ce36			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+seru menarik		5.0	seru menarik		5	5	f59b83f3-a3f6-4bf4-ae11-12e3edf87973 | c278c101-3b59-412b-8c88-4d4a5e83d4c7 | 3e6d5aac-3287-45ea-afac-a9711ff70c3a	f59b83f3-a3f6-4bf4-ae11-12e3edf87973 | c278c101-3b59-412b-8c88-4d4a5e83d4c7 | 3e6d5aac-3287-45ea-afac-a9711ff70c3a			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+seru parah	3.0	3.0	seru parah		0	0					False	dipertahankan	pujian kuat atau frasa penegasan
+seru sekali	3.0	3.0	seru sekali		6	6	1ab4d5fd-cb65-46ef-a1b5-3fddf0c25a60 | 120af7ff-b0f4-4677-b8f0-e291de8f877f | abe8b97a-c794-4d64-93fe-74dc7aae9f2e	1ab4d5fd-cb65-46ef-a1b5-3fddf0c25a60 | 120af7ff-b0f4-4677-b8f0-e291de8f877f | abe8b97a-c794-4d64-93fe-74dc7aae9f2e	1.5		False	dipertahankan	pujian kuat atau frasa penegasan
+seru senang		4.0	seru senang		5	5	282530ae-63f7-4484-8cce-7713ed564adf | 7ae48d74-65e8-4853-8468-f26e835fdfbe | 8f60b4fb-0fd3-4f92-9e70-e597630ed9f9	282530ae-63f7-4484-8cce-7713ed564adf | 7ae48d74-65e8-4853-8468-f26e835fdfbe | 8f60b4fb-0fd3-4f92-9e70-e597630ed9f9			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+seru untuk ajar		2.0	seru untuk ajar		2	2	24f9d1d8-a99d-4f9e-87c2-07b2b6682fd9 | e3f9c3db-d1ca-44aa-b3db-b53b7aa535ce	24f9d1d8-a99d-4f9e-87c2-07b2b6682fd9 | e3f9c3db-d1ca-44aa-b3db-b53b7aa535ce			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+seruu	2.0	2.0	seruu		24	24	9931276e-4264-4cd4-8cfa-e1fb3c692306 | 33a9e9a7-e1b0-4321-960b-d5e11952abfd | 5d97fab0-cbbe-45ff-9495-3bec9e24203a	9931276e-4264-4cd4-8cfa-e1fb3c692306 | 33a9e9a7-e1b0-4321-960b-d5e11952abfd | 5d97fab0-cbbe-45ff-9495-3bec9e24203a	1.5	4.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+seruuu	2.0	2.0	seruuu		10	10	2556f7d9-15a9-4924-bdf7-6806f8984469 | 56f6bcaa-54ed-4fc2-a9ae-279d3916a6e1 | a7e4b5ea-3f69-409d-9d2f-3dbdfa42d396	2556f7d9-15a9-4924-bdf7-6806f8984469 | 56f6bcaa-54ed-4fc2-a9ae-279d3916a6e1 | a7e4b5ea-3f69-409d-9d2f-3dbdfa42d396	1.5	3.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+seruuuu	2.0	2.0	seruuuu		4	4	a5aaf688-c3eb-47e5-85f1-958c46b95c27 | 3fb02695-1e1a-477c-b2e0-006402903a8e | bd70611c-8b07-423e-a948-e9ff63dfb07f	a5aaf688-c3eb-47e5-85f1-958c46b95c27 | 3fb02695-1e1a-477c-b2e0-006402903a8e | bd70611c-8b07-423e-a948-e9ff63dfb07f	1.5		False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+seruuuuu	2.0	2.0	seruuuuu		3	3	552dca40-7728-40f9-abbf-8e64670ff8f6 | 5e7f3bd3-4fba-4682-81c8-f71f4d2297e9 | c7f1fb71-730c-414b-8a14-4c18f98d80d0	552dca40-7728-40f9-abbf-8e64670ff8f6 | 5e7f3bd3-4fba-4682-81c8-f71f4d2297e9 | c7f1fb71-730c-414b-8a14-4c18f98d80d0	1.5		False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+seruuuuuu	2.0	2.0	seruuuuuu		1	1	5f818cad-e2f2-49d9-a780-1d0908fd522f	5f818cad-e2f2-49d9-a780-1d0908fd522f	1.5		False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+server down	-3.0	-3.0	server down		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+server masalah		-1.5	server masalah		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+server putus		-1.5	server putus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+server sibuk terus		-1.5	server sibuk terus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+server stabil		2.0	server stabil		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+server tidak_respons		-2.0	server tidak_respons		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+server tidak_stabil		-2.0	server tidak_stabil		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sesal		-1.0	sesal		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+sesat		-1.0	sesat		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+sia sia		-1.0	sia sia		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+sial		-1.0	sial		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+simpel	2.0	2.0	simpel		3	3	e57d632b-719b-41c6-90f5-d70e13c0af51 | 40d23c9a-e511-4495-bf7f-f7856c5fb669 | 1fdb4646-cf22-4b23-bdb9-588163b6ca8a	e57d632b-719b-41c6-90f5-d70e13c0af51 | 40d23c9a-e511-4495-bf7f-f7856c5fb669 | 1fdb4646-cf22-4b23-bdb9-588163b6ca8a	0.5	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+simple	2.0	2.0	simple		3	3	1c9a484e-1567-44b8-b9c1-4bc0a67c68eb | 94b3b00c-f43d-4293-a406-ba0c8c4e2998 | 382dd4a0-0390-4088-b744-ae24afbe42f6	1c9a484e-1567-44b8-b9c1-4bc0a67c68eb | 94b3b00c-f43d-4293-a406-ba0c8c4e2998 | 382dd4a0-0390-4088-b744-ae24afbe42f6	1.0	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+sinkron lancar		2.0	sinkron lancar		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+sinkronisasi gagal		-2.0	sinkronisasi gagal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sinkronisasi lambat		-2.0	sinkronisasi lambat		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sinkronisasi masalah		-1.5	sinkronisasi masalah		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sip		1.0	sip		1	1	0d5592bf-5ab3-429c-85d1-6ecc9a5e273c	0d5592bf-5ab3-429c-85d1-6ecc9a5e273c			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+sistem henti		-1.5	sistem henti		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sistem masalah		-1.5	sistem masalah		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sistem tidak_stabil		-2.0	sistem tidak_stabil		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sistematis		1.0	sistematis		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+siswa antusias		1.5	siswa antusias		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+siswa senang		2.0	siswa senang		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+skillful		1.0	skillful		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+slow		-1.0	slow		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+sluggish		-1.0	sluggish		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+smart		1.0	smart		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+smooth		1.0	smooth		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+snappy		1.0	snappy		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+so far so good		2.0	so far so good		1	1	f0f4f177-0f65-47bd-89fe-daabcfdefe8a	f0f4f177-0f65-47bd-89fe-daabcfdefe8a	2.0		False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+so good		2.0	so good		1	1	f0f4f177-0f65-47bd-89fe-daabcfdefe8a	f0f4f177-0f65-47bd-89fe-daabcfdefe8a	2.0		False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+so nice		2.0	so nice		1	1	1277281d-a22d-4c5f-b41a-69d0b9209646	1277281d-a22d-4c5f-b41a-69d0b9209646	1.5		False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+soal hapus		-1.5	soal hapus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+soal hilang		-1.5	soal hilang		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+soal interaktif		2.0	soal interaktif		2	2	335434e4-0c97-4e29-8575-d344dafb05a4 | 5523ad0c-962d-4b6e-b668-8e76eaa5b168	335434e4-0c97-4e29-8575-d344dafb05a4 | 5523ad0c-962d-4b6e-b668-8e76eaa5b168			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+soal keliru		-1.5	soal keliru		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+soal terlalu sulit		-2.0	soal terlalu sulit		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+soal tidak_akurat		-2.0	soal tidak_akurat		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+soal tidak_lengkap		-2.0	soal tidak_lengkap		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+soal tidak_muncul		-2.0	soal tidak_muncul		1	1	ca72ca5e-1e73-4454-8146-ce31a7607bc4	ca72ca5e-1e73-4454-8146-ce31a7607bc4			False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+soal tidak_simpan		-1.5	soal tidak_simpan		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+solid		1.0	solid		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+solutif		1.0	solutif		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+spam		-1.0	spam		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+spamming		-1.0	spamming		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+spectacular		1.0	spectacular		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+spektakuler		1.0	spektakuler		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+splendid		1.0	splendid		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+stabil	2.0	2.0	stabil		1	1	01dbd4e0-e620-4215-b1d1-095a762a4ac3	01dbd4e0-e620-4215-b1d1-095a762a4ac3	1.0		False	dipertahankan	penilaian positif atau ekspresi kepuasan
+stalled		-1.0	stalled		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+stellar		1.0	stellar		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+stuck	-2.0	-2.0	stuck		2	2	d88a3219-c47c-49a8-a4c3-b0a1b4900733 | f7facb8b-007c-4e0c-a0f4-4d6018e4a384	d88a3219-c47c-49a8-a4c3-b0a1b4900733 | f7facb8b-007c-4e0c-a0f4-4d6018e4a384	-2.0	-2.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+stuck terus		-2.0	stuck terus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+stunning		1.0	stunning		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+suara hilang		-1.5	suara hilang		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+suara jernih		1.5	suara jernih		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+suara putus putus		-1.5	suara putus putus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+suara tidak_jelas		-2.0	suara tidak_jelas		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+substandard		-1.0	substandard		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+suka	2.0	2.0	suka		101	101	b254b8ff-09a8-48fe-9bb9-7d710c541049 | a06bb2e9-b4ec-4813-a4ba-3ec1c460d2a7 | 22ea8829-efd2-44ea-9446-b6517985090a	b254b8ff-09a8-48fe-9bb9-7d710c541049 | a06bb2e9-b4ec-4813-a4ba-3ec1c460d2a7 | 22ea8829-efd2-44ea-9446-b6517985090a	1.0	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+suka banget	3.0	3.0	suka banget		14	14	b254b8ff-09a8-48fe-9bb9-7d710c541049 | 2ac7c79d-ab88-44e4-aa9f-74db0fda3c9f | d4965a71-2248-40af-a704-90d0a1e0e2d4	b254b8ff-09a8-48fe-9bb9-7d710c541049 | 2ac7c79d-ab88-44e4-aa9f-74db0fda3c9f | d4965a71-2248-40af-a704-90d0a1e0e2d4	1.5		False	dipertahankan	pujian kuat atau frasa penegasan
+suka sekali	3.0	3.0	suka sekali		6	6	bec4f6bd-65ca-4f03-a0e1-b298ed4af3d1 | 04097b3a-b83a-43f4-a71d-2df42af92ce7 | 41d94b30-782f-4333-8a6f-bc089f348d06	bec4f6bd-65ca-4f03-a0e1-b298ed4af3d1 | 04097b3a-b83a-43f4-a71d-2df42af92ce7 | 41d94b30-782f-4333-8a6f-bc089f348d06	1.5		False	dipertahankan	pujian kuat atau frasa penegasan
+sukaa	2.0	2.0	sukaa		6	6	1119cfba-2979-4070-9d6c-8ba5f5d2eb2d | d7079d3c-b401-4ca4-9992-b91976e47605 | 73c3ccbc-c5cd-4134-96d6-402d4cf9a06f	1119cfba-2979-4070-9d6c-8ba5f5d2eb2d | d7079d3c-b401-4ca4-9992-b91976e47605 | 73c3ccbc-c5cd-4134-96d6-402d4cf9a06f	1.0	2.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+sukaaa	2.0	2.0	sukaaa		3	3	51c5c452-11cf-4bc6-9cf5-e620c3905f82 | 5b31809a-e3e9-4b0b-a6c0-e923c28bffe5 | 6b2533f1-d96c-4ff3-8863-f4bb07969431	51c5c452-11cf-4bc6-9cf5-e620c3905f82 | 5b31809a-e3e9-4b0b-a6c0-e923c28bffe5 | 6b2533f1-d96c-4ff3-8863-f4bb07969431	1.0	2.0	False	dipertahankan	varian ejaan pujian yang ditemukan pada ulasan
+sukses	2.0	2.0	sukses		2	2	9b00f661-d8b2-4313-bcd6-cd56e691a420 | ca3ca68a-c2e9-48c6-a8c8-0c805e4e652b	9b00f661-d8b2-4313-bcd6-cd56e691a420 | ca3ca68a-c2e9-48c6-a8c8-0c805e4e652b	1.5	4.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+sulit	-2.0	-2.0	sulit		8	8	11d18aee-09ef-4751-9724-5c22965749bf | fc172998-ebac-4c18-84fb-7f4a23b9b3a7 | 02d263f0-072c-43cb-9bcc-ad3178448c3e	11d18aee-09ef-4751-9724-5c22965749bf | fc172998-ebac-4c18-84fb-7f4a23b9b3a7 | 02d263f0-072c-43cb-9bcc-ad3178448c3e	-1.5	-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+sulit baca		-2.0	sulit baca		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sulit erti		-2.0	sulit erti		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sulit guna		-2.0	sulit	-2.0	1	8	23c29c5e-2866-422c-989d-73108240d685	11d18aee-09ef-4751-9724-5c22965749bf | fc172998-ebac-4c18-84fb-7f4a23b9b3a7 | 02d263f0-072c-43cb-9bcc-ad3178448c3e			False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sulit jawab		-2.0	sulit jawab		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sulit login	-3.0	-3.0	sulit login		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+sulit masuk	-3.0	-3.0	sulit masuk		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+sulit navigasi		-2.0	sulit navigasi		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sulit paham		-2.0	sulit paham		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+sulit unduh		-2.0	sulit unduh		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+superb		1.0	superb		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+superlative		1.0	superlative		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+suportif		1.0	suportif		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+supportive		1.0	supportive		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+suram		-1.0	suram		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+susah	-2.0	-2.0	susah		14	14	3647ac37-8a4a-4835-8e62-4ef2a4a4af06 | 57d21195-1288-4652-9017-dcb23d5927e9 | 4b6a4b50-43b5-421a-a3c4-ffcf0f0e6cdf	3647ac37-8a4a-4835-8e62-4ef2a4a4af06 | 57d21195-1288-4652-9017-dcb23d5927e9 | 4b6a4b50-43b5-421a-a3c4-ffcf0f0e6cdf	-1.5	-4.0	False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+susah login	-3.0	-3.0	susah login		1	1	973201a4-f2d5-4370-9a95-d1be0458b3ed	973201a4-f2d5-4370-9a95-d1be0458b3ed			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+susah masuk	-3.0	-3.0	susah masuk		1	1	edd3e204-b59f-4d68-a689-89406331af36	edd3e204-b59f-4d68-a689-89406331af36			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+susah pakai		-2.0	susah pakai		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+syukur		1.0	syukur		0	0					False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+takjub		1.0	takjub		0	0					False	ditambahkan	ungkapan reaksi positif, rekomendasi, atau ucapan terima kasih
+tambah pintar	2.0	2.0	tambah pintar		1	1	f070ce80-abe7-4ed1-8008-c21d4f8c80f8	f070ce80-abe7-4ed1-8008-c21d4f8c80f8			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+tambah wawas	2.0	2.0	tambah wawas		10	10	9385962c-a268-4822-95cd-eaff55ffe89a | c27f1878-d52b-4b58-9f82-f69fbb0300e5 | 64777f8c-cf97-4a4a-8404-b37e87186b04	9385962c-a268-4822-95cd-eaff55ffe89a | c27f1878-d52b-4b58-9f82-f69fbb0300e5 | 64777f8c-cf97-4a4a-8404-b37e87186b04			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+tampil bingung		-2.0	tampil bingung		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+tampil buram		-1.5	tampil buram		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+tampil cepat		1.5	tampil cepat		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tampil intuitif		1.5	tampil intuitif		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tampil jelas		2.0	tampil jelas		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tampil kacau		-1.5	tampil kacau		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+tampil menarik		3.0	tampil menarik		1	1	70ff8b5e-e033-4bcd-827a-23013f403e45	70ff8b5e-e033-4bcd-827a-23013f403e45			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tampil tidak_rapi		-1.5	tampil tidak_rapi		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+tanggap		1.0	tanggap		1	1	f2e3923c-039a-4e0e-83ea-6b63df0819fa	f2e3923c-039a-4e0e-83ea-6b63df0819fa			False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+tangkas		1.0	tangkas		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+tanya tidak_jawab		-1.5	tanya tidak_jawab		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+tedious		-1.0	tedious		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+telat		-1.0	telat		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+telaten		1.0	telaten		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+teledor		-1.0	teledor		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+teliti		1.0	teliti		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+terima kasih	1.0	1.0	terima kasih		67	67	fe515809-b13b-4ec9-899b-66319c078906 | b525cd3e-7199-42de-9241-de542f447b40 | 3be00292-14a5-44df-8f6c-8fe6d1a6fc1f	fe515809-b13b-4ec9-899b-66319c078906 | b525cd3e-7199-42de-9241-de542f447b40 | 3be00292-14a5-44df-8f6c-8fe6d1a6fc1f	1.0		False	dipertahankan	apresiasi ringan atau manfaat umum
+terima kasih banyak		1.5	terima kasih banyak		6	6	3be00292-14a5-44df-8f6c-8fe6d1a6fc1f | 4aeea012-aa2a-4407-b5ab-c31c9f9897ba | 20a047a2-9e95-4164-9fe1-50dbdb13fecf	3be00292-14a5-44df-8f6c-8fe6d1a6fc1f | 4aeea012-aa2a-4407-b5ab-c31c9f9897ba | 20a047a2-9e95-4164-9fe1-50dbdb13fecf			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+terrible	-2.0	-2.0	terrible		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+terrific		1.0	terrific		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+thank	1.0	1.0	thank		3	3	27e0acdc-e186-47c4-a27d-3613c7d053fe | df80e627-e933-4b49-bcea-d9ca2654362b | ddbf8cfe-abe2-406c-84bf-3dd32b687c23	27e0acdc-e186-47c4-a27d-3613c7d053fe | df80e627-e933-4b49-bcea-d9ca2654362b | ddbf8cfe-abe2-406c-84bf-3dd32b687c23	1.0	2.0	False	dipertahankan	apresiasi ringan atau manfaat umum
+the best	3.0	3.0	the best		9	9	a108262e-9ae2-4d68-acf7-6cb7952746df | 93e10f6b-601d-43e9-b0d0-2e3b4b47c7d7 | f01fb744-e0d2-4e26-bd7b-700cc517bd9f	a108262e-9ae2-4d68-acf7-6cb7952746df | 93e10f6b-601d-43e9-b0d0-2e3b4b47c7d7 | f01fb744-e0d2-4e26-bd7b-700cc517bd9f	2.5		False	dipertahankan	pujian kuat atau frasa penegasan
+thrilled		1.0	thrilled		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+tidak_ada bug		1.5	tidak_ada bug		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tidak_ada ganggu		1.5	tidak_ada ganggu		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tidak_ada iklan	2.0	2.0	tidak_ada iklan		2	2	c54177d2-c72e-4a3a-8c4c-051a49d93066 | 0aa7d480-2a34-4c35-971a-96dab0cb8cc9	c54177d2-c72e-4a3a-8c4c-051a49d93066 | 0aa7d480-2a34-4c35-971a-96dab0cb8cc9			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+tidak_ada kendala		1.5	tidak_ada kendala		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tidak_ada_masalah	2.0	2.0	tidak_ada_masalah		0	0					False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+tidak_akurat	-2.0	-2.0	tidak_akurat		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tidak_bagus	-2.0	-2.0	tidak_bagus		2	2	7c6233b9-ee59-498a-9f93-240fd7949c09 | 1d8b1d5b-3f7b-4635-be73-0298aebd016e	7c6233b9-ee59-498a-9f93-240fd7949c09 | 1d8b1d5b-3f7b-4635-be73-0298aebd016e	-1.5		False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tidak_berat pakai		1.5	tidak_berat pakai		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tidak_bisa	-2.0	-2.0	tidak_bisa		88	88	5b039edb-7780-4c14-b689-36e502a53590 | 912ff23c-17bd-482f-8cdc-5347cfa2762d | f31f9f12-7137-4a17-822d-2f75010546c6	5b039edb-7780-4c14-b689-36e502a53590 | 912ff23c-17bd-482f-8cdc-5347cfa2762d | f31f9f12-7137-4a17-822d-2f75010546c6	-2.0		False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tidak_bisa akses	-3.0	-3.0	tidak_bisa akses		1	1	bf1d6266-2148-4538-ba3b-939ec0987bfe	bf1d6266-2148-4538-ba3b-939ec0987bfe			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_bisa baca soal		-2.0	tidak_bisa baca soal		1	1	dc9de4da-5f4a-4285-9f38-b6e4a58de3a3	dc9de4da-5f4a-4285-9f38-b6e4a58de3a3			False	ditambahkan	hambatan eksplisit pada tindakan tertentu di aplikasi
+tidak_bisa buat soal		-2.0	tidak_bisa buat soal		1	1	02301362-8a38-4a72-b4ea-7a4839b86746	02301362-8a38-4a72-b4ea-7a4839b86746			False	ditambahkan	hambatan eksplisit pada tindakan tertentu di aplikasi
+tidak_bisa buka	-3.0	-3.0	tidak_bisa buka		6	6	4e882f97-a78f-4289-96d2-f4c8a067adcb | 8fbb8944-3457-4900-b147-443d8369d8e1 | 17a1a068-9cba-4d7e-98ad-849ad61f911d	4e882f97-a78f-4289-96d2-f4c8a067adcb | 8fbb8944-3457-4900-b147-443d8369d8e1 | 17a1a068-9cba-4d7e-98ad-849ad61f911d			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_bisa daftar	-3.0	-3.0	tidak_bisa daftar		1	1	7ca2ae7d-bcbd-4073-80f9-49b91d3aeda2	7ca2ae7d-bcbd-4073-80f9-49b91d3aeda2			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_bisa download	-3.0	-3.0	tidak_bisa download		3	3	e10096a3-9efa-4168-aee3-f6a4d1c4ffbe | 1d4e741d-a679-4a85-9a1e-b3fbbdca83b7 | f2e92f08-2af5-45fe-89ae-bcceda025236	e10096a3-9efa-4168-aee3-f6a4d1c4ffbe | 1d4e741d-a679-4a85-9a1e-b3fbbdca83b7 | f2e92f08-2af5-45fe-89ae-bcceda025236			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_bisa guna	-3.0	-3.0	tidak_bisa	-2.0	1	88	17a1a068-9cba-4d7e-98ad-849ad61f911d	5b039edb-7780-4c14-b689-36e502a53590 | 912ff23c-17bd-482f-8cdc-5347cfa2762d | f31f9f12-7137-4a17-822d-2f75010546c6			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_bisa hubung		-2.0	tidak_bisa hubung		2	2	d8ec55ab-a0f6-4f85-90d5-d03ef32a6454 | f2e3923c-039a-4e0e-83ea-6b63df0819fa	d8ec55ab-a0f6-4f85-90d5-d03ef32a6454 | f2e3923c-039a-4e0e-83ea-6b63df0819fa			False	ditambahkan	hambatan eksplisit pada tindakan tertentu di aplikasi
+tidak_bisa kirim	-3.0	-3.0	tidak_bisa kirim		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_bisa login	-3.0	-3.0	tidak_bisa login		12	12	c62190f1-e373-4c3c-9d1c-c3f9b21169e7 | 341a98dd-9be1-49b4-a2e7-9c308cf6c97e | df1d1d17-9a67-4c24-9ae2-93f14be9b352	c62190f1-e373-4c3c-9d1c-c3f9b21169e7 | 341a98dd-9be1-49b4-a2e7-9c308cf6c97e | df1d1d17-9a67-4c24-9ae2-93f14be9b352			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_bisa main	-3.0	-3.0	tidak_bisa main		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_bisa masuk	-3.0	-3.0	tidak_bisa masuk		13	13	912ff23c-17bd-482f-8cdc-5347cfa2762d | 0cb03a93-def5-49fe-8f1b-d2deb8dbed04 | 4440a136-0526-44e2-aaf4-b1812fd57732	912ff23c-17bd-482f-8cdc-5347cfa2762d | 0cb03a93-def5-49fe-8f1b-d2deb8dbed04 | 4440a136-0526-44e2-aaf4-b1812fd57732			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_bisa mulai		-2.0	tidak_bisa mulai		2	2	d1715f75-736a-40b6-84ad-c50356c8dc63 | 38f7525b-b8cf-4c2b-a28d-e06a47f4796c	d1715f75-736a-40b6-84ad-c50356c8dc63 | 38f7525b-b8cf-4c2b-a28d-e06a47f4796c			False	ditambahkan	hambatan eksplisit pada tindakan tertentu di aplikasi
+tidak_bisa simpan	-3.0	-3.0	tidak_bisa simpan		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_bisa unduh	-3.0	-3.0	tidak_bisa unduh		1	1	24dfcc3b-5b09-47c4-859e-101fbdfc6ee3	24dfcc3b-5b09-47c4-859e-101fbdfc6ee3			False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_boros kuota		1.5	tidak_boros kuota		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tidak_bosan	2.0	2.0	tidak_bosan		7	7	99d29f20-2aca-4e4a-82fc-98bd4a4ce4bf | 476a3804-d976-4a64-a5de-50acad4ed9b3 | 0de9cab4-12b4-4dc0-99b3-0f9e71382bcd	99d29f20-2aca-4e4a-82fc-98bd4a4ce4bf | 476a3804-d976-4a64-a5de-50acad4ed9b3 | 0de9cab4-12b4-4dc0-99b3-0f9e71382bcd			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+tidak_dapat buka		-1.5	tidak_dapat buka		1	1	7e70560a-3239-4254-ab9e-227decbf4d41	7e70560a-3239-4254-ab9e-227decbf4d41			False	ditambahkan	hambatan eksplisit pada tindakan tertentu di aplikasi
+tidak_dapat ganti		-1.5	tidak_dapat ganti		1	1	ae5b1909-9ca7-4b35-ae9d-35cbe84b54eb	ae5b1909-9ca7-4b35-ae9d-35cbe84b54eb			False	ditambahkan	hambatan eksplisit pada tindakan tertentu di aplikasi
+tidak_dapat ganti nama		-1.5	tidak_dapat ganti nama		1	1	ae5b1909-9ca7-4b35-ae9d-35cbe84b54eb	ae5b1909-9ca7-4b35-ae9d-35cbe84b54eb			False	ditambahkan	hambatan eksplisit pada tindakan tertentu di aplikasi
+tidak_dapat masuk	-3.0	-3.0	tidak_dapat masuk		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_ganggu		2.0	tidak_ganggu		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tidak_guna	-2.0	-2.0	tidak_guna		5	5	ae2b50ce-e057-43cf-8675-57acb6448d8b | 02301362-8a38-4a72-b4ea-7a4839b86746 | 9078d635-ddfe-4722-9225-39186ffb97fc	ae2b50ce-e057-43cf-8675-57acb6448d8b | 02301362-8a38-4a72-b4ea-7a4839b86746 | 9078d635-ddfe-4722-9225-39186ffb97fc	-1.5		False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tidak_jelas	-2.0	-2.0	tidak_jelas		7	7	e3f1e24a-60ca-4b18-9b95-a3ee1e9f7285 | 95f8d878-800c-4406-ba20-09e9dc128e99 | d175a5f8-5398-4783-81f9-8fd147c3e250	e3f1e24a-60ca-4b18-9b95-a3ee1e9f7285 | 95f8d878-800c-4406-ba20-09e9dc128e99 | d175a5f8-5398-4783-81f9-8fd147c3e250			False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tidak_lag	2.0	2.0	tidak_lag		0	0					False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+tidak_lancar	-2.0	-2.0	tidak_lancar		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tidak_mau buka	-3.0	-3.0	tidak_mau buka		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_muncul	-2.0	-2.0	tidak_muncul		5	5	9cb771b7-764f-480e-8fad-d5b556f34bc7 | 3cae2af7-a7ef-4744-b341-4163ed9f6206 | ca72ca5e-1e73-4454-8146-ce31a7607bc4	9cb771b7-764f-480e-8fad-d5b556f34bc7 | 3cae2af7-a7ef-4744-b341-4163ed9f6206 | ca72ca5e-1e73-4454-8146-ce31a7607bc4			False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tidak_ngebosenin	2.0	2.0	tidak_ngebosenin		3	3	0d7513da-3554-4bd6-8276-0e2b6b2f8a6f | f881efad-0b1a-48f2-bb1d-1d7c8bc9bc70 | 8623c35c-f222-49c0-978a-e8a4d859853b	0d7513da-3554-4bd6-8276-0e2b6b2f8a6f | f881efad-0b1a-48f2-bb1d-1d7c8bc9bc70 | 8623c35c-f222-49c0-978a-e8a4d859853b			False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+tidak_pernah_crash		3.0	tidak_pernah_crash		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tidak_pernah_error		2.0	tidak_pernah_error		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tidak_pernah_lot		2.0	tidak_pernah_lot		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tidak_pernah_nge lag		1.5	tidak_pernah_nge lag		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tidak_puas	-2.0	-2.0	tidak_puas		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tidak_rekomendasi	-3.0	-3.0	tidak_rekomendasi		0	0					False	dipertahankan	frasa kendala teknis atau penolakan eksplisit
+tidak_respons	-2.0	-2.0	tidak_respons		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tidak_ribet	2.0	2.0	tidak_ribet		0	0					False	dipertahankan	manfaat pembelajaran, akses atau pengalaman yang jelas
+tidak_sesuai	-2.0	-2.0	tidak_sesuai		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tidak_stabil	-2.0	-2.0	tidak_stabil		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tidak_suka	-2.0	-2.0	tidak_suka		0	0			-1.5		False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+tingkat minat		1.5	tingkat minat		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tingkat paham		1.5	tingkat paham		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tipu		-1.0	tipu		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+tipu bayar		-1.5	tipu bayar		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+tolol		-1.0	tolol		5	5	a0000edb-e881-4cf8-ba4d-491c397f9a2d | 6f5d5d66-7cb3-422a-a723-5bb851d21801 | 0b6e0e24-faa9-4661-8667-40ab7ffaeab8	a0000edb-e881-4cf8-ba4d-491c397f9a2d | 6f5d5d66-7cb3-422a-a723-5bb851d21801 | 0b6e0e24-faa9-4661-8667-40ab7ffaeab8	-2.0	-2.0	False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+tolong benerin	-2.5	-2.5	tolong benerin		1	1	f82c6a92-7817-4b9f-bb4b-31f4e3de8a42	f82c6a92-7817-4b9f-bb4b-31f4e3de8a42			False	dipertahankan	permintaan perbaikan yang menyebut tindakan
+tolong diperbaiki	-2.5	-2.5	tolong diperbaiki		10	10	718f29f9-c591-4cc2-9743-bf91c56e486d | a3f96e61-2f15-4c3d-91c6-ca1a0364c987 | c6d6d2b3-8aea-4ecc-a6eb-04655e8129eb	718f29f9-c591-4cc2-9743-bf91c56e486d | a3f96e61-2f15-4c3d-91c6-ca1a0364c987 | c6d6d2b3-8aea-4ecc-a6eb-04655e8129eb	-2.5		False	dipertahankan	permintaan perbaikan yang menyebut tindakan
+tolong perbaiki	-2.5	-2.5	tolong perbaiki		5	5	8fbb8944-3457-4900-b147-443d8369d8e1 | 12fcb99e-e15e-4234-9213-cac7956a6c79 | 702ba0df-5d49-4f75-975b-467454d998ec	8fbb8944-3457-4900-b147-443d8369d8e1 | 12fcb99e-e15e-4234-9213-cac7956a6c79 | 702ba0df-5d49-4f75-975b-467454d998ec			False	dipertahankan	permintaan perbaikan yang menyebut tindakan
+top markotop	3.0	3.0	top markotop		2	2	72247ebf-9d84-4212-8ba6-4a8f421bebc0 | 17509bac-3ee7-4d33-8ea6-cf303371c796	72247ebf-9d84-4212-8ba6-4a8f421bebc0 | 17509bac-3ee7-4d33-8ea6-cf303371c796	2.0		False	dipertahankan	pujian kuat atau frasa penegasan
+trash		-1.0	trash		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+trauma		-1.0	trauma		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+tremendous		1.0	tremendous		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+troublesome		-1.0	troublesome		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+trustworthy		1.0	trustworthy		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+tugas hilang		-1.5	tugas hilang		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+tugas tidak_baca		-1.5	tugas tidak_baca		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+tugas tidak_catat		-1.5	tugas tidak_catat		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+tugas tidak_simpan		-1.5	tugas tidak_simpan		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+tunjuk jelas		2.0	tunjuk jelas		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+tuntas		1.0	tuntas		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+tutorial bingung		-2.0	tutorial bingung		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+ui beranta		-1.5	ui beranta		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+uji putus		-1.5	uji putus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+ukur terlalu besar		-1.5	ukur terlalu besar		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+ulung		1.0	ulung		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+unacceptable		-1.0	unacceptable		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+unaffordable		-1.0	unaffordable		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+unclear		-1.0	unclear		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+uncomfortable		-1.0	uncomfortable		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+uncomplicated		1.0	uncomplicated		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+unconvincing		-1.0	unconvincing		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+unduh cepat		1.5	unduh cepat		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+unduh gagal		-2.0	unduh gagal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+unfair		-1.0	unfair		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+unfinished		-1.0	unfinished		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+unggah gagal		-2.0	unggah gagal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+unggah lancar		2.0	unggah lancar		0	0					False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+unggul		1.0	unggul		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+unhelpful		-1.0	unhelpful		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+unik		1.0	unik		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit
+unreliable		-1.0	unreliable		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+unresponsive		-1.0	unresponsive		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+unstable		-1.0	unstable		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+unsuitable		-1.0	unsuitable		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+unusable		-1.0	unusable		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+uplifting		1.0	uplifting		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+usang		-1.0	usang		0	0					False	ditambahkan	ketidakpuasan, hambatan, atau kualitas buruk yang jelas
+useful	2.0	2.0	useful		2	2	c67569c6-928a-45eb-8b18-60bed98cd504 | 651facc2-b01d-48f4-b2dc-94ec65834fba	c67569c6-928a-45eb-8b18-60bed98cd504 | 651facc2-b01d-48f4-b2dc-94ec65834fba	1.5	2.0	False	dipertahankan	penilaian positif atau ekspresi kepuasan
+useless	-2.0	-2.0	useless		0	0					False	dipertahankan	gejala kerusakan, hambatan, atau penilaian buruk
+vague		-1.0	vague		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+valuable		1.0	valuable		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+variasi soal menarik		3.0	variasi soal menarik		1	1	f9d36e97-77f1-419b-b31c-fc499d061312	f9d36e97-77f1-419b-b31c-fc499d061312			False	ditambahkan	manfaat materi dan gamifikasi dalam frasa
+verifikasi gagal		-2.0	verifikasi gagal		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+very good	3.0	3.0	very good		1	1	196bdb2d-dcf5-49d2-a2ff-aeccac191878	196bdb2d-dcf5-49d2-a2ff-aeccac191878	2.0		False	dipertahankan	pujian kuat atau frasa penegasan
+very nice		2.0	very nice		1	1	02125d42-8eff-4ba1-b1ee-5a0f191dacbb	02125d42-8eff-4ba1-b1ee-5a0f191dacbb			False	ditambahkan	ungkapan pujian yang utuh, termasuk variasi tulisan
+video macet		-2.0	video macet		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+video tidak_putar		-1.5	video tidak_putar		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+waste		-1.0	waste		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+wasteful		-1.0	wasteful		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+weak		-1.0	weak		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+weird		-1.0	weird		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+wifi putus terus		-1.5	wifi putus terus		0	0					False	ditambahkan	keluhan akses, performa, pembayaran, atau konten
+wonderful	3.0	3.0	wonderful		1	1	54208ec3-7b73-4837-a22b-744242d67e5a	54208ec3-7b73-4837-a22b-744242d67e5a	2.0		False	dipertahankan	pujian kuat atau frasa penegasan
+worrisome		-1.0	worrisome		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+worthless		-1.0	worthless		0	0					False	ditambahkan	masalah teknis dan ketidakpuasan dalam ulasan campuran
+worthwhile		1.0	worthwhile		0	0					False	ditambahkan	pujian bahasa Inggris yang dapat dikenali dalam ulasan campuran
+yahud		1.0	yahud		0	0					False	ditambahkan	apresiasi pembelajaran atau kualitas yang eksplisit

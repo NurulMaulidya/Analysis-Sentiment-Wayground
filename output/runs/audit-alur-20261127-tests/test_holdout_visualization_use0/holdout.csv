@@ -1,0 +1,3 @@
+dataset_index;reviewId;sentiment_label_final;processed_text
+12;id-b;Positif;bagus ajar
+3;id-a;Negatif;gagal login

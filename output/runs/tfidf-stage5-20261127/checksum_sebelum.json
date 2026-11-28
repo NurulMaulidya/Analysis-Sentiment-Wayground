@@ -1,0 +1,26 @@
+{
+  "arsip": {
+    "pipeline/tfidf_analysis.py": "005e325793f59ef2a17879659126adc52bdc31c6a5c0fb105f556f8fd4eb6396",
+    "scripts/train_final_model.py": "239f90aee6b80de57d38f3078a18d2c34539a3a30a1d8669d0d85e72bc6da8eb",
+    "data/04_tfidf_analysis.xlsx": "6d34d9812bbff93e88cb2dbede4a05d60be3238c2e82bd1111c6b558ad78bf05",
+    "models/final/final_model.joblib": "25843bf69fbcebbb9856f35e2ebd4b4d7b6d49deb8c3469d69d25af5d05d3015",
+    "models/final/final_model_metadata.json": "5475db54fe090c4f983b49c042212582f2c8de0201d889021e274c97b9b22b81",
+    "models/final/final_pipeline.joblib": "e23ed7532e113df9820533ef32c7a3ba5a8f6b99cb7462f6714a343c27f1db43",
+    "models/final/final_vectorizer.joblib": "96f537c3135b07dacf7512bb526938329ebf1d0b5ba7b12afd7f9f2621b46332",
+    "models/final/metadata.json": "74f70b725ef51970bb9b1a98d324a9b495d1154c5904bfa128a172f9d5201d66",
+    "output/experiments/final_classification_report.json": "9693e42712eed81bffae0caf9af66860fe428381cae354d28352ff434252af46",
+    "output/experiments/final_confusion_matrix.csv": "d476f0cff825af4480140c2fad338eb81b4fd80fc80ca895cd96887c136e95fb",
+    "output/experiments/final_holdout_predictions.csv": "0a3c40fa03c1e22446e128fdf6845f4fba49046a18a8b5001d1ba758fb32fa12",
+    "output/experiments/final_model_evaluation.json": "3c2481c1facef4d69c6daf847c29ba6ef185dbf9a23d1c0bb598167877c0c147",
+    "output/experiments/best_config.json": "d563ff4490ab895edb178d7f77b206f11a3f8c6c7ee3a22084e653fd01dba9e2",
+    "output/experiments/tfidf_analysis_results.json": "a195a5b6cc2ae554389bb066497eacf42191fe2c8d86fa4ab8111a1b2762cbca"
+  },
+  "dataset_dan_split": {
+    "data/pipeline_output/stage3_final_labeled.csv": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "data/pipeline_output/stage5_split/development.csv": "b5a3d53efbad5c4baa81401e6992bffa7a475b21356b7f864cb71cb20684fcee",
+    "data/pipeline_output/stage5_split/holdout.csv": "a51736b16cd60396e78274a386fd51036fdc78831bd201e97b4c0fa4c8e0b3c5",
+    "data/pipeline_output/stage5_split/split_metadata.json": "0b8fb26a6e668907d37205ae8454c6f5343fde101f3ef24023b2ebf83bd0c32d",
+    "data/pipeline_output/stage5_split/test.csv": "d66a06f1f74009e0b3fe89a8804be27b2dcfe0f991132719812fb8816423a104",
+    "data/pipeline_output/stage5_split/train.csv": "604704c2330df860ff76d828acb5ac53072ba4ac0f65f144bd9cdd04a1fc21c5"
+  }
+}

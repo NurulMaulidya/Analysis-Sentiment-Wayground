@@ -1,0 +1,63 @@
+{
+  "stage3_rows": 2772,
+  "expert_meta": {
+    "expert_rows_raw": 300,
+    "expert_rows_valid": 300,
+    "expert_rows_invalid_or_blank": 0,
+    "invalid_label_count": 0,
+    "expert_review_id_available": false,
+    "expert_number_column": "No",
+    "expert_text_column": "Ulasan Asli",
+    "expert_label_column": "Label"
+  },
+  "stage3_review_id_available": true,
+  "stage3_review_id_column": "reviewId",
+  "stage3_text_column": "content",
+  "stage3_inset_column": "sentiment_label_inset",
+  "matched_expert_count": 294,
+  "matching": {
+    "matched_review_id": 0,
+    "matched_content_unique": 289,
+    "matched_verified_link": 5,
+    "excluded_scraping": 6,
+    "unmatched": 0,
+    "ambiguous_content": 0,
+    "expert_duplicate_review_id": 0,
+    "label_same": 267,
+    "label_changed": 27
+  },
+  "scraping_exclusions": {
+    "DROP_LANGUAGE": 6
+  },
+  "language_review_counts": {
+    "Inggris": 5,
+    "Campuran, dominan Inggris": 1
+  },
+  "final_label_counts": {
+    "Positif": 1800,
+    "Netral": 547,
+    "Negatif": 425
+  },
+  "validation_status_counts": {
+    "Tidak tervalidasi": 2478,
+    "Tervalidasi pakar": 294
+  },
+  "methodological_note": "Pencocokan memakai Review ID, teks yang sama setelah normalisasi, atau padanan terverifikasi. Status eksklusi berasal dari audit scraping yang cocok dengan kohort Stage 3.",
+  "stage3_file": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_labeled.csv",
+  "expert_file": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\dataset\\Hasil_Validasi_Pakar.tsv",
+  "output_file": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+  "padanan_pakar_file": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\dataset\\padanan_pakar_terverifikasi.json",
+  "audit_scraping_file": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\03_data_audit_scraping.csv",
+  "audit_scraping_digunakan": true,
+  "tinjauan_bahasa_file": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\dataset\\tinjauan_bahasa_ulasan_pakar.json",
+  "labeling_signatures": [
+    "b14145d36007280575d4fb3e8664248a3d164ac3fb59f367ee55b67782039913"
+  ],
+  "stage3_sha256": "ac9b87ac142f423283b4118d1e8a97484f1ff3c4d9073affa5ac5e603fc77be0",
+  "expert_sha256": "e836780f419418ad0ea3253efe5be176a08d19680b8d4a469737b194e0a81613",
+  "padanan_pakar_sha256": "1f8729f0123c6cc75766bda8d70748f321f0b96bcbf39247fb7875b906cfdac0",
+  "audit_scraping_sha256": "72422b99a84e325303fa7459b74b8ee12888b9801f0ac669e058efb3a139a90e",
+  "tinjauan_bahasa_sha256": "6161dc40c43848520c269647b5ac662d82a6ef2ad1735dae2a4f15f52e7082bf",
+  "output_sha256": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+  "audit_sha256": "255227971490d267bbc63da013ff5b408e98010ad8ad7a849893825d4906d690"
+}

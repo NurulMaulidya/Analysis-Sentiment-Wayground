@@ -1,0 +1,242 @@
+{
+  "Kemudahan Akses": {
+    "status": "complete",
+    "samples": 1393,
+    "train_samples": 1114,
+    "test_samples": 279,
+    "distribution": {
+      "Positif": {
+        "count": 932,
+        "percentage": 66.91
+      },
+      "Netral": {
+        "count": 149,
+        "percentage": 10.7
+      },
+      "Negatif": {
+        "count": 312,
+        "percentage": 22.4
+      }
+    },
+    "cv_f1_mean": 0.5928710715212168,
+    "cv_f1_std": 0.020022683670723133,
+    "test_accuracy": 0.8207885304659498,
+    "per_class": {
+      "Positif": {
+        "precision": 0.7857142857142857,
+        "recall": 0.7096774193548387,
+        "f1": 0.7457627118644068,
+        "support": 62
+      },
+      "Netral": {
+        "precision": 0.43478260869565216,
+        "recall": 0.3333333333333333,
+        "f1": 0.37735849056603776,
+        "support": 30
+      },
+      "Negatif": {
+        "precision": 0.875,
+        "recall": 0.9358288770053476,
+        "f1": 0.9043927648578811,
+        "support": 187
+      }
+    },
+    "confusion_matrix": [
+      [
+        175,
+        5,
+        7
+      ],
+      [
+        15,
+        10,
+        5
+      ],
+      [
+        10,
+        8,
+        44
+      ]
+    ]
+  },
+  "Gamifikasi": {
+    "status": "complete",
+    "samples": 688,
+    "train_samples": 550,
+    "test_samples": 138,
+    "distribution": {
+      "Positif": {
+        "count": 594,
+        "percentage": 86.34
+      },
+      "Netral": {
+        "count": 42,
+        "percentage": 6.1
+      },
+      "Negatif": {
+        "count": 52,
+        "percentage": 7.56
+      }
+    },
+    "cv_f1_mean": 0.5431211855789725,
+    "cv_f1_std": 0.04135373324844846,
+    "test_accuracy": 0.8840579710144928,
+    "per_class": {
+      "Positif": {
+        "precision": 0.625,
+        "recall": 0.45454545454545453,
+        "f1": 0.5263157894736842,
+        "support": 11
+      },
+      "Netral": {
+        "precision": 0.25,
+        "recall": 0.125,
+        "f1": 0.16666666666666666,
+        "support": 8
+      },
+      "Negatif": {
+        "precision": 0.9206349206349206,
+        "recall": 0.9747899159663865,
+        "f1": 0.9469387755102041,
+        "support": 119
+      }
+    },
+    "confusion_matrix": [
+      [
+        116,
+        2,
+        1
+      ],
+      [
+        5,
+        1,
+        2
+      ],
+      [
+        5,
+        1,
+        5
+      ]
+    ]
+  },
+  "Materi/Konten": {
+    "status": "complete",
+    "samples": 1373,
+    "train_samples": 1098,
+    "test_samples": 275,
+    "distribution": {
+      "Positif": {
+        "count": 1113,
+        "percentage": 81.06
+      },
+      "Netral": {
+        "count": 96,
+        "percentage": 6.99
+      },
+      "Negatif": {
+        "count": 164,
+        "percentage": 11.94
+      }
+    },
+    "cv_f1_mean": 0.5887860757951211,
+    "cv_f1_std": 0.038397265785107354,
+    "test_accuracy": 0.8909090909090909,
+    "per_class": {
+      "Positif": {
+        "precision": 0.7241379310344828,
+        "recall": 0.6363636363636364,
+        "f1": 0.6774193548387096,
+        "support": 33
+      },
+      "Netral": {
+        "precision": 0.42857142857142855,
+        "recall": 0.3157894736842105,
+        "f1": 0.36363636363636365,
+        "support": 19
+      },
+      "Negatif": {
+        "precision": 0.9396551724137931,
+        "recall": 0.9775784753363229,
+        "f1": 0.9582417582417583,
+        "support": 223
+      }
+    },
+    "confusion_matrix": [
+      [
+        218,
+        2,
+        3
+      ],
+      [
+        8,
+        6,
+        5
+      ],
+      [
+        6,
+        6,
+        21
+      ]
+    ]
+  },
+  "Performa Teknis": {
+    "status": "complete",
+    "samples": 358,
+    "train_samples": 286,
+    "test_samples": 72,
+    "distribution": {
+      "Positif": {
+        "count": 95,
+        "percentage": 26.54
+      },
+      "Netral": {
+        "count": 30,
+        "percentage": 8.38
+      },
+      "Negatif": {
+        "count": 233,
+        "percentage": 65.08
+      }
+    },
+    "cv_f1_mean": 0.5944169102366176,
+    "cv_f1_std": 0.03599146346968191,
+    "test_accuracy": 0.7777777777777778,
+    "per_class": {
+      "Positif": {
+        "precision": 0.8627450980392157,
+        "recall": 0.9361702127659575,
+        "f1": 0.8979591836734694,
+        "support": 47
+      },
+      "Netral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 6
+      },
+      "Negatif": {
+        "precision": 0.6666666666666666,
+        "recall": 0.631578947368421,
+        "f1": 0.6486486486486487,
+        "support": 19
+      }
+    },
+    "confusion_matrix": [
+      [
+        12,
+        2,
+        5
+      ],
+      [
+        4,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        44
+      ]
+    ]
+  }
+}

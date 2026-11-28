@@ -1,0 +1,6 @@
+﻿tahap,kode,jumlah,file,status_arsip
+Validasi rating,DROP_INVALID_RATING,,01_rating_tidak_valid.csv,Tidak tersedia pada snapshot sumber
+Validasi bahasa Indonesia,DROP_LANGUAGE,,02_di_luar_bahasa_indonesia.csv,Tidak tersedia pada snapshot sumber
+Filter periode,DROP_PERIOD,1,03_di_luar_periode.csv,Tersedia
+Konten mentah kosong,DROP_EMPTY_CONTENT,0,04_konten_mentah_kosong.csv,Tersedia
+Duplikat konten,DROP_DUPLICATE_CONTENT,1,05_duplikat_konten.csv,Tersedia

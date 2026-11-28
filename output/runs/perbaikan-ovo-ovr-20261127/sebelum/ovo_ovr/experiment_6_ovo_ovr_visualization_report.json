@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "source": "D:\\ACER\\Library\\OneDrive\\Documents\\Tugas Akhir TIF\\Sentiment Analysis Wayground\\output\\experiments\\experiment_6_ovo_ovr_results.json",
+  "canonical_rows": 3060,
+  "development_rows": 2448,
+  "holdout_rows": 612,
+  "random_state": 42,
+  "holdout_used_for_selection": false,
+  "winner": "ovo",
+  "strategies": {
+    "ovo": {
+      "cv_f1_macro_mean": 0.7556110203824522,
+      "cv_f1_macro_std": 0.03154562951219584
+    },
+    "ovr": {
+      "cv_f1_macro_mean": 0.7327475039168074,
+      "cv_f1_macro_std": 0.03603638870248389
+    }
+  }
+}

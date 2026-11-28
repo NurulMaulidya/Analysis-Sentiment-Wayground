@@ -1,0 +1,131 @@
+{
+  "dataset": {
+    "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final",
+    "rows": 2772,
+    "sha256": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "classes": [
+      "negatif",
+      "netral",
+      "positif"
+    ],
+    "class_distribution": {
+      "positif": 1800,
+      "netral": 547,
+      "negatif": 425
+    },
+    "expert_validated_rows": 294
+  },
+  "split": {
+    "train_size": 0.8,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true,
+    "cv_folds": 5,
+    "train_rows": 2216,
+    "holdout_rows": 556
+  },
+  "labeling": {
+    "method": "Lexicon positif dan negatif terkurasi + validasi pakar",
+    "neutral_threshold": 0.5,
+    "classes": [
+      "Positif",
+      "Netral",
+      "Negatif"
+    ],
+    "initial_label_column": "sentiment_label_inset",
+    "expert_label_column": "sentiment_label_expert",
+    "final_label_column": "sentiment_label_final",
+    "base_method": "Lexicon positif dan negatif terkurasi",
+    "preprocessing_version": "skripsi-v3",
+    "signature": "b14145d36007280575d4fb3e8664248a3d164ac3fb59f367ee55b67782039913"
+  },
+  "model": {
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "multiclass": {
+      "strategy": "ovo",
+      "implementation": "OneVsOneClassifier"
+    },
+    "imbalance": {
+      "method": "none"
+    }
+  },
+  "evaluation": {
+    "average": "macro",
+    "selection_metric": "f1_macro",
+    "selection_rule": "Parameter yang ditetapkan pada shared/final_config.py",
+    "holdout_test_used_for_selection": false,
+    "final_holdout_size": 556,
+    "cv_macro_f1": 0.8381720890721216,
+    "cv_std": 0.011802031689801954,
+    "cv": {
+      "accuracy": {
+        "mean": 0.884026803327029,
+        "folds": [
+          0.8806306306306306,
+          0.8893905191873589,
+          0.8939051918735892,
+          0.8871331828442438,
+          0.8690744920993227
+        ]
+      },
+      "f1_macro": {
+        "mean": 0.8381720890721216,
+        "folds": [
+          0.8291316526610645,
+          0.8471272229822162,
+          0.8539222689980998,
+          0.8393882272121994,
+          0.8212910735070285
+        ]
+      }
+    }
+  },
+  "artifacts": {
+    "best_config": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\best_config.json",
+    "experiment_results": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\experiment_results.json",
+    "pipeline": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib",
+    "model": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib",
+    "vectorizer": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib",
+    "metadata": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\metadata.json",
+    "evaluation": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_model_evaluation.json",
+    "classification_report": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_classification_report.json",
+    "confusion_matrix": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_confusion_matrix.csv",
+    "predictions": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_holdout_predictions.csv"
+  },
+  "config_version": "locked-active-dataset-v2",
+  "model_configuration_sha256": "046430281edccb3e11c6efc8488c85cbeebe8af6815128bede61aadd0854c4c2",
+  "source_of_truth": {
+    "file": "shared/final_config.py",
+    "selection_performed_here": false
+  },
+  "input_identity": {
+    "dataset_sha256": "99e70208f99365cbf322386fb4403a0226c0dea3de544bb477db5ff1ad518bae",
+    "labeling_signature": "b14145d36007280575d4fb3e8664248a3d164ac3fb59f367ee55b67782039913",
+    "development_sha256": "b5a3d53efbad5c4baa81401e6992bffa7a475b21356b7f864cb71cb20684fcee",
+    "holdout_sha256": "a51736b16cd60396e78274a386fd51036fdc78831bd201e97b4c0fa4c8e0b3c5",
+    "dataset_rows": 2772,
+    "development_rows": 2216,
+    "holdout_rows": 556,
+    "random_state": 42,
+    "cv_folds": 5
+  },
+  "experiment_verification": null,
+  "locked_at": "2026-11-27T18:57:55.143819+07:00"
+}

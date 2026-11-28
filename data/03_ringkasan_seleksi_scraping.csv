@@ -1,0 +1,6 @@
+﻿tahap,status,masuk,dikeluarkan,tersisa
+Validasi rating,DROP_INVALID_RATING,22600,0,22600
+Validasi bahasa Indonesia,DROP_LANGUAGE,22600,611,21989
+Filter periode,DROP_PERIOD,21989,17567,4422
+Konten mentah kosong,DROP_EMPTY_CONTENT,4422,0,4422
+Duplikat konten,DROP_DUPLICATE_CONTENT,4422,1306,3116

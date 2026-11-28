@@ -1,0 +1,5 @@
+﻿source_row;reviewId;content;appVersion;processed_text;preprocessing_version;processed_clauses;1_cleaning;2_case_folding;3_tokenizing;4_normalization;5_negation;6_stopwords;7_stemming;tahap_pertama_kosong;status
+1;001;Bagus!;8.20;bagus;skripsi-v3;"[[""bagus""]]";Bagus;bagus;bagus;bagus;bagus;bagus;bagus;;KEEP_FOR_CLEANING
+2;002;bagus;8.20;bagus;skripsi-v3;"[[""bagus""]]";bagus;bagus;bagus;bagus;bagus;bagus;bagus;;KEEP_FOR_CLEANING
+3;003;123;8.20;;skripsi-v3;[];;;;;;;;1_cleaning;CANDIDATE_EMPTY_AFTER_PREPROCESSING
+4;004;;8.20;;skripsi-v3;[];;;;;;;;input;CANDIDATE_EMPTY_AFTER_PREPROCESSING

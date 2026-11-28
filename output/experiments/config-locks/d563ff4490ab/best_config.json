@@ -1,0 +1,232 @@
+{
+  "dataset": {
+    "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\data\\pipeline_output\\stage3_final_labeled.csv",
+    "text_column": "processed_text",
+    "label_column": "sentiment_label_final",
+    "rows": 2780,
+    "sha256": "4eebb505d209d50ea1c3b670a41122996c9a0d8bbab511a28959c7cbdc774be7",
+    "classes": [
+      "negatif",
+      "netral",
+      "positif"
+    ],
+    "class_distribution": {
+      "positif": 1783,
+      "netral": 578,
+      "negatif": 419
+    },
+    "expert_validated_rows": 289
+  },
+  "split": {
+    "train_size": 0.8,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratify": true,
+    "cv_folds": 5,
+    "train_rows": 2224,
+    "holdout_rows": 556
+  },
+  "labeling": {
+    "method": "Lexicon positif dan negatif terkurasi + validasi pakar",
+    "neutral_threshold": 0.5,
+    "classes": [
+      "Positif",
+      "Netral",
+      "Negatif"
+    ],
+    "initial_label_column": "sentiment_label_inset",
+    "expert_label_column": "sentiment_label_expert",
+    "final_label_column": "sentiment_label_final",
+    "base_method": "Lexicon positif dan negatif terkurasi",
+    "preprocessing_version": "skripsi-v2",
+    "signature": "35556cd8aa83a4c5672c24c09b9d243881fe3e56e5374592103beb8a729b1137"
+  },
+  "model": {
+    "tfidf": {
+      "max_features": 3000,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "sublinear_tf": true,
+      "min_df": 1,
+      "max_df": 0.9
+    },
+    "svm": {
+      "kernel": "linear",
+      "C": 1.5,
+      "gamma": "scale",
+      "class_weight": null
+    },
+    "multiclass": {
+      "strategy": "ovo",
+      "implementation": "OneVsOneClassifier"
+    },
+    "imbalance": {
+      "method": "none"
+    }
+  },
+  "evaluation": {
+    "average": "macro",
+    "selection_metric": "f1_macro",
+    "selection_rule": "Parameter yang ditetapkan pada shared/final_config.py",
+    "holdout_test_used_for_selection": false,
+    "final_holdout_size": 556,
+    "cv_macro_f1": 0.8345479337230701,
+    "cv_std": 0.014011634710488108,
+    "cv": {
+      "accuracy": {
+        "mean": 0.8812896042109525,
+        "folds": [
+          0.8741573033707866,
+          0.8921348314606742,
+          0.8831460674157303,
+          0.8876404494382022,
+          0.8693693693693694
+        ]
+      },
+      "f1_macro": {
+        "mean": 0.8345479337230701,
+        "folds": [
+          0.8297464181127193,
+          0.8575630703166935,
+          0.8328417334860635,
+          0.8383300009032423,
+          0.8142584457966316
+        ]
+      }
+    }
+  },
+  "artifacts": {
+    "best_config": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\best_config.json",
+    "experiment_results": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\experiment_results.json",
+    "pipeline": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib",
+    "model": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib",
+    "vectorizer": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\final_pipeline.joblib",
+    "metadata": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\models\\final\\metadata.json",
+    "evaluation": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_model_evaluation.json",
+    "classification_report": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_classification_report.json",
+    "confusion_matrix": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_confusion_matrix.csv",
+    "predictions": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\final_holdout_predictions.csv"
+  },
+  "config_version": "locked-active-dataset-v2",
+  "model_configuration_sha256": "046430281edccb3e11c6efc8488c85cbeebe8af6815128bede61aadd0854c4c2",
+  "source_of_truth": {
+    "file": "shared/final_config.py",
+    "selection_performed_here": false
+  },
+  "input_identity": {
+    "dataset_sha256": "4eebb505d209d50ea1c3b670a41122996c9a0d8bbab511a28959c7cbdc774be7",
+    "labeling_signature": "35556cd8aa83a4c5672c24c09b9d243881fe3e56e5374592103beb8a729b1137",
+    "development_sha256": "3e318d4120d4c08f7d6002567e4a637d9174c5a971fd8d58144817f92d53a3fc",
+    "holdout_sha256": "bf5b545c2d8764f4278f6c651d96f70bc1d5866c6094f7e76d05e4bda60ff600",
+    "dataset_rows": 2780,
+    "development_rows": 2224,
+    "holdout_rows": 556,
+    "random_state": 42,
+    "cv_folds": 5
+  },
+  "experiment_verification": {
+    "run_manifest": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261124_155658_486928\\run_manifest.json",
+    "role": "candidate_cv_evidence",
+    "holdout_used_for_selection": false,
+    "results": {
+      "experiment_3": {
+        "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261124_155658_486928\\artifacts\\experiment_3_tfidf_results.json",
+        "sha256": "a1b92bb1fa2cc1fe2a4912ddacc25c342962464a89808b2d456de870467d57b7",
+        "candidate": {
+          "max_features": 2000,
+          "ngram_range": [
+            1,
+            3
+          ],
+          "sublinear_tf": true,
+          "min_df": 1,
+          "max_df": 0.9,
+          "cv_f1_mean": 0.8652257454127419,
+          "cv_f1_std": 0.01695398838271074,
+          "cv_f1_scores": [
+            0.8619750445632799,
+            0.8939034086266431,
+            0.8464290390826337,
+            0.8726091423075001,
+            0.8512120924836529
+          ],
+          "runtime_seconds": 2.9045,
+          "actual_vocabulary_size": 2000,
+          "rank": 1,
+          "actual_vocabulary_size_on_full_development": 2000
+        }
+      },
+      "experiment_4": {
+        "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261124_155658_486928\\artifacts\\experiment_4_svm_results.json",
+        "sha256": "78d9d57bf1f73b07989cbc52a8cb78e471cec650d599c355b7b3a6eb7ae1c264",
+        "candidate": {
+          "experiment_number": 6,
+          "kernel": "linear",
+          "C": 2.0,
+          "gamma": "scale",
+          "cv_f1_mean": 0.859396445292874,
+          "cv_f1_std": 0.012863708926541087,
+          "cv_f1_scores": [
+            0.8566664816664816,
+            0.8774888419702274,
+            0.8440621582747067,
+            0.8707280049901387,
+            0.8480367395628156
+          ],
+          "runtime_seconds": 3.0816,
+          "rank": 1
+        }
+      },
+      "experiment_5": {
+        "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261124_155658_486928\\artifacts\\experiment_5_class_imbalance_results.json",
+        "sha256": "5ed522ce41f6dffc9959a11ec3a0df1b91cdc17737bc93bba970e27baaac0f7e",
+        "candidate": {
+          "method": "none",
+          "cv_macro_f1_mean": 0.859396445292874,
+          "cv_macro_f1_std": 0.014382063801258359,
+          "fold_scores": [
+            0.8566664816664816,
+            0.8774888419702274,
+            0.8440621582747067,
+            0.8707280049901387,
+            0.8480367395628156
+          ],
+          "runtime_seconds": 1.6446
+        }
+      },
+      "experiment_6": {
+        "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261124_155658_486928\\artifacts\\experiment_6_ovo_ovr_results.json",
+        "sha256": "e8c0245a8220fdcaf9e13cadb44e948e12d921a16d17711559bc311fc99005da",
+        "candidate": {
+          "strategy": "ovo",
+          "mean_f1_macro": 0.859795492693142,
+          "std_f1_macro": 0.0176018840261994
+        }
+      },
+      "experiment_7": {
+        "path": "D:\\ACER\\Library\\Documents\\Analysis Sentiment Wayground\\output\\experiments\\runs\\20261124_155658_486928\\artifacts\\experiment_7_regularization_gap_constrained.json",
+        "sha256": "7e53ff12a9a91598f417a5890ce147b73c1bf83096ecd775cda87dede85c1c8e",
+        "candidate": {
+          "C": 0.06,
+          "train_f1": 0.28254991636494525,
+          "cv_f1_mean": 0.27067251448431595,
+          "cv_f1_std": 0.006278128178932773,
+          "train_cv_gap": 0.011877401880629301,
+          "gap_percentage_points": 1.1877401880629301,
+          "gap_pass": true,
+          "cv_f1_scores": [
+            0.2709911361804996,
+            0.2608299133606931,
+            0.2704349229403696,
+            0.2704349229403696,
+            0.28067167699964785
+          ]
+        }
+      }
+    },
+    "experiment_7_role": "diagnostic_only"
+  },
+  "locked_at": "2026-11-24T16:24:27.924948+07:00"
+}
